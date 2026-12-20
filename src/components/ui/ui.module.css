@@ -1,0 +1,238 @@
+/* Primitives: sizes and radii. */
+
+.btn {
+  height: 32px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: var(--rc);
+  padding: 0 12px;
+  font-weight: 600;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  white-space: nowrap;
+  transition: background var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+.btn:disabled {
+  background: var(--well);
+  color: var(--ink2);
+}
+.wait {
+  composes: btn;
+  background: var(--well);
+  color: var(--ink2);
+  padding: 0 14px;
+  font-variant-numeric: tabular-nums;
+  cursor: default;
+}
+
+.ghost {
+  height: 32px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink2);
+  font-weight: 500;
+  border-radius: var(--rc);
+  padding: 0 12px;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+  transition: border-color var(--fast) var(--ease);
+}
+.ghost:hover:not(:disabled) {
+  border-color: var(--ink2);
+}
+.ghost:disabled {
+  color: var(--ink2);
+}
+
+.sq {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--rc);
+  border: 1px solid var(--line2);
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: border-color var(--fast) var(--ease);
+}
+.sq:hover {
+  border-color: var(--ink2);
+}
+.sq[aria-expanded="true"] {
+  border-color: var(--ink);
+}
+
+.send {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--paper);
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: opacity var(--fast) var(--ease);
+}
+.send:disabled {
+  opacity: 0.3;
+}
+
+.quiet {
+  color: var(--ink2);
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  flex: none;
+  transition: color var(--fast) var(--ease), background var(--fast) var(--ease);
+}
+.quiet:hover {
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.seg {
+  display: inline-flex;
+  gap: 2px;
+  background: var(--well);
+  border-radius: 9px;
+  padding: 3px;
+  flex: none;
+}
+.seg > * {
+  padding: 0 12px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 6px;
+  color: var(--ink2);
+  white-space: nowrap;
+  transition: background var(--fast) var(--ease), color var(--fast) var(--ease), box-shadow var(--fast) var(--ease);
+}
+.seg > *:hover:not(:disabled):not([aria-disabled="true"]) {
+  color: var(--ink);
+}
+.seg > .on {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 0 0 1px var(--line2);
+}
+.seg > *:disabled,
+.seg > [aria-disabled="true"] {
+  color: color-mix(in srgb, var(--ink2) 55%, var(--well));
+  cursor: not-allowed;
+}
+.seg > .done {
+  color: var(--ink);
+}
+.count {
+  font: 400 11px var(--mono);
+  margin-left: 6px;
+  color: var(--ink2);
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  background: var(--bg);
+  border-radius: 6px;
+  padding: 0 5px 0 8px;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.tagText {
+  cursor: text;
+}
+.tagX {
+  color: var(--ink2);
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+.tagX:hover {
+  color: var(--ink);
+}
+.tagInput {
+  height: 24px;
+  background: var(--bg);
+  border-radius: 6px;
+  padding: 0 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  outline: 1px solid var(--line2);
+  min-width: 60px;
+}
+.tagInput:focus {
+  outline: 1px solid var(--ink);
+}
+.file {
+  composes: tag;
+  font: 400 12px var(--mono);
+  padding: 0 8px;
+}
+
+.plus {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px dashed var(--line2);
+  display: grid;
+  place-items: center;
+  color: var(--ink2);
+  flex: none;
+  transition: border-color var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+.plus:hover {
+  border-color: var(--ink2);
+  color: var(--ink);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 99px;
+  background: var(--c);
+  box-shadow: inset 0 0 0 1px rgba(28, 27, 25, 0.14);
+  flex: none;
+}
+
+.scope {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  background: var(--bg);
+  border-radius: 6px;
+  padding: 0 9px;
+  font-size: 12.5px;
+  flex: none;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.scopeClear {
+  margin-left: 2px;
+  margin-right: -4px;
+}
+
+.err {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+}

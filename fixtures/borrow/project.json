@@ -1,0 +1,1412 @@
+{
+  "id": "borrow",
+  "version": 1,
+  "title": "The Borrowed Drill",
+  "script": "Sam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks shocked. Sam opens Borrow and finds a drill two doors down. Maria hands her a drill at the front door. By evening the shelf is up, and Sam brings Maria a cake.",
+  "cast": [
+    {
+      "id": "sam",
+      "name": "Sam",
+      "features": [
+        "blue overalls",
+        "short brown hair",
+        "work gloves"
+      ],
+      "description": "Is partway through putting up a shelf and needs a working drill. Short brown hair, blue overalls, work gloves.",
+      "color": "peach",
+      "status": "ready",
+      "kind": "character",
+      "spec": {
+        "build": {
+          "height": 0.9,
+          "width": 1.02,
+          "head": 1.05,
+          "limb": 0.98
+        },
+        "skin": "#D9A77C",
+        "hair": {
+          "style": "cap",
+          "color": "#6B3F26"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "none",
+          "beard": "none"
+        },
+        "eye": "#3A2A22",
+        "top": {
+          "style": "apron",
+          "color": "#6E8CAB",
+          "sleeve": "long",
+          "trim": "#4F6D8A"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#4F6D8A"
+        },
+        "shoes": "#3E4A52",
+        "extras": [
+          {
+            "id": "work-glove-left",
+            "label": "work glove left",
+            "attach": "handL",
+            "layer": "front",
+            "svg": "<rect x=\"-34\" y=\"-91\" width=\"14\" height=\"7\" rx=\"2\" fill=\"#8A6A42\"/><path d=\"M-34 -84 Q-34 -92 -27 -92 Q-20 -92 -20 -84 L-20 -74 Q-20 -70 -24 -70 L-30 -70 Q-34 -70 -34 -74 Z\" fill=\"#B08A5A\" stroke=\"#8A6A42\" stroke-width=\"1\" stroke-linejoin=\"round\"/><ellipse cx=\"-35\" cy=\"-80\" rx=\"3\" ry=\"4\" fill=\"#B08A5A\" stroke=\"#8A6A42\" stroke-width=\"1\"/>"
+          },
+          {
+            "id": "work-glove-right",
+            "label": "work glove right",
+            "attach": "handR",
+            "layer": "front",
+            "svg": "<rect x=\"20\" y=\"-91\" width=\"14\" height=\"7\" rx=\"2\" fill=\"#8A6A42\"/><path d=\"M20 -84 Q20 -92 27 -92 Q34 -92 34 -84 L34 -74 Q34 -70 30 -70 L24 -70 Q20 -70 20 -74 Z\" fill=\"#B08A5A\" stroke=\"#8A6A42\" stroke-width=\"1\" stroke-linejoin=\"round\"/><ellipse cx=\"35\" cy=\"-80\" rx=\"3\" ry=\"4\" fill=\"#B08A5A\" stroke=\"#8A6A42\" stroke-width=\"1\"/>"
+          },
+          {
+            "id": "red-scarf",
+            "label": "red scarf",
+            "attach": "neck",
+            "layer": "front",
+            "svg": "<path d=\"M-19 -152 Q0 -158 19 -152 L19 -140 Q0 -146 -19 -140 Z\" fill=\"#B5533C\" stroke=\"#8E3F2E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><path d=\"M-9 -142 L-2 -142 L-4 -118 L-11 -118 Z\" fill=\"#B5533C\" stroke=\"#8E3F2E\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maria",
+      "name": "Maria",
+      "features": [
+        "red cardigan",
+        "grey bun",
+        "round glasses"
+      ],
+      "description": "Lends Sam a drill and receives a cake. Grey bun, round glasses, red cardigan.",
+      "color": "sage",
+      "status": "ready",
+      "kind": "character",
+      "spec": {
+        "build": {
+          "height": 1.02,
+          "width": 1.17,
+          "head": 1.02,
+          "limb": 1.1
+        },
+        "skin": "#C68863",
+        "hair": {
+          "style": "bun",
+          "color": "#A7A39B"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "round",
+          "beard": "none"
+        },
+        "eye": "#4A3B32",
+        "top": {
+          "style": "jacket",
+          "color": "#B9623F",
+          "sleeve": "long",
+          "trim": "#E8DFCE"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#5C6470"
+        },
+        "shoes": "#6B4A55",
+        "extras": []
+      }
+    },
+    {
+      "id": "borrow-app",
+      "name": "Borrow App",
+      "features": [
+        "smartphone",
+        "blue screen",
+        "borrow logo"
+      ],
+      "description": "The app Sam uses to find a drill nearby. A smartphone with a bright blue screen and a simple borrow logo.",
+      "color": "sky",
+      "status": "ready",
+      "kind": "prop",
+      "spec": {
+        "svg": "<g><rect x=\"72\" y=\"38\" width=\"3\" height=\"18\" rx=\"1.5\" fill=\"#2C2A33\"/><rect x=\"8\" y=\"4\" width=\"64\" height=\"132\" rx=\"11\" fill=\"#45414C\"/><rect x=\"13\" y=\"13\" width=\"54\" height=\"114\" rx=\"6\" fill=\"#4E86B0\"/><rect x=\"33\" y=\"8\" width=\"14\" height=\"3\" rx=\"1.5\" fill=\"#2C2A33\"/><circle cx=\"40\" cy=\"60\" r=\"14\" fill=\"none\" stroke=\"#EFE6CE\" stroke-width=\"5\"/><line x1=\"18\" y1=\"60\" x2=\"30\" y2=\"60\" stroke=\"#EFE6CE\" stroke-width=\"5\" stroke-linecap=\"round\"/><polygon points=\"30,54 40,60 30,66\" fill=\"#EFE6CE\"/><rect x=\"24\" y=\"90\" width=\"32\" height=\"5\" rx=\"2.5\" fill=\"#DCE6EC\" opacity=\"0.55\"/><rect x=\"31\" y=\"119\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#DCE6EC\" opacity=\"0.6\"/></g>",
+        "width": 80,
+        "height": 140,
+        "grip": {
+          "x": 66,
+          "y": 100
+        },
+        "scale": 0.21
+      }
+    },
+    {
+      "id": "drill",
+      "name": "Drill",
+      "features": [
+        "yellow casing",
+        "black grip",
+        "power cable"
+      ],
+      "description": "The tool Sam needs for the shelf; it breaks and is replaced by a borrowed one. Yellow casing, black grip, power cable.",
+      "color": "rose",
+      "status": "ready",
+      "kind": "prop",
+      "spec": {
+        "svg": "<g><rect x=\"32\" y=\"16\" width=\"94\" height=\"42\" rx=\"14\" fill=\"#D8B24C\"/><rect x=\"104\" y=\"24\" width=\"14\" height=\"6\" rx=\"3\" fill=\"#B8963C\"/><rect x=\"14\" y=\"26\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#4B5054\"/><line x1=\"4\" y1=\"38\" x2=\"16\" y2=\"38\" stroke=\"#7A7F84\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M 76 54 L 104 54 L 100 100 Q 99 106 93 106 L 82 106 Q 76 106 75 100 Z\" fill=\"#2C2C2E\"/><rect x=\"66\" y=\"58\" width=\"10\" height=\"16\" rx=\"4\" fill=\"#B5643C\"/><path d=\"M 88 106 C 88 118 104 120 116 114 C 128 108 138 112 144 120\" fill=\"none\" stroke=\"#3A3A3C\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>",
+        "width": 160,
+        "height": 124,
+        "grip": {
+          "x": 88,
+          "y": 82
+        },
+        "scale": 0.28
+      }
+    },
+    {
+      "id": "shelf",
+      "name": "Shelf",
+      "features": [
+        "wooden boards",
+        "wall brackets",
+        "bare finish"
+      ],
+      "description": "What Sam is building; it is unfinished until evening. Wooden boards and wall brackets.",
+      "color": "butter",
+      "status": "ready",
+      "kind": "prop",
+      "spec": {
+        "svg": "<g><rect x=\"8\" y=\"16\" width=\"144\" height=\"16\" fill=\"#C9A46A\"/><rect x=\"8\" y=\"29\" width=\"144\" height=\"3\" fill=\"#A9834E\"/><line x1=\"20\" y1=\"22\" x2=\"72\" y2=\"22\" stroke=\"#B08C58\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"24\" x2=\"140\" y2=\"24\" stroke=\"#B08C58\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M30,32 L30,62 L56,32 Z\" fill=\"#7C8A88\" stroke=\"#5E6B69\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M104,32 L104,62 L130,32 Z\" fill=\"#7C8A88\" stroke=\"#5E6B69\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"70\" width=\"144\" height=\"16\" fill=\"#C9A46A\"/><rect x=\"8\" y=\"83\" width=\"144\" height=\"3\" fill=\"#A9834E\"/><line x1=\"20\" y1=\"76\" x2=\"72\" y2=\"76\" stroke=\"#B08C58\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"78\" x2=\"140\" y2=\"78\" stroke=\"#B08C58\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M30,86 L30,116 L56,86 Z\" fill=\"#7C8A88\" stroke=\"#5E6B69\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M104,86 L104,116 L130,86 Z\" fill=\"#7C8A88\" stroke=\"#5E6B69\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></g>",
+        "width": 160,
+        "height": 130,
+        "scale": 0.61
+      }
+    },
+    {
+      "id": "cake",
+      "name": "Cake",
+      "features": [
+        "pink frosting",
+        "round shape",
+        "serving plate"
+      ],
+      "description": "Brought by Sam to thank Maria. Round cake with pink frosting on a plate.",
+      "color": "sand",
+      "status": "ready",
+      "kind": "prop",
+      "spec": {
+        "svg": "<g><ellipse cx=\"80\" cy=\"132\" rx=\"52\" ry=\"12\" fill=\"#C9BBA4\"/><ellipse cx=\"80\" cy=\"128\" rx=\"52\" ry=\"12\" fill=\"#E4DAC6\"/><rect x=\"38\" y=\"86\" width=\"84\" height=\"42\" fill=\"#D9A66C\"/><ellipse cx=\"80\" cy=\"86\" rx=\"42\" ry=\"13\" fill=\"#E8B57E\"/><path d=\"M38 88 Q44 78 50 88 Q56 78 62 88 Q68 78 74 88 Q80 78 86 88 Q92 78 98 88 Q104 78 110 88 Q116 78 122 88 L122 84 Q80 62 38 84 Z\" fill=\"#D98F9E\"/><ellipse cx=\"80\" cy=\"84\" rx=\"42\" ry=\"12\" fill=\"#E5A3B1\"/><circle cx=\"66\" cy=\"82\" r=\"3\" fill=\"#C97A8B\"/><circle cx=\"88\" cy=\"80\" r=\"3\" fill=\"#C97A8B\"/><circle cx=\"78\" cy=\"90\" r=\"2.5\" fill=\"#C97A8B\"/></g>",
+        "width": 160,
+        "height": 150,
+        "grip": {
+          "x": 80,
+          "y": 128
+        },
+        "scale": 0.27
+      }
+    },
+    {
+      "id": "sams-home",
+      "name": "Sam's Home",
+      "features": [
+        "workbench",
+        "entry door",
+        "bare wall"
+      ],
+      "description": "The room where Sam works on the shelf and where the borrowed tool is handed over. Workbench, entry door, bare wall.",
+      "color": null,
+      "status": "ready",
+      "kind": "place",
+      "spec": {
+        "kind": "interior",
+        "time": "dusk",
+        "wall": {
+          "color": "#7E9A82",
+          "pattern": "plain",
+          "accent": "#465749"
+        },
+        "ground": {
+          "color": "#6B5A4A",
+          "pattern": "boards"
+        },
+        "view": "hills",
+        "pieces": [
+          {
+            "id": "entry-door",
+            "kind": "door",
+            "label": "entry door",
+            "plane": "wall",
+            "x": 300,
+            "y": 304,
+            "color": "#6E5A4A",
+            "accent": "#8A7A66"
+          },
+          {
+            "id": "sconce",
+            "kind": "sconce",
+            "label": "wall sconce",
+            "plane": "wall",
+            "x": 1080,
+            "y": 260,
+            "color": "#4F5F55",
+            "accent": "#D9CBB0"
+          },
+          {
+            "id": "window",
+            "kind": "window",
+            "label": "window",
+            "plane": "wall",
+            "x": 1640,
+            "y": 320,
+            "color": "#C9D3CE",
+            "accent": "#5E7A6A"
+          },
+          {
+            "id": "workbench",
+            "kind": "drawn",
+            "label": "workbench",
+            "plane": "floor",
+            "x": 360,
+            "color": "#8A6A4E",
+            "accent": "#5E7A6A",
+            "svg": "<rect x=\"0\" y=\"70\" width=\"400\" height=\"30\" rx=\"4\" fill=\"#8A6A4E\"/><rect x=\"24\" y=\"100\" width=\"26\" height=\"120\" fill=\"#6E543E\"/><rect x=\"350\" y=\"100\" width=\"26\" height=\"120\" fill=\"#6E543E\"/><rect x=\"70\" y=\"100\" width=\"260\" height=\"18\" fill=\"#7A5C44\"/><rect x=\"48\" y=\"44\" width=\"96\" height=\"22\" rx=\"3\" fill=\"#5E7A6A\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"44\" stroke=\"#5E7A6A\" stroke-width=\"6\"/><line x1=\"122\" y1=\"70\" x2=\"122\" y2=\"44\" stroke=\"#5E7A6A\" stroke-width=\"6\"/><circle cx=\"300\" cy=\"54\" r=\"14\" fill=\"#6E543E\"/>",
+            "width": 400,
+            "height": 220
+          },
+          {
+            "id": "floor-lamp",
+            "kind": "floor-lamp",
+            "label": "floor lamp",
+            "plane": "floor",
+            "x": 1500,
+            "color": "#6B5A4A",
+            "accent": "#D9CBB0"
+          },
+          {
+            "id": "table",
+            "kind": "table",
+            "label": "Table",
+            "plane": "floor",
+            "x": 1720,
+            "color": "#8A6A4E"
+          },
+          {
+            "id": "plant",
+            "kind": "plant",
+            "label": "plant",
+            "plane": "front",
+            "x": 80,
+            "color": "#4E7A5A",
+            "accent": "#C4AA8A",
+            "scale": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "marias-doorstep",
+      "name": "Maria's Doorstep",
+      "features": [
+        "painted door",
+        "potted plants",
+        "stone step"
+      ],
+      "description": "The step outside Maria's home, where Sam arrives with a thank-you gift. Painted door, potted plants, stone step.",
+      "color": null,
+      "status": "ready",
+      "kind": "place",
+      "spec": {
+        "kind": "exterior",
+        "time": "golden",
+        "ground": {
+          "color": "#7A6F62",
+          "pattern": "pavement"
+        },
+        "view": "trees",
+        "pieces": [
+          {
+            "id": "maria-house",
+            "kind": "building",
+            "label": "Maria's house",
+            "plane": "mid",
+            "x": 420,
+            "color": "#8C7F72",
+            "accent": "#D9D2C3"
+          },
+          {
+            "id": "painted-door",
+            "kind": "door",
+            "label": "painted door",
+            "plane": "mid",
+            "x": 840,
+            "color": "#5E7F7A",
+            "accent": "#D9D2C3"
+          },
+          {
+            "id": "stone-step",
+            "kind": "drawn",
+            "label": "stone step",
+            "plane": "floor",
+            "x": 420,
+            "color": "#9A8F82",
+            "accent": "#7A6F62",
+            "svg": "<rect x=\"0\" y=\"20\" width=\"400\" height=\"60\" rx=\"8\" fill=\"#9A8F82\" stroke=\"#7A6F62\" stroke-width=\"4\"/><rect x=\"20\" y=\"0\" width=\"360\" height=\"32\" rx=\"8\" fill=\"#B0A596\" stroke=\"#7A6F62\" stroke-width=\"4\"/>",
+            "width": 400,
+            "height": 80
+          },
+          {
+            "id": "bench-2",
+            "kind": "bench",
+            "label": "Bench",
+            "plane": "floor",
+            "x": 1540,
+            "color": "#8A6A4E"
+          },
+          {
+            "id": "plant-front",
+            "kind": "plant",
+            "label": "foreground plant",
+            "plane": "front",
+            "x": 1846,
+            "color": "#3F6A4E",
+            "accent": "#A87C5A",
+            "scale": 1.4
+          }
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-1",
+      "line": "Sam is halfway through building a shelf when the drill breaks.",
+      "mentions": [
+        {
+          "castId": "sam",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "castId": "shelf",
+          "start": 32,
+          "end": 39
+        },
+        {
+          "castId": "drill",
+          "start": 45,
+          "end": 54
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F7F3EA",
+        "floor": "#EFE9DD",
+        "shape": "window",
+        "shapeColor": "#E4D9C4",
+        "shapeX": 1500
+      },
+      "duration": 6.24,
+      "actors": [
+        {
+          "id": "shelf",
+          "rig": "shelf",
+          "x": 790
+        },
+        {
+          "id": "sam",
+          "rig": "sam",
+          "x": 1130,
+          "facing": -1,
+          "prop": "drill"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 0.1,
+          "t1": 0.7,
+          "params": {
+            "x": 997
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 0.7,
+          "t1": 2.5,
+          "params": {
+            "motion": "write"
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 2.7,
+          "t1": 4.12,
+          "params": {
+            "motion": "press"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 4.32,
+          "t1": 5.74,
+          "params": {
+            "motion": "react"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "sams-home",
+      "caption": {
+        "text": "Sam is halfway through building a shelf when the drill breaks.",
+        "position": "bottom"
+      },
+      "description": "Sam works on the shelf with the drill and looks shocked when it breaks."
+    },
+    {
+      "id": "scene-2",
+      "line": "A new drill costs sixty pounds, and Sam looks shocked.",
+      "mentions": [
+        {
+          "castId": "drill",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "castId": "sam",
+          "start": 36,
+          "end": 39
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F6F1E8",
+        "floor": "#EDE7DA",
+        "shape": "panel",
+        "shapeColor": "#E2D6C2",
+        "shapeX": 300
+      },
+      "duration": 5.41,
+      "actors": [
+        {
+          "id": "sam",
+          "rig": "sam",
+          "x": 960,
+          "facing": 1,
+          "prop": "drill"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 0.05,
+          "t1": 1.88,
+          "params": {
+            "motion": "present"
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 0.05,
+          "t1": 1.88,
+          "params": {
+            "emotion": "worried"
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 2.03,
+          "t1": 3.23,
+          "params": {
+            "emotion": "shocked"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 3.23,
+          "t1": 3.53,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 3.33,
+          "t1": 4.91,
+          "params": {
+            "motion": "shrug"
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 3.54,
+          "t1": 4.91,
+          "params": {
+            "emotion": "shocked"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "sams-home",
+      "caption": {
+        "text": "A new drill costs sixty pounds, and Sam looks shocked.",
+        "position": "bottom"
+      },
+      "description": "Sam holds the new drill, shocked at the sixty-pound price."
+    },
+    {
+      "id": "scene-3",
+      "line": "Sam opens Borrow and finds a drill two doors down.",
+      "mentions": [
+        {
+          "castId": "sam",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "castId": "borrow-app",
+          "start": 10,
+          "end": 16
+        },
+        {
+          "castId": "drill",
+          "start": 27,
+          "end": 34
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F5F2EC",
+        "floor": "#ECE8DF",
+        "shape": "disc",
+        "shapeColor": "#DED6C8",
+        "shapeX": 1600
+      },
+      "duration": 6.93,
+      "actors": [
+        {
+          "id": "sam",
+          "rig": "sam",
+          "x": 960,
+          "facing": 1,
+          "prop": "borrow-app"
+        },
+        {
+          "id": "drill",
+          "rig": "drill",
+          "x": 1621,
+          "y": 676
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 0.05,
+          "t1": 2.01,
+          "params": {
+            "motion": "think",
+            "speed": 1.02
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 0.05,
+          "t1": 2.05,
+          "params": {
+            "emotion": "worried"
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 2.05,
+          "t1": 2.35,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 2.16,
+          "t1": 3.56,
+          "params": {
+            "motion": "press",
+            "speed": 1.02
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 3.73,
+          "t1": 4.63,
+          "params": {
+            "x": 1401
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "drill",
+          "verb": "do",
+          "t0": 3.88,
+          "t1": 5.85,
+          "params": {
+            "motion": "pulse",
+            "speed": 1.02
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 4.63,
+          "t1": 6.43,
+          "params": {
+            "motion": "present",
+            "speed": 1.02
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 4.63,
+          "t1": 6.43,
+          "params": {
+            "emotion": "happy"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "sams-home",
+      "caption": {
+        "text": "Sam opens Borrow and finds a drill two doors down.",
+        "position": "bottom"
+      },
+      "description": "Sam opens Borrow on her phone and finds a drill two doors down. She is happy."
+    },
+    {
+      "id": "scene-4",
+      "line": "Maria hands her a drill at the front door.",
+      "mentions": [
+        {
+          "castId": "maria",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "castId": "sam",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "castId": "drill",
+          "start": 16,
+          "end": 23
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F4F1EA",
+        "floor": "#EBE6DC",
+        "shape": "arch",
+        "shapeColor": "#E0D8C8",
+        "shapeX": 250
+      },
+      "duration": 7.72,
+      "actors": [
+        {
+          "id": "shelf",
+          "rig": "shelf",
+          "x": 645
+        },
+        {
+          "id": "sam",
+          "rig": "sam",
+          "x": 960,
+          "facing": -1
+        },
+        {
+          "id": "maria",
+          "rig": "maria",
+          "prop": "drill"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "maria",
+          "verb": "enter",
+          "t0": 0,
+          "t1": 1.39,
+          "params": {
+            "from": "right",
+            "x": 1192
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 0.09,
+          "t1": 0.6,
+          "params": {
+            "x": 852
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 0.6,
+          "t1": 1.8,
+          "params": {
+            "emotion": "worried"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "maria",
+          "verb": "do",
+          "t0": 1.39,
+          "t1": 2.47,
+          "params": {
+            "motion": "nod",
+            "speed": 1.16
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 1.6,
+          "t1": 2.68,
+          "params": {
+            "motion": "nod",
+            "speed": 1.16
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 1.8,
+          "t1": 2.1,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "maria",
+          "verb": "move",
+          "t0": 2.47,
+          "t1": 2.99,
+          "params": {
+            "x": 1067
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "maria",
+          "verb": "give",
+          "t0": 2.99,
+          "t1": 4.2,
+          "params": {
+            "to": "sam"
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 4.2,
+          "t1": 4.98,
+          "params": {
+            "emotion": "warm"
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "maria",
+          "verb": "move",
+          "t0": 4.46,
+          "t1": 4.98,
+          "params": {
+            "x": 1192
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "sam",
+          "verb": "hold",
+          "t0": 4.98,
+          "t1": 6.01,
+          "params": {
+            "prop": "drill",
+            "at": "overhead"
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 4.98,
+          "t1": 7.22,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "maria",
+          "verb": "face",
+          "t0": 5.39,
+          "t1": 5.74,
+          "params": {
+            "dir": "left"
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "maria",
+          "verb": "do",
+          "t0": 5.78,
+          "t1": 7.22,
+          "params": {
+            "motion": "clap",
+            "speed": 1.16
+          }
+        },
+        {
+          "id": "c15",
+          "actor": "sam",
+          "verb": "hold",
+          "t0": 6.36,
+          "t1": 6.62,
+          "params": {
+            "prop": "drill",
+            "at": "hand"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "sams-home",
+      "caption": {
+        "text": "Maria hands her a drill at the front door.",
+        "position": "bottom"
+      },
+      "description": "Maria hands Sam a drill at the front door. Sam holds it up, happy, and Maria claps."
+    },
+    {
+      "id": "scene-5",
+      "line": "By evening the shelf is up, and Sam brings Maria a cake.",
+      "mentions": [
+        {
+          "castId": "shelf",
+          "start": 11,
+          "end": 20
+        },
+        {
+          "castId": "sam",
+          "start": 32,
+          "end": 35
+        },
+        {
+          "castId": "maria",
+          "start": 43,
+          "end": 48
+        },
+        {
+          "castId": "cake",
+          "start": 49,
+          "end": 55
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F7F2EE",
+        "floor": "#EFE8E2",
+        "shape": "window",
+        "shapeColor": "#E6D8D0",
+        "shapeX": 1550
+      },
+      "duration": 7.83,
+      "actors": [
+        {
+          "id": "shelf",
+          "rig": "shelf",
+          "x": 645
+        },
+        {
+          "id": "sam",
+          "rig": "sam",
+          "x": 960,
+          "facing": 1,
+          "prop": "cake"
+        },
+        {
+          "id": "maria",
+          "rig": "maria",
+          "x": 1275,
+          "facing": -1
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 0.08,
+          "t1": 0.56,
+          "params": {
+            "x": 852
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "maria",
+          "verb": "move",
+          "t0": 0.16,
+          "t1": 0.64,
+          "params": {
+            "x": 1192
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 0.56,
+          "t1": 1.76,
+          "params": {
+            "emotion": "proud"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "maria",
+          "verb": "do",
+          "t0": 0.94,
+          "t1": 1.94,
+          "params": {
+            "motion": "nod",
+            "speed": 1.25
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 1.44,
+          "t1": 1.92,
+          "params": {
+            "x": 977
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "sam",
+          "verb": "emote",
+          "t0": 1.76,
+          "t1": 2.06,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "sam",
+          "verb": "give",
+          "t0": 1.92,
+          "t1": 3.04,
+          "params": {
+            "to": "maria"
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "maria",
+          "verb": "emote",
+          "t0": 3.04,
+          "t1": 4.24,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "sam",
+          "verb": "move",
+          "t0": 3.2,
+          "t1": 3.68,
+          "params": {
+            "x": 852
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 3.68,
+          "t1": 5.14,
+          "params": {
+            "motion": "present",
+            "speed": 1.25
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "maria",
+          "verb": "do",
+          "t0": 4.06,
+          "t1": 5.52,
+          "params": {
+            "motion": "cheer",
+            "speed": 1.25
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "maria",
+          "verb": "emote",
+          "t0": 4.24,
+          "t1": 4.54,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "sam",
+          "verb": "face",
+          "t0": 5.5,
+          "t1": 5.82,
+          "params": {
+            "dir": "right"
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "maria",
+          "verb": "hold",
+          "t0": 5.52,
+          "t1": 6.48,
+          "params": {
+            "prop": "cake",
+            "at": "overhead"
+          }
+        },
+        {
+          "id": "c15",
+          "actor": "sam",
+          "verb": "do",
+          "t0": 5.86,
+          "t1": 6.93,
+          "params": {
+            "motion": "clap",
+            "speed": 1.56
+          }
+        }
+      ],
+      "camera": [],
+      "place": "marias-doorstep",
+      "time": "dusk",
+      "caption": {
+        "text": "By evening the shelf is up, and Sam brings Maria a cake.",
+        "position": "bottom"
+      },
+      "description": "The shelf is up. Sam gives Maria a cake, and Maria is happy."
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "scope": {
+        "kind": "character",
+        "castId": "sam"
+      },
+      "text": "Give her a red scarf",
+      "status": "applied",
+      "changes": [
+        {
+          "id": "change-f98dde00",
+          "summary": "She wears a red scarf around her neck",
+          "ops": [
+            {
+              "target": {
+                "kind": "cast",
+                "id": "sam"
+              },
+              "op": "add",
+              "path": "/spec/extras/-",
+              "value": {
+                "id": "red-scarf",
+                "label": "red scarf",
+                "attach": "neck",
+                "layer": "front",
+                "svg": "<path d=\"M-19 -152 Q0 -158 19 -152 L19 -140 Q0 -146 -19 -140 Z\" fill=\"#B5533C\" stroke=\"#8E3F2E\" stroke-width=\"1\" stroke-linejoin=\"round\"/><path d=\"M-9 -142 L-2 -142 L-4 -118 L-11 -118 Z\" fill=\"#B5533C\" stroke=\"#8E3F2E\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+              }
+            }
+          ],
+          "inverse": [
+            {
+              "op": "remove",
+              "path": "/spec/extras/2",
+              "target": {
+                "kind": "cast",
+                "id": "sam"
+              }
+            }
+          ]
+        }
+      ],
+      "undone": [],
+      "reply": "I gave her a red scarf around her neck and kept the rest as it was.",
+      "at": "2026-12-16T07:20:55.150Z"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "2f5b0f74-fb78-4df5-b782-a0437d2fca15",
+      "department": "breakdown",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 11326,
+      "inputTokens": 4347,
+      "outputTokens": 5216,
+      "cost": 0.008429534999999998,
+      "attempts": 2,
+      "at": "2026-12-16T07:20:12.437Z"
+    },
+    {
+      "id": "1c77a0e8-1ff4-484b-a237-043fb3e421ed",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "borrow-app",
+      "ms": 3538,
+      "inputTokens": 819,
+      "outputTokens": 1551,
+      "cost": 0.00246531,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:15.983Z"
+    },
+    {
+      "id": "67d90909-3f05-4758-8465-e3d3fbd7040f",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "sam",
+      "ms": 4404,
+      "inputTokens": 1768,
+      "outputTokens": 2584,
+      "cost": 0.0040465499999999995,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:16.849Z"
+    },
+    {
+      "id": "34d0efdf-1fd9-416d-87e2-0925f63860a7",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "sam",
+      "ms": 143,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:16.992Z"
+    },
+    {
+      "id": "d827e598-3f26-43d1-b98d-25094fb9b859",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "target": "maria",
+      "ms": 5635,
+      "inputTokens": 1718,
+      "outputTokens": 479,
+      "cost": 0.0004971999999999999,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:18.077Z"
+    },
+    {
+      "id": "ab9dd137-79f7-43bf-85ab-a6cb7b1091d0",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "maria",
+      "ms": 145,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:18.223Z"
+    },
+    {
+      "id": "75c6f971-2a1b-4b5a-96f4-3c15cd7bfe4f",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "drill",
+      "ms": 3182,
+      "inputTokens": 823,
+      "outputTokens": 1235,
+      "cost": 0.001974435,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:19.167Z"
+    },
+    {
+      "id": "49e12887-402a-45b8-b73c-6964fefc2968",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "shelf",
+      "ms": 2553,
+      "inputTokens": 814,
+      "outputTokens": 1428,
+      "cost": 0.00226056,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:19.547Z"
+    },
+    {
+      "id": "4c49b44d-4581-4c9d-a5c8-56b4c064cff8",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "target": "cake",
+      "ms": 4573,
+      "inputTokens": 773,
+      "outputTokens": 370,
+      "cost": 0.00030094999999999997,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:22.797Z"
+    },
+    {
+      "id": "39aca418-a8a6-4254-bc52-f883e32e11d0",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "sams-home",
+      "ms": 6445,
+      "inputTokens": 3608,
+      "outputTokens": 5547,
+      "cost": 0.0096735,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:25.623Z"
+    },
+    {
+      "id": "c7b1cc9d-7a38-4832-b733-db6fec36ef21",
+      "department": "drawing",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "marias-doorstep",
+      "ms": 18411,
+      "inputTokens": 3209,
+      "outputTokens": 12123,
+      "cost": 0.01830228,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:37.969Z"
+    },
+    {
+      "id": "500ecd0e-a55d-48c8-939d-3929f92d1ecc",
+      "department": "animation",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "scene-1",
+      "ms": 6501,
+      "inputTokens": 2509,
+      "outputTokens": 5114,
+      "cost": 0.00785703,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:44.514Z"
+    },
+    {
+      "id": "4fe195a2-f709-4176-b806-0b387619e3b7",
+      "department": "animation",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "scene-2",
+      "ms": 8038,
+      "inputTokens": 2477,
+      "outputTokens": 5815,
+      "cost": 0.008812005,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:46.047Z"
+    },
+    {
+      "id": "6e17212d-4e6d-4d6d-aaf9-11c82c22d56e",
+      "department": "animation",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "scene-4",
+      "ms": 3578,
+      "inputTokens": 2481,
+      "outputTokens": 2090,
+      "cost": 0.0032260049999999997,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:48.140Z"
+    },
+    {
+      "id": "5cfc07d0-d931-4402-b3e4-56c7b95b99e5",
+      "department": "animation",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "scene-3",
+      "ms": 15042,
+      "inputTokens": 2483,
+      "outputTokens": 14924,
+      "cost": 0.02256228,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:53.049Z"
+    },
+    {
+      "id": "9838cca4-0153-4231-95e3-1a65ed848660",
+      "department": "animation",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "scene-5",
+      "ms": 9060,
+      "inputTokens": 2536,
+      "outputTokens": 8119,
+      "cost": 0.01229013,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:55.150Z"
+    },
+    {
+      "id": "4c0d424e-66f3-41cb-b22a-f260182a976f",
+      "department": "notes",
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "target": "sam",
+      "ms": 1732,
+      "inputTokens": 3140,
+      "outputTokens": 469,
+      "cost": 0.00187218,
+      "attempts": 1,
+      "at": "2026-12-16T07:20:56.892Z"
+    }
+  ]
+}

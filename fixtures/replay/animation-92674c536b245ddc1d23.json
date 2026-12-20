@@ -1,0 +1,18 @@
+{
+  "key": "92674c536b245ddc1d23",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:16:53.386Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"start\":[\"founder\"],\"holding\":{\"founder\":\"story\"},\"beats\":[{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"founder\",\"master\"],\"acts\":[{\"who\":\"founder\",\"does\":\"present\",\"to\":\"master\"},{\"who\":\"master\",\"does\":\"wave\",\"to\":\"founder\"}]},{\"kind\":\"action\",\"seconds\":1.8,\"lineup\":[\"founder\",\"master\"],\"acts\":[{\"who\":\"founder\",\"does\":\"give\",\"to\":\"master\"},{\"who\":\"master\",\"does\":\"nod\",\"to\":\"founder\"}]},{\"kind\":\"reaction\",\"seconds\":1.5,\"lineup\":[\"founder\",\"master\"],\"acts\":[{\"who\":\"master\",\"does\":\"present\",\"to\":\"founder\"},{\"who\":\"founder\",\"does\":\"nod\",\"to\":\"master\"}]},{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"founder\",\"master\"],\"acts\":[]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3912,
+      "inputTokens": 2390,
+      "outputTokens": 2086,
+      "reasoningTokens": 1881,
+      "cost": 0.012880799999999998
+    }
+  }
+}

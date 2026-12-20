@@ -1,0 +1,18 @@
+{
+  "key": "b4e877b85f8bcfc73bf8",
+  "department": "animation",
+  "recordedAt": "2026-12-16T16:39:48.361Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\n\"start\": [\"rosa\", \"bread\"],\n\"holding\": {},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 1.5, \"lineup\": [\"rosa\", \"bread\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"wave\", \"face\": \"warm\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"rosa\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"lift\", \"prop\": \"bread\", \"face\": \"proud\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.8, \"lineup\": [\"rosa\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"present\", \"face\": \"happy\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"rosa\"], \"acts\": [] }\n],\n\"description\": \"Rosa lifts the golden loaf overhead, proud, and shows it to the street. The bread glows warm in the morning light.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 9043,
+      "inputTokens": 2477,
+      "outputTokens": 769,
+      "reasoningTokens": 528,
+      "cost": 0.0068514
+    }
+  }
+}

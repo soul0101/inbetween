@@ -1,0 +1,18 @@
+{
+  "key": "ae8bc24541bc2ed048f7",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:14.791Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\"build\":{\"height\":1,\"width\":1,\"head\":1,\"limb\":1},\"skin\":\"#C08A63\",\"hair\":{\"style\":\"afro\",\"color\":\"#6B3F26\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#2E211A\",\"top\":{\"style\":\"hoodie\",\"color\":\"#3E4044\",\"sleeve\":\"long\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4A5560\"},\"shoes\":\"#2C2A28\",\"extras\":[{\"id\":\"headphones\",\"label\":\"headphones\",\"attach\":\"head\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M -26 -178 C -26 -204 26 -204 26 -178\\\" fill=\\\"none\\\" stroke=\\\"#8A8178\\\" stroke-width=\\\"4\\\" stroke-linecap=\\\"round\\\"/><rect x=\\\"-31\\\" y=\\\"-184\\\" width=\\\"10\\\" height=\\\"18\\\" rx=\\\"4\\\" fill=\\\"#8A8178\\\"/><rect x=\\\"21\\\" y=\\\"-184\\\" width=\\\"10\\\" height=\\\"18\\\" rx=\\\"4\\\" fill=\\\"#8A8178\\\"/><rect x=\\\"-29\\\" y=\\\"-181\\\" width=\\\"6\\\" height=\\\"12\\\" rx=\\\"3\\\" fill=\\\"#B0A69A\\\"/><rect x=\\\"23\\\" y=\\\"-181\\\" width=\\\"6\\\" height=\\\"12\\\" rx=\\\"3\\\" fill=\\\"#B0A69A\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3839,
+      "inputTokens": 1738,
+      "outputTokens": 2722,
+      "reasoningTokens": 2387,
+      "cost": 0.013589472
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "8e6c3920af3a6fdbb92b",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T16:57:59.601Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\n\"build\": { \"height\": 0.95, \"width\": 0.9, \"head\": 1.0, \"limb\": 0.9 },\n\"skin\": \"#C68B6B\",\n\"hair\": { \"style\": \"bun\", \"color\": \"#A7A39B\" },\n\"face\": { \"brows\": true, \"glasses\": \"none\", \"beard\": \"none\", \"moustache\": false },\n\"eye\": \"#4A3B2E\",\n\"top\": { \"style\": \"apron\", \"color\": \"#D2BC94\", \"sleeve\": \"long\", \"trim\": \"#F4F0E4\" },\n\"bottom\": { \"style\": \"skirt\", \"color\": \"#6E5A66\" },\n\"shoes\": \"#8A5A44\",\n\"extras\": [\n{ \"id\": \"white-apron-bib\", \"label\": \"white apron bib\", \"attach\": \"chest\", \"layer\": \"front\", \"svg\": \"<g><path d=\\\"M -12 -150 L 12 -150 L 12 -118 L -12 -118 Z\\\" fill=\\\"#F4F0E4\\\"/><path d=\\\"M -8 -150 L 0 -158 L 8 -150\\\" fill=\\\"none\\\" stroke=\\\"#F4F0E4\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/></g>\" },\n{ \"id\": \"white-apron-skirt\", \"label\": \"white apron skirt\", \"attach\": \"hips\", \"layer\": \"front\", \"svg\": \"<g><rect x=\\\"-21\\\" y=\\\"-110\\\" width=\\\"42\\\" height=\\\"54\\\" rx=\\\"2\\\" fill=\\\"#F4F0E4\\\"/><path d=\\\"M -8 -84 L 8 -84\\\" stroke=\\\"#DDD6C4\\\" stroke-width=\\\"2\\\" stroke-linecap=\\\"round\\\"/></g>\" },\n{ \"id\": \"rolling-pin\", \"label\": \"rolling pin\", \"attach\": \"handR\", \"layer\": \"front\", \"svg\": \"<g><rect x=\\\"13\\\" y=\\\"-85\\\" width=\\\"26\\\" height=\\\"9\\\" rx=\\\"4.5\\\" fill=\\\"#B98A5E\\\" stroke=\\\"#9A6E48\\\" stroke-width=\\\"1\\\"/><rect x=\\\"7\\\" y=\\\"-83\\\" width=\\\"7\\\" height=\\\"5\\\" rx=\\\"2.5\\\" fill=\\\"#9A6E48\\\"/><rect x=\\\"38\\\" y=\\\"-83\\\" width=\\\"7\\\" height=\\\"5\\\" rx=\\\"2.5\\\" fill=\\\"#9A6E48\\\"/></g>\" }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 9874,
+      "inputTokens": 1642,
+      "outputTokens": 1581,
+      "reasoningTokens": 1013,
+      "cost": 0.0010368
+    }
+  }
+}

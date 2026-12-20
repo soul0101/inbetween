@@ -1,0 +1,18 @@
+{
+  "key": "c5a0c57c8aba8db64d25",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:07.819Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"build\":{\"height\":0.9,\"width\":1.0,\"head\":1.0,\"limb\":0.95},\"skin\":\"#C89B7B\",\"hair\":{\"style\":\"cap\",\"color\":\"#A7A39B\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#3B2E2A\",\"top\":{\"style\":\"apron\",\"color\":\"#6E8CAB\",\"sleeve\":\"long\",\"trim\":\"#D8CBB3\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4A4F55\"},\"shoes\":\"#3A3632\",\"extras\":[{\"id\":\"tool-belt\",\"label\":\"Tool belt\",\"attach\":\"hips\",\"layer\":\"front\",\"svg\":\"<rect x=\\\"-27\\\" y=\\\"-90\\\" width=\\\"54\\\" height=\\\"8\\\" rx=\\\"2\\\" fill=\\\"#7A5C43\\\"/><rect x=\\\"-4\\\" y=\\\"-91\\\" width=\\\"8\\\" height=\\\"10\\\" rx=\\\"1\\\" fill=\\\"#C2B49A\\\"/><rect x=\\\"-24\\\" y=\\\"-84\\\" width=\\\"14\\\" height=\\\"18\\\" rx=\\\"2\\\" fill=\\\"#6B4F3A\\\"/><rect x=\\\"10\\\" y=\\\"-84\\\" width=\\\"14\\\" height=\\\"18\\\" rx=\\\"2\\\" fill=\\\"#6B4F3A\\\"/><rect x=\\\"-21\\\" y=\\\"-80\\\" width=\\\"8\\\" height=\\\"3\\\" rx=\\\"1\\\" fill=\\\"#8E7358\\\"/><rect x=\\\"13\\\" y=\\\"-80\\\" width=\\\"8\\\" height=\\\"3\\\" rx=\\\"1\\\" fill=\\\"#8E7358\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 5077,
+      "inputTokens": 1770,
+      "outputTokens": 1248,
+      "reasoningTokens": 869,
+      "cost": 0.002038155
+    }
+  }
+}

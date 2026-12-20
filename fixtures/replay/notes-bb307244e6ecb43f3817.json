@@ -1,0 +1,18 @@
+{
+  "key": "bb307244e6ecb43f3817",
+  "department": "notes",
+  "recordedAt": "2026-12-15T15:17:37.672Z",
+  "hint": "The note is about scene \"scene-4\".\n\nNote: \"Make them arrive one after another, and faster\"\n\nDocuments you may patch:\n\nTa",
+  "result": {
+    "text": "{\"changes\":[{\"summary\":\"Each quick hand walks in faster, still arriving one after another.\",\"ops\":[{\"target\":{\"kind\":\"scene\",\"id\":\"scene-4\"},\"op\":\"replace\",\"path\":\"/clips/0/t1\",\"value\":1.3},{\"target\":{\"kind\":\"scene\",\"id\":\"scene-4\"},\"op\":\"replace\",\"path\":\"/clips/3/t1\",\"value\":1.35},{\"target\":{\"kind\":\"scene\",\"id\":\"scene-4\"},\"op\":\"replace\",\"path\":\"/clips/4/t1\",\"value\":1.4},{\"target\":{\"kind\":\"scene\",\"id\":\"scene-4\"},\"op\":\"replace\",\"path\":\"/clips/5/t1\",\"value\":1.45}]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 5680,
+      "inputTokens": 9618,
+      "outputTokens": 5365,
+      "reasoningTokens": 5206,
+      "cost": 0.037293599999999996
+    }
+  }
+}

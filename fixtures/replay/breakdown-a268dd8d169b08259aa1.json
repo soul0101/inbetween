@@ -1,0 +1,18 @@
+{
+  "key": "a268dd8d169b08259aa1",
+  "department": "breakdown",
+  "recordedAt": "2026-12-16T05:44:07.010Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"cast\":{\"founder\":\"Brings a tale with no animator. Teal blazer, grey bun, round glasses.\",\"master\":\"Sketches every figure once. Mustard apron, white beard, pencil.\",\"quick-hands\":\"Animates the drawn figures. Four in blue overalls, white gloves, red caps.\",\"nexus\":\"Assigns the work so the film is done before the coffee cools. Navy suit, headset, clipboard.\",\"story\":\"The tale the Founder brings. Bound pages, red cover.\",\"coffee\":\"Sits by the Founder while the film is finished. Steaming mug, white ceramic.\",\"film\":\"The finished reel that shows the work is done. Silver canister, film reel.\",\"drawn-character\":\"A figure the Master sketches once. Paper sheet, ink outline.\",\"studio\":\"Where the tale becomes a film. Drawing desks, light tables, paper shelves.\"},\"scenes\":{\"scene-1\":\"The Founder holds up the Story and talks, worried; her coffee steams beside her.\",\"scene-2\":\"The Master arrives; the Founder hands over the Story.\",\"scene-3\":\"The Master sketches a figure while the Founder claps; she hands over the Drawn Character.\",\"scene-4\":\"The Quick Hands cheer, happy, while the Master studies the Drawn Character and claps.\",\"scene-5\":\"The Film glows; Nexus assigns the work, proud, and the Founder claps by her coffee.\"}}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 4199,
+      "inputTokens": 866,
+      "outputTokens": 2855,
+      "reasoningTokens": 2547,
+      "cost": 0.00460137
+    }
+  }
+}

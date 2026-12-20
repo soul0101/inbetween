@@ -1,0 +1,46 @@
+{
+ "part": "product",
+ "partDuration": 11.5,
+ "speechEndsAt": 11.66,
+ "proposedLastCueEnd": 11.96,
+ "overrun": 0.46,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 8,
+   "text": "You paste a script, and a team of models makes the parts of a film:",
+   "oldAt": 0.2,
+   "oldEnd": 3.6,
+   "newAt": 0,
+   "newEnd": 3.92,
+   "matched": "15/15"
+  },
+  {
+   "cue": 9,
+   "text": "the cast, the sets, the staging.",
+   "oldAt": 3.6,
+   "oldEnd": 5.8,
+   "newAt": 3.92,
+   "newEnd": 6.26,
+   "matched": "6/6"
+  },
+  {
+   "cue": 10,
+   "text": "Code rigs and animates them, so the film is consistent",
+   "oldAt": 6,
+   "oldEnd": 8.8,
+   "newAt": 6.46,
+   "newEnd": 9.14,
+   "matched": "10/10"
+  },
+  {
+   "cue": 11,
+   "text": "and every piece can be changed with a sentence.",
+   "oldAt": 8.8,
+   "oldEnd": 11.3,
+   "newAt": 9.14,
+   "newEnd": 11.96,
+   "matched": "9/9"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "c383320102a5aa694dd3",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:16.122Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"realCm\": 20, \"use\": \"table\", \"svg\": \"<g><ellipse cx=\\\"70\\\" cy=\\\"104\\\" rx=\\\"58\\\" ry=\\\"11\\\" fill=\\\"#E9E2D2\\\" stroke=\\\"#CFC6B2\\\" stroke-width=\\\"2\\\"/><rect x=\\\"28\\\" y=\\\"58\\\" width=\\\"84\\\" height=\\\"44\\\" rx=\\\"8\\\" fill=\\\"#E0C49A\\\"/><path d=\\\"M28 58 A42 13 0 0 1 112 58 L112 70 Q106 84 100 74 Q94 88 88 76 Q82 86 76 74 Q70 88 64 76 Q58 86 52 74 Q46 88 40 76 Q34 84 28 70 Z\\\" fill=\\\"#DBA7AC\\\"/><path d=\\\"M70 32 Q71 24 77 19\\\" fill=\\\"none\\\" stroke=\\\"#6E5B4A\\\" stroke-width=\\\"2.5\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"70\\\" cy=\\\"40\\\" r=\\\"8.5\\\" fill=\\\"#A34352\\\"/><ellipse cx=\\\"67\\\" cy=\\\"37\\\" rx=\\\"2.6\\\" ry=\\\"2\\\" fill=\\\"#C0757F\\\"/></g>\", \"width\": 140, \"height\": 120}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 6259,
+      "inputTokens": 815,
+      "outputTokens": 3494,
+      "reasoningTokens": 3190,
+      "cost": 0.005359935
+    }
+  }
+}

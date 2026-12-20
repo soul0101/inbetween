@@ -1,0 +1,70 @@
+{
+  "bpm": 92.0,
+  "beat_s": 0.6521739130434783,
+  "bar_s": 2.608695652173913,
+  "key": "D major",
+  "progression": "Dmaj9 - A(add9) - Bm9 - Gmaj9(6), one bar each",
+  "sections": [
+    {
+      "name": "intro_sparse_tense",
+      "start": 0.0,
+      "end": 27.0,
+      "note": "pulsing low piano D + dark Dsus4/Asus4 pad, filtered"
+    },
+    {
+      "name": "lift",
+      "start": 27.0,
+      "end": 30.5,
+      "note": "full chords enter, pad filter opens over ~3.5 s; downbeat at 27.0"
+    },
+    {
+      "name": "groove",
+      "start": 27.0,
+      "end": 200.0,
+      "note": "steady groove; variation block changes every 8 bars (stab rhythm, hats, bass pickup)"
+    },
+    {
+      "name": "groove_thin",
+      "start": 200.0,
+      "end": 232.0,
+      "note": "stabs simplified, hats drop out"
+    },
+    {
+      "name": "cadence_resolve",
+      "start": 232.0,
+      "end": 240.0,
+      "note": "IV (232.0) - V (233.3) - I (234.6) then decay to silence"
+    }
+  ],
+  "variation_boundaries_s": [
+    47.87,
+    68.739,
+    89.609,
+    110.478,
+    131.348,
+    152.217,
+    173.087,
+    193.957
+  ],
+  "bar_downbeats_from_lift_s": [
+    27.0,
+    29.609,
+    32.217,
+    34.826,
+    37.435,
+    40.043,
+    42.652,
+    45.261
+  ],
+  "loop": {
+    "file": "music-loop.wav",
+    "bars": 16,
+    "duration_s": 41.7391
+  },
+  "music_bed": {
+    "file": "music-bed.wav",
+    "duration_s": 240.0,
+    "lufs": -18.0,
+    "true_peak_dbtp": -5.4
+  }
+}

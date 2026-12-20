@@ -1,0 +1,18 @@
+{
+  "key": "308d95cafa4767373368",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:19.563Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"build\":{\"height\":0.9,\"width\":1.0,\"head\":1.0,\"limb\":0.95},\"skin\":\"#C68B6A\",\"hair\":{\"style\":\"long\",\"color\":\"#8E3F24\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#3B2A22\",\"top\":{\"style\":\"apron\",\"color\":\"#6E8CAB\",\"sleeve\":\"short\",\"trim\":\"#3F5F7A\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4F6F8F\"},\"shoes\":\"#6B5A4A\",\"extras\":[{\"id\":\"red-cap\",\"label\":\"red cap\",\"attach\":\"head\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M -26 -194 Q 0 -218 26 -194 L 26 -188 Q 0 -198 -26 -188 Z\\\" fill=\\\"#B5533C\\\"/><path d=\\\"M -30 -191 Q 0 -198 30 -191 L 30 -186 Q 0 -193 -30 -186 Z\\\" fill=\\\"#9E4634\\\"/><circle cx=\\\"0\\\" cy=\\\"-207\\\" r=\\\"2.5\\\" fill=\\\"#D9A08A\\\"/>\"},{\"id\":\"white-glove-right\",\"label\":\"white glove\",\"attach\":\"handR\",\"layer\":\"front\",\"svg\":\"<ellipse cx=\\\"27\\\" cy=\\\"-80\\\" rx=\\\"7\\\" ry=\\\"6\\\" fill=\\\"#F2EFE6\\\"/><rect x=\\\"22\\\" y=\\\"-86\\\" width=\\\"10\\\" height=\\\"5\\\" rx=\\\"2\\\" fill=\\\"#E6E0D4\\\"/><circle cx=\\\"33\\\" cy=\\\"-78\\\" r=\\\"2.5\\\" fill=\\\"#F2EFE6\\\"/>\"},{\"id\":\"white-glove-left\",\"label\":\"white glove\",\"attach\":\"handL\",\"layer\":\"front\",\"svg\":\"<ellipse cx=\\\"-27\\\" cy=\\\"-80\\\" rx=\\\"7\\\" ry=\\\"6\\\" fill=\\\"#F2EFE6\\\"/><rect x=\\\"-32\\\" y=\\\"-86\\\" width=\\\"10\\\" height=\\\"5\\\" rx=\\\"2\\\" fill=\\\"#E6E0D4\\\"/><circle cx=\\\"-33\\\" cy=\\\"-78\\\" r=\\\"2.5\\\" fill=\\\"#F2EFE6\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 4320,
+      "inputTokens": 1738,
+      "outputTokens": 2747,
+      "reasoningTokens": 2220,
+      "cost": 0.0152712
+    }
+  }
+}

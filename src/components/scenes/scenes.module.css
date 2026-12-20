@@ -1,0 +1,366 @@
+/* Scene screen. */
+.screen {
+  height: 100%;
+  padding: 16px 20px 20px;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  min-height: 0;
+}
+.say {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.say p {
+  font-size: 16px;
+  letter-spacing: -0.005em;
+}
+.say span {
+  color: var(--ink2);
+  font-size: 13px;
+}
+.fit {
+  container-type: size;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+.pic {
+  position: relative;
+  width: min(100cqw, 100cqh * 16 / 9);
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+  background: var(--paper);
+  transition: background-color 400ms var(--ease);
+}
+.pic > svg,
+.pic > div > svg {
+  display: block;
+}
+.deepFrame {
+  background: var(--well);
+  overflow: visible;
+  box-shadow: none;
+}
+.depthBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: rgba(255, 253, 248, 0.92);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.depthBtn.on {
+  background: var(--ink);
+  color: #fff;
+}
+.frameState {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink2);
+  background: rgba(244, 239, 230, 0.6);
+  z-index: 3;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Sidebar: scenes and layers */
+.scenes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1px;
+}
+.scn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: var(--r6);
+  color: var(--ink2);
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+  text-align: left;
+}
+.scn:hover {
+  background: var(--wash);
+}
+.scn.on {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.num {
+  font: 400 11px var(--mono);
+  color: var(--ink3);
+  width: 10px;
+  flex: none;
+}
+.sc {
+  width: 44px;
+  height: 25px;
+  border-radius: 3px;
+  flex: none;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+  background: var(--wash);
+}
+.sc svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.sc.pending {
+  opacity: 0.55;
+}
+.t {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.layers {
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 6px;
+}
+.grp {
+  font-size: 11px;
+  color: var(--ink3);
+  padding: 6px 4px 4px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dkey {
+  font: 400 11px var(--mono);
+  color: var(--ink3);
+  width: 20px;
+  height: 18px;
+  border-radius: 4px;
+}
+.dkey:hover {
+  color: var(--ink);
+  background: var(--wash);
+}
+.dkey.on {
+  background: var(--ink);
+  color: #fff;
+}
+
+.empty {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink2);
+}
+
+/* Timeline */
+.tl {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  height: min(var(--tlh), 30vh);
+  padding: 10px 12px 12px;
+  /* Fills the height left under the stage (one size for the whole film); tracks scroll inside. */
+  min-height: 0;
+  overflow: auto;
+  position: relative;
+}
+.grid {
+  min-height: 100%;
+  align-content: start;
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  row-gap: 4px;
+  align-items: center;
+  position: relative;
+}
+.transport,
+.ruler {
+  position: sticky;
+  top: -10px;
+  z-index: 3;
+  background: var(--paper);
+}
+.transport {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  margin-bottom: 2px;
+}
+.time {
+  font: 400 11px var(--mono);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.time span {
+  color: var(--ink2);
+}
+.ruler {
+  position: relative;
+  height: 32px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid var(--line);
+  cursor: col-resize;
+  touch-action: none;
+}
+.ruler span {
+  position: absolute;
+  bottom: 4px;
+  padding-left: 5px;
+  font: 400 10.5px/1 var(--mono);
+  color: var(--ink2);
+  pointer-events: none;
+}
+.ruler span::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 1px;
+  height: 12px;
+  background: var(--line2);
+}
+.who {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  font-size: 12px;
+  color: var(--ink2);
+  text-align: left;
+  border-radius: 6px;
+  padding-right: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  transition: color var(--fast) var(--ease);
+}
+.who.on {
+  color: var(--ink);
+  font-weight: 600;
+}
+.whoHead {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.whoName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lane {
+  position: relative;
+  min-height: 28px;
+  border-radius: 6px;
+  transition: background var(--fast) var(--ease);
+}
+.lane.on {
+  background: var(--wash);
+}
+.blk {
+  position: absolute;
+  height: 24px;
+  border-radius: 5px;
+  background: var(--wash);
+  color: var(--ink2);
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background var(--mid) var(--ease), box-shadow var(--fast) var(--ease);
+}
+.blk:hover {
+  box-shadow: inset 0 0 0 1px var(--line2);
+}
+.blk.changed {
+  background: var(--fresh);
+}
+.blk.on {
+  background: var(--butter);
+  color: var(--ink);
+}
+.heads {
+  position: absolute;
+  z-index: 4;
+  left: 118px;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+.gridlines {
+  position: absolute;
+  left: 118px;
+  right: 0;
+  top: 34px;
+  bottom: 0;
+  pointer-events: none;
+}
+.gridlines i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+.playhead {
+  position: absolute;
+  top: 24px;
+  bottom: 0;
+  width: 1.5px;
+  margin-left: -0.75px;
+  background: var(--ink);
+}
+.playhead::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -4px;
+  width: 9.5px;
+  height: 9.5px;
+  border-radius: 2.5px;
+  background: var(--ink);
+}
+
+/* Face-only clips (emotes): lighter than body clips, on their own row. */
+.blk.face {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--line2);
+  color: var(--ink2);
+  font-style: normal;
+}
+.blk.face:hover {
+  box-shadow: inset 0 0 0 1px var(--ink2);
+  color: var(--ink);
+}
+.blk.face {
+  font-size: 10.5px;
+  color: var(--ink3);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.blk.face.changed {
+  background: var(--fresh);
+}
+.blk.face.on {
+  background: var(--butter);
+  box-shadow: none;
+  color: var(--ink);
+}

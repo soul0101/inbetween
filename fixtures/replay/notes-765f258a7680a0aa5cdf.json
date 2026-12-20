@@ -1,0 +1,18 @@
+{
+  "key": "765f258a7680a0aa5cdf",
+  "department": "notes",
+  "recordedAt": "2026-12-15T15:18:04.669Z",
+  "hint": "The note is about scene \"scene-2\", and in it founder.\n\nNote: \"Move her to the right\"\n\nDocuments you may patch:\n\nTarget {",
+  "result": {
+    "text": "{ \"changes\": [ { \"summary\": \"The founder swaps to the right-hand place while the master takes the left, and her moves and facing follow the swap.\", \"ops\": [ { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/actors/0/x\", \"value\": 1130 }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/actors/0/facing\", \"value\": -1 }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/clips/0/params/from\", \"value\": \"left\" }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/clips/0/params/x\", \"value\": 790 }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/clips/3/params/x\", \"value\": 1005 }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/clips/6/params/x\", \"value\": 1130 }, { \"target\": { \"kind\": \"scene\", \"id\": \"scene-2\" }, \"op\": \"replace\", \"path\": \"/clips/8/params/dir\", \"value\": \"left\" } ] } ] }",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 26898,
+      "inputTokens": 7487,
+      "outputTokens": 2951,
+      "reasoningTokens": 2598,
+      "cost": 0.01879676
+    }
+  }
+}

@@ -1,0 +1,2026 @@
+{
+ "id": "pmxqdtf430",
+ "version": 1,
+ "title": "Rosa's New Oven",
+ "script": "Rosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. The whole street lines up outside to help. The neighbours carry in a new oven together. Now the bread is warm again, and everyone cheers.",
+ "cast": [
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "features": [
+    "white apron",
+    "grey bun",
+    "round glasses"
+   ],
+   "description": "Has baked bread on the street for decades and now faces a broken oven. Older baker with a grey bun, round glasses and a white apron.",
+   "color": "peach",
+   "status": "ready",
+   "kind": "character",
+   "spec": {
+    "build": {
+     "height": 1.06,
+     "width": 0.88,
+     "head": 0.98,
+     "limb": 0.92
+    },
+    "skin": "#C99B7E",
+    "hair": {
+     "style": "bun",
+     "color": "#A7A39B"
+    },
+    "face": {
+     "brows": true,
+     "glasses": "round",
+     "beard": "none"
+    },
+    "eye": "#4A3B2E",
+    "top": {
+     "style": "apron",
+     "color": "#C4453A",
+     "sleeve": "long",
+     "trim": "#A8362C"
+    },
+    "bottom": {
+     "style": "skirt",
+     "color": "#6B6459"
+    },
+    "shoes": "#5A4A42",
+    "extras": [
+     {
+      "id": "wooden-spoon",
+      "label": "wooden spoon",
+      "attach": "handR",
+      "layer": "front",
+      "svg": "<g><line x1=\"24\" y1=\"-66\" x2=\"31\" y2=\"-92\" stroke=\"#A97E58\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"32\" cy=\"-98\" rx=\"5\" ry=\"7\" fill=\"#C49A6C\"/></g>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "neighbours",
+   "name": "Neighbours",
+   "features": [
+    "blue jackets",
+    "flat caps",
+    "brown boots"
+   ],
+   "description": "The street's residents, who line up and carry the new oven together. Three helpers in blue jackets and flat caps.",
+   "color": "sage",
+   "status": "ready",
+   "kind": "character",
+   "count": 3,
+   "spec": {
+    "build": {
+     "height": 0.88,
+     "width": 1,
+     "head": 1.02,
+     "limb": 0.95
+    },
+    "skin": "#D3A17A",
+    "hair": {
+     "style": "bob",
+     "color": "#C9A465"
+    },
+    "face": {
+     "brows": true,
+     "glasses": "none",
+     "beard": "none"
+    },
+    "eye": "#4A3B2A",
+    "top": {
+     "style": "shirt",
+     "color": "#2F4260",
+     "sleeve": "long"
+    },
+    "bottom": {
+     "style": "trousers",
+     "color": "#55585F"
+    },
+    "shoes": "#6B4A32",
+    "extras": [
+     {
+      "id": "flat-cap",
+      "label": "Flat cap",
+      "attach": "head",
+      "layer": "front",
+      "svg": "<path d=\"M-25 -195 C-25 -211 -13 -217 0 -217 C13 -217 25 -211 25 -195 Z\" fill=\"#7A6C5A\"/><path d=\"M-27 -196 Q0 -186 27 -196 Q28 -190 0 -181 Q-28 -190 -27 -196 Z\" fill=\"#6A5D4C\"/>"
+     }
+    ]
+   }
+  },
+  {
+   "id": "old-oven",
+   "name": "Old Oven",
+   "features": [
+    "cracked door",
+    "soot marks",
+    "dull dial"
+   ],
+   "description": "Rosa's bakery oven that breaks one morning. A squat oven with a cracked door and soot marks.",
+   "color": "sky",
+   "status": "ready",
+   "kind": "prop",
+   "spec": {
+    "svg": "<g><rect x=\"18\" y=\"30\" width=\"104\" height=\"72\" rx=\"4\" fill=\"#7A6A5A\"/><rect x=\"18\" y=\"30\" width=\"104\" height=\"10\" rx=\"4\" fill=\"#6B5C4D\"/><rect x=\"28\" y=\"46\" width=\"60\" height=\"48\" rx=\"3\" fill=\"#5C5045\"/><path d=\"M30 50 L56 50 L54 92 L30 92 Z\" fill=\"#4A4038\"/><path d=\"M40 50 L44 62 L39 70 L45 80\" fill=\"none\" stroke=\"#332C26\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"94\" y=\"46\" width=\"20\" height=\"8\" rx=\"4\" fill=\"#8A7A68\"/><circle cx=\"104\" cy=\"64\" r=\"8\" fill=\"#8F8577\"/><line x1=\"104\" y1=\"64\" x2=\"108\" y2=\"59\" stroke=\"#6E6558\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"86\" cy=\"88\" rx=\"6\" ry=\"4\" fill=\"#3D3630\"/><ellipse cx=\"70\" cy=\"40\" rx=\"10\" ry=\"4\" fill=\"#3D3630\" opacity=\"0.7\"/><rect x=\"24\" y=\"98\" width=\"92\" height=\"6\" rx=\"2\" fill=\"#5C5045\"/></g>",
+    "width": 140,
+    "height": 110,
+    "scale": 0.79
+   }
+  },
+  {
+   "id": "new-oven",
+   "name": "New Oven",
+   "features": [
+    "shiny steel",
+    "glass door",
+    "red dial"
+   ],
+   "description": "The replacement oven the neighbours carry in together. A shiny steel oven with a glass door and red dial.",
+   "color": "rose",
+   "status": "ready",
+   "kind": "prop",
+   "spec": {
+    "svg": "<g><path d=\"M18 130 h10 v8 h-10 Z M92 130 h10 v8 h-10 Z\" fill=\"#6E7A7C\"/><rect x=\"8\" y=\"16\" width=\"104\" height=\"116\" rx=\"6\" fill=\"#B4BFC1\"/><rect x=\"8\" y=\"16\" width=\"104\" height=\"8\" rx=\"4\" fill=\"#CBD4D5\"/><rect x=\"8\" y=\"24\" width=\"104\" height=\"18\" fill=\"#9AA6A8\"/><circle cx=\"30\" cy=\"33\" r=\"5\" fill=\"#7E8A8C\"/><circle cx=\"88\" cy=\"33\" r=\"7\" fill=\"#A94F42\"/><circle cx=\"88\" cy=\"33\" r=\"3\" fill=\"#7E3A31\"/><rect x=\"22\" y=\"44\" width=\"76\" height=\"6\" rx=\"3\" fill=\"#D6DDDE\"/><rect x=\"20\" y=\"52\" width=\"80\" height=\"58\" rx=\"4\" fill=\"#3B4649\"/><path d=\"M30 58 L46 58 L34 104 L24 104 Z M62 58 L68 58 L56 104 L50 104 Z\" fill=\"#FFFFFF\" opacity=\"0.16\"/><rect x=\"20\" y=\"52\" width=\"80\" height=\"58\" rx=\"4\" fill=\"none\" stroke=\"#7C888A\" stroke-width=\"2\"/><rect x=\"99\" y=\"48\" width=\"4\" height=\"76\" fill=\"#FFFFFF\" opacity=\"0.14\"/></g>",
+    "width": 120,
+    "height": 140,
+    "scale": 0.79
+   }
+  },
+  {
+   "id": "bread",
+   "name": "Bread",
+   "features": [
+    "golden loaves",
+    "flour dust",
+    "warm steam"
+   ],
+   "description": "Golden loaves Rosa has baked for thirty years, warm again at the end. Flour-dusted crusts with warm steam.",
+   "color": "butter",
+   "status": "ready",
+   "kind": "prop",
+   "spec": {
+    "svg": "<g><path d=\"M28 92 Q24 58 42 46 Q62 34 84 44 Q102 54 100 84 Q98 106 84 110 Q60 116 40 110 Q30 106 28 92\" fill=\"#C98A3B\"/><path d=\"M36 88 Q34 62 48 52 Q64 42 80 50 Q94 58 92 82 Q90 100 78 104 Q58 108 44 102 Q37 98 36 88\" fill=\"#D9A054\"/><path d=\"M50 54 Q56 70 52 92\" stroke=\"#B0762E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M68 50 Q76 68 72 96\" stroke=\"#B0762E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"66\" r=\"2.5\" fill=\"#EFE6D2\"/><circle cx=\"60\" cy=\"58\" r=\"2\" fill=\"#EFE6D2\"/><circle cx=\"84\" cy=\"64\" r=\"2.5\" fill=\"#EFE6D2\"/><circle cx=\"76\" cy=\"86\" r=\"2\" fill=\"#EFE6D2\"/><circle cx=\"52\" cy=\"98\" r=\"2\" fill=\"#EFE6D2\"/><path d=\"M52 34 Q48 24 53 16\" stroke=\"#C9C2B2\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/><path d=\"M70 32 Q74 22 69 12\" stroke=\"#C9C2B2\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/><path d=\"M86 36 Q90 28 86 20\" stroke=\"#C9C2B2\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>",
+    "width": 130,
+    "height": 120,
+    "grip": {
+     "x": 64,
+     "y": 100
+    },
+    "scale": 0.33
+   }
+  },
+  {
+   "id": "street",
+   "name": "Street",
+   "features": [
+    "shopfronts",
+    "street lamps",
+    "bakery awning"
+   ],
+   "description": "Where Rosa has baked for thirty years and neighbours line up to help. Shopfronts, street lamps and a bakery awning.",
+   "color": "sand",
+   "status": "ready",
+   "kind": "place",
+   "spec": {
+    "kind": "exterior",
+    "time": "morning",
+    "ground": {
+     "color": "#A59682",
+     "pattern": "pavement"
+    },
+    "view": "city",
+    "pieces": [
+     {
+      "id": "left-building",
+      "kind": "building",
+      "label": "corner building",
+      "plane": "mid",
+      "x": 260,
+      "color": "#8E7F72",
+      "accent": "#CFC3AE",
+      "scale": 0.95
+     },
+     {
+      "id": "rosa-bakery",
+      "kind": "shopfront",
+      "label": "Rosa's bakery",
+      "plane": "mid",
+      "x": 930,
+      "color": "#6F8A8C",
+      "accent": "#B27A6E"
+     },
+     {
+      "id": "right-shop",
+      "kind": "shopfront",
+      "label": "neighbouring shop",
+      "plane": "mid",
+      "x": 1550,
+      "color": "#7E8A78",
+      "accent": "#C2A878"
+     },
+     {
+      "id": "lamp-left",
+      "kind": "streetlamp",
+      "label": "street lamp",
+      "plane": "floor",
+      "x": 470,
+      "color": "#4B4F54"
+     },
+     {
+      "id": "bench",
+      "kind": "bench",
+      "label": "bench",
+      "plane": "floor",
+      "x": 720,
+      "color": "#8A6E52",
+      "accent": "#3F4548"
+     },
+     {
+      "id": "lamp-right",
+      "kind": "streetlamp",
+      "label": "street lamp",
+      "plane": "floor",
+      "x": 1420,
+      "color": "#4B4F54"
+     },
+     {
+      "id": "foreground-bush",
+      "kind": "bush",
+      "label": "bush",
+      "plane": "front",
+      "x": 1825,
+      "color": "#5C7B58",
+      "accent": "#5C7B58",
+      "scale": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "bakery",
+   "name": "Bakery",
+   "features": [
+    "bread shelves",
+    "flour counter",
+    "brick oven"
+   ],
+   "description": "Rosa's bakery where the old oven breaks and the new one is carried in. Bread shelves, a flour counter and a brick oven.",
+   "color": "peach",
+   "status": "ready",
+   "kind": "place",
+   "spec": {
+    "kind": "interior",
+    "time": "morning",
+    "wall": {
+     "color": "#8EA48B",
+     "pattern": "panels",
+     "accent": "#6F8770",
+     "wainscot": "#6E5A4A"
+    },
+    "ground": {
+     "color": "#6B5A4A",
+     "pattern": "boards"
+    },
+    "view": "city",
+    "pieces": [
+     {
+      "id": "window",
+      "kind": "window",
+      "label": "window",
+      "plane": "wall",
+      "x": 300,
+      "y": 280,
+      "color": "#6B5B4A",
+      "accent": "#B86F5E"
+     },
+     {
+      "id": "clock",
+      "kind": "clock",
+      "label": "clock",
+      "plane": "wall",
+      "x": 960,
+      "y": 170,
+      "color": "#4A4038",
+      "accent": "#E6DBC3"
+     },
+     {
+      "id": "pendant",
+      "kind": "pendant",
+      "label": "pendant lamp",
+      "plane": "wall",
+      "x": 1200,
+      "y": 150,
+      "color": "#B86F5E"
+     },
+     {
+      "id": "plant",
+      "kind": "plant",
+      "label": "Plant",
+      "plane": "floor",
+      "x": 200,
+      "color": "#5F8A5A"
+     },
+     {
+      "id": "flour-counter",
+      "kind": "counter",
+      "label": "flour counter",
+      "plane": "floor",
+      "x": 960,
+      "color": "#7A5C43",
+      "accent": "#E6DBC3"
+     },
+     {
+      "id": "bread-shelves",
+      "kind": "drawn",
+      "label": "bread shelves",
+      "plane": "floor",
+      "x": 1700,
+      "color": "#8A6A4E",
+      "accent": "#C9A27A",
+      "svg": "<rect x=\"10\" y=\"10\" width=\"340\" height=\"380\" rx=\"10\" fill=\"#8A6A4E\"/><rect x=\"26\" y=\"26\" width=\"308\" height=\"348\" fill=\"#6B5340\"/><rect x=\"26\" y=\"130\" width=\"308\" height=\"14\" fill=\"#8A6A4E\"/><rect x=\"26\" y=\"250\" width=\"308\" height=\"14\" fill=\"#8A6A4E\"/><ellipse cx=\"72\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"152\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"232\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"306\" cy=\"112\" rx=\"26\" ry=\"18\" fill=\"#D8B27A\"/><circle cx=\"82\" cy=\"226\" r=\"24\" fill=\"#C9A27A\"/><circle cx=\"160\" cy=\"226\" r=\"24\" fill=\"#D8B27A\"/><rect x=\"206\" y=\"212\" width=\"118\" height=\"26\" rx=\"13\" fill=\"#C9A27A\"/><ellipse cx=\"72\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"152\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"232\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"306\" cy=\"356\" rx=\"26\" ry=\"18\" fill=\"#C9A27A\"/>",
+      "width": 360,
+      "height": 400
+     },
+     {
+      "id": "front-plant",
+      "kind": "plant",
+      "label": "plant",
+      "plane": "front",
+      "x": 80,
+      "color": "#4E8F68",
+      "accent": "#C9A27A",
+      "scale": 1.3
+     }
+    ]
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene-1",
+   "line": "Rosa has baked bread on this street for thirty years.",
+   "mentions": [
+    {
+     "castId": "rosa",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "castId": "bread",
+     "start": 15,
+     "end": 20
+    },
+    {
+     "castId": "street",
+     "start": 24,
+     "end": 35
+    }
+   ],
+   "status": "ready",
+   "set": {
+    "wall": "#F7F1E8",
+    "floor": "#EFE6D8",
+    "shape": "arch",
+    "shapeColor": "#EADCC8",
+    "shapeX": 1500
+   },
+   "duration": 5.13,
+   "actors": [
+    {
+     "id": "old-oven",
+     "rig": "old-oven",
+     "x": 790
+    },
+    {
+     "id": "rosa",
+     "rig": "rosa",
+     "x": 1130,
+     "facing": -1,
+     "prop": "bread"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "actor": "rosa",
+     "verb": "move",
+     "t0": 0.1,
+     "t1": 0.7,
+     "params": {
+      "x": 1014
+     }
+    },
+    {
+     "id": "c2",
+     "actor": "old-oven",
+     "verb": "do",
+     "t0": 0.2,
+     "t1": 2.2,
+     "params": {
+      "motion": "pulse"
+     }
+    },
+    {
+     "id": "c3",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 0.7,
+     "t1": 2.53,
+     "params": {
+      "motion": "present"
+     }
+    },
+    {
+     "id": "c4",
+     "actor": "rosa",
+     "verb": "hold",
+     "t0": 2.73,
+     "t1": 3.93,
+     "params": {
+      "prop": "bread",
+      "at": "overhead"
+     }
+    },
+    {
+     "id": "c5",
+     "actor": "old-oven",
+     "verb": "do",
+     "t0": 2.83,
+     "t1": 3.66,
+     "params": {
+      "motion": "shake"
+     }
+    },
+    {
+     "id": "c6",
+     "actor": "rosa",
+     "verb": "hold",
+     "t0": 4.33,
+     "t1": 4.63,
+     "params": {
+      "prop": "bread",
+      "at": "hand"
+     }
+    }
+   ],
+   "camera": [],
+   "place": "street",
+   "caption": {
+    "text": "Rosa has baked bread on this street for thirty years.",
+    "position": "bottom"
+   },
+   "description": "Rosa holds her golden bread high beside the old oven, proud and warm. Steam rises on the quiet street."
+  },
+  {
+   "id": "scene-2",
+   "line": "One morning her old oven breaks, and Rosa looks worried.",
+   "mentions": [
+    {
+     "castId": "old-oven",
+     "start": 16,
+     "end": 24
+    },
+    {
+     "castId": "rosa",
+     "start": 37,
+     "end": 41
+    }
+   ],
+   "status": "ready",
+   "set": {
+    "wall": "#F4F1EA",
+    "floor": "#E9E4DA",
+    "shape": "window",
+    "shapeColor": "#E2DCD0",
+    "shapeX": 250
+   },
+   "duration": 6.82,
+   "actors": [
+    {
+     "id": "rosa",
+     "rig": "rosa",
+     "x": 1130,
+     "facing": 1
+    },
+    {
+     "id": "old-oven",
+     "rig": "old-oven"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "actor": "old-oven",
+     "verb": "enter",
+     "t0": 0,
+     "t1": 0.75,
+     "params": {
+      "style": "slide",
+      "from": "left",
+      "x": 790
+     }
+    },
+    {
+     "id": "c2",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 0.05,
+     "t1": 1.5,
+     "params": {
+      "emotion": "warm"
+     }
+    },
+    {
+     "id": "c3",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 1.5,
+     "t1": 1.8,
+     "params": {
+      "emotion": "neutral"
+     }
+    },
+    {
+     "id": "c4",
+     "actor": "rosa",
+     "verb": "move",
+     "t0": 1.7,
+     "t1": 2.3,
+     "params": {
+      "x": 1014
+     }
+    },
+    {
+     "id": "c5",
+     "actor": "old-oven",
+     "verb": "do",
+     "t0": 1.8,
+     "t1": 2.1,
+     "params": {
+      "motion": "shake"
+     }
+    },
+    {
+     "id": "c6",
+     "actor": "rosa",
+     "verb": "face",
+     "t0": 2.05,
+     "t1": 2.3,
+     "params": {
+      "dir": "left"
+     }
+    },
+    {
+     "id": "c7",
+     "actor": "old-oven",
+     "verb": "do",
+     "t0": 2.1,
+     "t1": 3.68,
+     "params": {
+      "motion": "break"
+     }
+    },
+    {
+     "id": "c8",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 2.3,
+     "t1": 3.72,
+     "params": {
+      "motion": "react"
+     }
+    },
+    {
+     "id": "c9",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 2.3,
+     "t1": 3.5,
+     "params": {
+      "emotion": "shocked"
+     }
+    },
+    {
+     "id": "c10",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 3.54,
+     "t1": 6.32,
+     "params": {
+      "emotion": "worried"
+     }
+    },
+    {
+     "id": "c11",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 5.07,
+     "t1": 6.32,
+     "params": {
+      "motion": "nod"
+     }
+    }
+   ],
+   "camera": [],
+   "place": "bakery",
+   "time": "morning",
+   "caption": {
+    "text": "One morning her old oven breaks, and Rosa looks worried.",
+    "position": "bottom"
+   },
+   "description": "Rosa's old oven breaks in the bakery one morning, and Rosa looks worried."
+  },
+  {
+   "id": "scene-3",
+   "line": "The whole street lines up outside to help.",
+   "mentions": [
+    {
+     "castId": "neighbours",
+     "start": 0,
+     "end": 16
+    }
+   ],
+   "status": "ready",
+   "set": {
+    "wall": "#F2F4F1",
+    "floor": "#E4E9E4",
+    "shape": "panel",
+    "shapeColor": "#D8E2D8",
+    "shapeX": 1600
+   },
+   "duration": 7.86,
+   "actors": [
+    {
+     "id": "rosa",
+     "rig": "rosa",
+     "x": 629,
+     "facing": 1
+    },
+    {
+     "id": "neighbours-1",
+     "rig": "neighbours"
+    },
+    {
+     "id": "neighbours-2",
+     "rig": "neighbours",
+     "row": "back"
+    },
+    {
+     "id": "neighbours-3",
+     "rig": "neighbours"
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "actor": "neighbours-1",
+     "verb": "enter",
+     "t0": 0,
+     "t1": 1.84,
+     "params": {
+      "from": "right",
+      "x": 944
+     }
+    },
+    {
+     "id": "c2",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 0.05,
+     "t1": 2.4,
+     "params": {
+      "emotion": "worried"
+     }
+    },
+    {
+     "id": "c3",
+     "actor": "neighbours-2",
+     "verb": "enter",
+     "t0": 0.37,
+     "t1": 1.95,
+     "params": {
+      "from": "right",
+      "x": 1118
+     }
+    },
+    {
+     "id": "c4",
+     "actor": "neighbours-3",
+     "verb": "enter",
+     "t0": 0.73,
+     "t1": 2.06,
+     "params": {
+      "from": "right",
+      "x": 1291
+     }
+    },
+    {
+     "id": "c5",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 1.1,
+     "t1": 2.24,
+     "params": {
+      "motion": "nod",
+      "speed": 1.09
+     }
+    },
+    {
+     "id": "c6",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 1.98,
+     "t1": 4.11,
+     "params": {
+      "motion": "wave",
+      "speed": 1.09,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c7",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 2.03,
+     "t1": 3.71,
+     "params": {
+      "motion": "present",
+      "speed": 1.09,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c8",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 2.14,
+     "t1": 3.29,
+     "params": {
+      "motion": "nod",
+      "speed": 1.09,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c9",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 2.33,
+     "t1": 4.16,
+     "params": {
+      "motion": "think",
+      "speed": 1.09
+     }
+    },
+    {
+     "id": "c10",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 2.4,
+     "t1": 2.7,
+     "params": {
+      "emotion": "neutral"
+     }
+    },
+    {
+     "id": "c11",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 3.37,
+     "t1": 5.04,
+     "params": {
+      "motion": "present",
+      "speed": 1.09,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c12",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 3.79,
+     "t1": 4.93,
+     "params": {
+      "motion": "nod",
+      "speed": 1.09,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c13",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 4.25,
+     "t1": 6.08,
+     "params": {
+      "motion": "point",
+      "speed": 1.09,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c14",
+     "actor": "neighbours-1",
+     "verb": "emote",
+     "t0": 4.25,
+     "t1": 5.45,
+     "params": {
+      "emotion": "warm"
+     }
+    },
+    {
+     "id": "c15",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 4.3,
+     "t1": 6.35,
+     "params": {
+      "emotion": "warm"
+     }
+    },
+    {
+     "id": "c16",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 5.02,
+     "t1": 6.54,
+     "params": {
+      "motion": "clap",
+      "speed": 1.09,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c17",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 5.13,
+     "t1": 6.27,
+     "params": {
+      "motion": "nod",
+      "speed": 1.09,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c18",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 5.35,
+     "t1": 6.59,
+     "params": {
+      "motion": "think",
+      "speed": 1.62
+     }
+    },
+    {
+     "id": "c19",
+     "actor": "neighbours-1",
+     "verb": "emote",
+     "t0": 5.45,
+     "t1": 5.75,
+     "params": {
+      "emotion": "neutral"
+     }
+    },
+    {
+     "id": "c20",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 6.22,
+     "t1": 7.36,
+     "params": {
+      "motion": "nod",
+      "speed": 1.09,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c21",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 6.35,
+     "t1": 6.65,
+     "params": {
+      "emotion": "neutral"
+     }
+    }
+   ],
+   "camera": [],
+   "place": "street",
+   "caption": {
+    "text": "The whole street lines up outside to help.",
+    "position": "bottom"
+   },
+   "description": "Rosa looks worried outside the bakery while the neighbours line up to help."
+  },
+  {
+   "id": "scene-4",
+   "line": "The neighbours carry in a new oven together.",
+   "mentions": [
+    {
+     "castId": "neighbours",
+     "start": 0,
+     "end": 14
+    },
+    {
+     "castId": "new-oven",
+     "start": 26,
+     "end": 34
+    }
+   ],
+   "status": "ready",
+   "set": {
+    "wall": "#F6F1F4",
+    "floor": "#EAE2E8",
+    "shape": "disc",
+    "shapeColor": "#E4D6E0",
+    "shapeX": 300
+   },
+   "duration": 7.88,
+   "actors": [
+    {
+     "id": "rosa",
+     "rig": "rosa",
+     "x": 790,
+     "facing": 1
+    },
+    {
+     "id": "old-oven",
+     "rig": "old-oven",
+     "x": 1130
+    },
+    {
+     "id": "neighbours-1",
+     "rig": "neighbours"
+    },
+    {
+     "id": "neighbours-2",
+     "rig": "neighbours"
+    },
+    {
+     "id": "neighbours-3",
+     "rig": "neighbours"
+    },
+    {
+     "id": "new-oven",
+     "rig": "new-oven",
+     "x": 1484
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "actor": "rosa",
+     "verb": "move",
+     "t0": 0,
+     "t1": 0.53,
+     "params": {
+      "x": 906
+     }
+    },
+    {
+     "id": "c2",
+     "actor": "old-oven",
+     "verb": "do",
+     "t0": 0.18,
+     "t1": 0.92,
+     "params": {
+      "motion": "shake",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c3",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 0.53,
+     "t1": 2,
+     "params": {
+      "emotion": "worried"
+     }
+    },
+    {
+     "id": "c4",
+     "actor": "neighbours-1",
+     "verb": "enter",
+     "t0": 1.87,
+     "t1": 3.4,
+     "params": {
+      "from": "right",
+      "x": 1354
+     }
+    },
+    {
+     "id": "c5",
+     "actor": "neighbours-2",
+     "verb": "enter",
+     "t0": 1.87,
+     "t1": 3.4,
+     "params": {
+      "from": "right",
+      "x": 1484
+     }
+    },
+    {
+     "id": "c6",
+     "actor": "neighbours-3",
+     "verb": "enter",
+     "t0": 1.87,
+     "t1": 3.4,
+     "params": {
+      "from": "right",
+      "x": 1614
+     }
+    },
+    {
+     "id": "c7",
+     "actor": "neighbours-1",
+     "verb": "hold",
+     "t0": 1.87,
+     "t1": 2.14,
+     "params": {
+      "prop": "new-oven",
+      "at": "chest"
+     }
+    },
+    {
+     "id": "c8",
+     "actor": "neighbours-2",
+     "verb": "hold",
+     "t0": 1.87,
+     "t1": 2.14,
+     "params": {
+      "prop": "new-oven",
+      "at": "chest"
+     }
+    },
+    {
+     "id": "c9",
+     "actor": "neighbours-3",
+     "verb": "hold",
+     "t0": 1.87,
+     "t1": 2.14,
+     "params": {
+      "prop": "new-oven",
+      "at": "chest"
+     }
+    },
+    {
+     "id": "c10",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 1.92,
+     "t1": 3.18,
+     "params": {
+      "motion": "react",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c11",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 2,
+     "t1": 2.3,
+     "params": {
+      "emotion": "neutral"
+     }
+    },
+    {
+     "id": "c12",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 3.54,
+     "t1": 5.25,
+     "params": {
+      "motion": "putdown",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c13",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 3.54,
+     "t1": 5.25,
+     "params": {
+      "motion": "putdown",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c14",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 3.54,
+     "t1": 5.25,
+     "params": {
+      "motion": "putdown",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c15",
+     "actor": "rosa",
+     "verb": "move",
+     "t0": 3.83,
+     "t1": 4.44,
+     "params": {
+      "x": 606
+     }
+    },
+    {
+     "id": "c16",
+     "actor": "rosa",
+     "verb": "face",
+     "t0": 4.44,
+     "t1": 4.79,
+     "params": {
+      "dir": "right"
+     }
+    },
+    {
+     "id": "c17",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 4.84,
+     "t1": 6.33,
+     "params": {
+      "motion": "clap",
+      "speed": 1.12
+     }
+    },
+    {
+     "id": "c18",
+     "actor": "neighbours-1",
+     "verb": "move",
+     "t0": 5.25,
+     "t1": 6,
+     "params": {
+      "x": 946
+     }
+    },
+    {
+     "id": "c19",
+     "actor": "neighbours-2",
+     "verb": "move",
+     "t0": 5.25,
+     "t1": 5.78,
+     "params": {
+      "x": 1314
+     }
+    },
+    {
+     "id": "c20",
+     "actor": "neighbours-3",
+     "verb": "move",
+     "t0": 5.25,
+     "t1": 5.78,
+     "params": {
+      "x": 1647
+     }
+    },
+    {
+     "id": "c21",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 5.86,
+     "t1": 6.98,
+     "params": {
+      "motion": "nod",
+      "speed": 1.12,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c22",
+     "actor": "neighbours-3",
+     "verb": "face",
+     "t0": 5.86,
+     "t1": 6.22,
+     "params": {
+      "dir": "left"
+     }
+    },
+    {
+     "id": "c23",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 6.14,
+     "t1": 7.25,
+     "params": {
+      "motion": "nod",
+      "speed": 1.12,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c24",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 6.26,
+     "t1": 7.38,
+     "params": {
+      "motion": "nod",
+      "speed": 1.12,
+      "amplitude": 0.99
+     }
+    }
+   ],
+   "camera": [],
+   "place": "bakery",
+   "caption": {
+    "text": "The neighbours carry in a new oven together.",
+    "position": "bottom"
+   },
+   "description": "The old oven shakes and Rosa looks worried. Three neighbours walk in lifting the new oven and set it beside her, and she claps, happy."
+  },
+  {
+   "id": "scene-5",
+   "line": "Now the bread is warm again, and everyone cheers.",
+   "mentions": [
+    {
+     "castId": "bread",
+     "start": 4,
+     "end": 13
+    },
+    {
+     "castId": "rosa",
+     "start": 33,
+     "end": 41
+    }
+   ],
+   "status": "ready",
+   "set": {
+    "wall": "#F7F3E9",
+    "floor": "#ECE5D6",
+    "shape": "arch",
+    "shapeColor": "#EEDFC6",
+    "shapeX": 1500
+   },
+   "duration": 7.69,
+   "actors": [
+    {
+     "id": "neighbours-1",
+     "rig": "neighbours",
+     "x": 651,
+     "facing": 1,
+     "row": "back"
+    },
+    {
+     "id": "rosa",
+     "rig": "rosa",
+     "x": 895,
+     "facing": 1,
+     "prop": "bread"
+    },
+    {
+     "id": "neighbours-2",
+     "rig": "neighbours",
+     "x": 1082,
+     "facing": -1,
+     "row": "back"
+    },
+    {
+     "id": "neighbours-3",
+     "rig": "neighbours",
+     "x": 1269,
+     "facing": -1
+    }
+   ],
+   "clips": [
+    {
+     "id": "c1",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 0.09,
+     "t1": 1.29,
+     "params": {
+      "emotion": "warm"
+     }
+    },
+    {
+     "id": "c2",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 0.68,
+     "t1": 1.84,
+     "params": {
+      "motion": "nod",
+      "speed": 1.08,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c3",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 0.7,
+     "t1": 1.85,
+     "params": {
+      "motion": "nod",
+      "speed": 1.08,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c4",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 0.77,
+     "t1": 1.93,
+     "params": {
+      "motion": "nod",
+      "speed": 1.08,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c5",
+     "actor": "rosa",
+     "verb": "hold",
+     "t0": 1.3,
+     "t1": 2.41,
+     "params": {
+      "prop": "bread",
+      "at": "overhead"
+     }
+    },
+    {
+     "id": "c6",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 1.3,
+     "t1": 3.18,
+     "params": {
+      "emotion": "happy"
+     }
+    },
+    {
+     "id": "c7",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 1.94,
+     "t1": 3.63,
+     "params": {
+      "motion": "cheer",
+      "speed": 1.08,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c8",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 1.97,
+     "t1": 3.67,
+     "params": {
+      "motion": "cheer",
+      "speed": 1.08,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c9",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 2.01,
+     "t1": 3.71,
+     "params": {
+      "motion": "cheer",
+      "speed": 1.08,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c10",
+     "actor": "rosa",
+     "verb": "hold",
+     "t0": 2.78,
+     "t1": 3.06,
+     "params": {
+      "prop": "bread",
+      "at": "hand"
+     }
+    },
+    {
+     "id": "c11",
+     "actor": "neighbours-1",
+     "verb": "emote",
+     "t0": 3.18,
+     "t1": 7.1,
+     "params": {
+      "emotion": "happy"
+     }
+    },
+    {
+     "id": "c12",
+     "actor": "rosa",
+     "verb": "emote",
+     "t0": 3.18,
+     "t1": 7.1,
+     "params": {
+      "emotion": "happy"
+     }
+    },
+    {
+     "id": "c13",
+     "actor": "neighbours-2",
+     "verb": "emote",
+     "t0": 3.18,
+     "t1": 7.1,
+     "params": {
+      "emotion": "happy"
+     }
+    },
+    {
+     "id": "c14",
+     "actor": "neighbours-3",
+     "verb": "emote",
+     "t0": 3.18,
+     "t1": 7.1,
+     "params": {
+      "emotion": "happy"
+     }
+    },
+    {
+     "id": "c15",
+     "actor": "rosa",
+     "verb": "do",
+     "t0": 3.24,
+     "t1": 4.94,
+     "params": {
+      "motion": "cheer",
+      "speed": 1.08
+     }
+    },
+    {
+     "id": "c16",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 3.83,
+     "t1": 5.38,
+     "params": {
+      "motion": "clap",
+      "speed": 1.08,
+      "amplitude": 1.06
+     }
+    },
+    {
+     "id": "c17",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 3.85,
+     "t1": 5.4,
+     "params": {
+      "motion": "clap",
+      "speed": 1.08,
+      "amplitude": 1.03
+     }
+    },
+    {
+     "id": "c18",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 3.92,
+     "t1": 5.47,
+     "params": {
+      "motion": "clap",
+      "speed": 1.08,
+      "amplitude": 0.99
+     }
+    },
+    {
+     "id": "c19",
+     "actor": "rosa",
+     "verb": "hold",
+     "t0": 5.13,
+     "t1": 6.24,
+     "params": {
+      "prop": "bread",
+      "at": "overhead"
+     }
+    },
+    {
+     "id": "c20",
+     "actor": "neighbours-2",
+     "verb": "do",
+     "t0": 5.48,
+     "t1": 6.72,
+     "params": {
+      "motion": "clap",
+      "speed": 1.35
+     }
+    },
+    {
+     "id": "c21",
+     "actor": "neighbours-1",
+     "verb": "do",
+     "t0": 5.52,
+     "t1": 6.76,
+     "params": {
+      "motion": "clap",
+      "speed": 1.35
+     }
+    },
+    {
+     "id": "c22",
+     "actor": "neighbours-3",
+     "verb": "do",
+     "t0": 5.55,
+     "t1": 6.79,
+     "params": {
+      "motion": "clap",
+      "speed": 1.35
+     }
+    }
+   ],
+   "camera": [],
+   "place": "bakery",
+   "caption": {
+    "text": "Now the bread is warm again, and everyone cheers.",
+    "position": "bottom"
+   },
+   "description": "Rosa holds the warm bread high, and the neighbours cheer with her."
+  }
+ ],
+ "notes": [
+  {
+   "id": "nmxqdxz9d1",
+   "scope": {
+    "kind": "character",
+    "castId": "rosa"
+   },
+   "text": "Make her whole apron bright red",
+   "status": "applied",
+   "changes": [
+    {
+     "id": "change-b575034d",
+     "summary": "Her apron is bright red all over, trim included",
+     "ops": [
+      {
+       "target": {
+        "kind": "cast",
+        "id": "rosa"
+       },
+       "op": "replace",
+       "path": "/spec/top/color",
+       "value": "#C4453A"
+      },
+      {
+       "target": {
+        "kind": "cast",
+        "id": "rosa"
+       },
+       "op": "replace",
+       "path": "/spec/top/trim",
+       "value": "#A8362C"
+      }
+     ],
+     "inverse": [
+      {
+       "target": {
+        "kind": "cast",
+        "id": "rosa"
+       },
+       "op": "replace",
+       "path": "/spec/top/trim",
+       "value": "#B8A37C"
+      },
+      {
+       "target": {
+        "kind": "cast",
+        "id": "rosa"
+       },
+       "op": "replace",
+       "path": "/spec/top/color",
+       "value": "#D2BC94"
+      }
+     ]
+    }
+   ],
+   "undone": [],
+   "at": "2026-12-16T17:09:28.129Z",
+   "reply": "I made her whole apron bright red, trim and all, and kept everything else as it was.",
+   "served": {
+    "model": "deepseek-v4p1-flash-1214-ultrafast",
+    "ms": 1546,
+    "cost": 0.0008307449999999999
+   }
+  },
+  {
+   "id": "nmxqdz5rn2",
+   "scope": {
+    "kind": "scene",
+    "sceneId": "scene-5",
+    "focus": {
+     "plane": "floor",
+     "piece": "bookcase",
+     "label": "Floor · Bookcase"
+    }
+   },
+   "text": "Replace the bookcase with bakery shelves full of bread",
+   "status": "applied",
+   "changes": [
+    {
+     "id": "change-cc12e8fb",
+     "summary": "Bakery shelves full of bread stand on the right side of the room",
+     "ops": [
+      {
+       "target": {
+        "kind": "cast",
+        "id": "bakery"
+       },
+       "op": "replace",
+       "path": "/spec/pieces",
+       "value": [
+        {
+         "id": "window",
+         "kind": "window",
+         "label": "window",
+         "plane": "wall",
+         "x": 300,
+         "y": 280,
+         "color": "#6B5B4A",
+         "accent": "#B86F5E"
+        },
+        {
+         "id": "clock",
+         "kind": "clock",
+         "label": "clock",
+         "plane": "wall",
+         "x": 960,
+         "y": 170,
+         "color": "#4A4038",
+         "accent": "#E6DBC3"
+        },
+        {
+         "id": "pendant",
+         "kind": "pendant",
+         "label": "pendant lamp",
+         "plane": "wall",
+         "x": 1200,
+         "y": 150,
+         "color": "#B86F5E"
+        },
+        {
+         "id": "plant",
+         "kind": "plant",
+         "label": "Plant",
+         "plane": "floor",
+         "x": 200,
+         "color": "#5F8A5A"
+        },
+        {
+         "id": "flour-counter",
+         "kind": "counter",
+         "label": "flour counter",
+         "plane": "floor",
+         "x": 960,
+         "color": "#7A5C43",
+         "accent": "#E6DBC3"
+        },
+        {
+         "id": "bread-shelves",
+         "kind": "drawn",
+         "label": "bread shelves",
+         "plane": "floor",
+         "x": 1700,
+         "color": "#8A6A4E",
+         "accent": "#C9A27A",
+         "svg": "<rect x=\"10\" y=\"10\" width=\"340\" height=\"380\" rx=\"10\" fill=\"#8A6A4E\"/><rect x=\"26\" y=\"26\" width=\"308\" height=\"348\" fill=\"#6B5340\"/><rect x=\"26\" y=\"130\" width=\"308\" height=\"14\" fill=\"#8A6A4E\"/><rect x=\"26\" y=\"250\" width=\"308\" height=\"14\" fill=\"#8A6A4E\"/><ellipse cx=\"72\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"152\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"232\" cy=\"112\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"306\" cy=\"112\" rx=\"26\" ry=\"18\" fill=\"#D8B27A\"/><circle cx=\"82\" cy=\"226\" r=\"24\" fill=\"#C9A27A\"/><circle cx=\"160\" cy=\"226\" r=\"24\" fill=\"#D8B27A\"/><rect x=\"206\" y=\"212\" width=\"118\" height=\"26\" rx=\"13\" fill=\"#C9A27A\"/><ellipse cx=\"72\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"152\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#C9A27A\"/><ellipse cx=\"232\" cy=\"356\" rx=\"32\" ry=\"18\" fill=\"#D8B27A\"/><ellipse cx=\"306\" cy=\"356\" rx=\"26\" ry=\"18\" fill=\"#C9A27A\"/>",
+         "width": 360,
+         "height": 400
+        },
+        {
+         "id": "front-plant",
+         "kind": "plant",
+         "label": "plant",
+         "plane": "front",
+         "x": 80,
+         "color": "#4E8F68",
+         "accent": "#C9A27A",
+         "scale": 1.3
+        }
+       ]
+      }
+     ],
+     "inverse": [
+      {
+       "target": {
+        "kind": "cast",
+        "id": "bakery"
+       },
+       "op": "replace",
+       "path": "/spec/pieces",
+       "value": [
+        {
+         "id": "window",
+         "kind": "window",
+         "label": "window",
+         "plane": "wall",
+         "x": 300,
+         "y": 280,
+         "color": "#6B5B4A",
+         "accent": "#B86F5E"
+        },
+        {
+         "id": "clock",
+         "kind": "clock",
+         "label": "clock",
+         "plane": "wall",
+         "x": 960,
+         "y": 170,
+         "color": "#4A4038",
+         "accent": "#E6DBC3"
+        },
+        {
+         "id": "pendant",
+         "kind": "pendant",
+         "label": "pendant lamp",
+         "plane": "wall",
+         "x": 1200,
+         "y": 150,
+         "color": "#B86F5E"
+        },
+        {
+         "id": "plant",
+         "kind": "plant",
+         "label": "Plant",
+         "plane": "floor",
+         "x": 200,
+         "color": "#5F8A5A"
+        },
+        {
+         "id": "flour-counter",
+         "kind": "counter",
+         "label": "flour counter",
+         "plane": "floor",
+         "x": 960,
+         "color": "#7A5C43",
+         "accent": "#E6DBC3"
+        },
+        {
+         "id": "bookcase",
+         "kind": "bookcase",
+         "label": "Bookcase",
+         "plane": "floor",
+         "x": 1700,
+         "color": "#8A6A4E"
+        },
+        {
+         "id": "front-plant",
+         "kind": "plant",
+         "label": "plant",
+         "plane": "front",
+         "x": 80,
+         "color": "#4E8F68",
+         "accent": "#C9A27A",
+         "scale": 1.3
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "undone": [],
+   "at": "2026-12-16T17:10:23.219Z",
+   "reply": "I replaced the bookcase with bakery shelves stacked with loaves of bread, keeping everything else in the bakery as it was.",
+   "served": {
+    "model": "deepseek-v4p1-flash-1214-ultrafast",
+    "ms": 3836,
+    "cost": 0.00413043
+   }
+  }
+ ],
+ "receipts": [
+  {
+   "id": "8d17e15f-212a-43b8-a231-a0acb5293c7e",
+   "department": "breakdown",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "ms": 6930,
+   "inputTokens": 1549,
+   "outputTokens": 6054,
+   "cost": 0.009661874999999999,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:02.334Z"
+  },
+  {
+   "id": "2f39ae06-c289-4ac1-b51c-5b3580992a07",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "new-oven",
+   "ms": 3024,
+   "inputTokens": 799,
+   "outputTokens": 1844,
+   "cost": 0.0030656249999999998,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:21.286Z"
+  },
+  {
+   "id": "28c89ae4-b83f-4822-b182-7eda19c5a7d9",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "neighbours",
+   "ms": 4107,
+   "inputTokens": 1752,
+   "outputTokens": 2426,
+   "cachedInputTokens": 1402,
+   "cost": 0.0037807649999999997,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:22.365Z"
+  },
+  {
+   "id": "cd556556-d90e-4959-b70a-d40236ff4dae",
+   "department": "skeleton",
+   "provider": "code",
+   "model": "house-kit",
+   "target": "neighbours",
+   "ms": 147,
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:22.511Z"
+  },
+  {
+   "id": "a73bb42c-c1fe-4c90-ab9b-34fdc3b9c075",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "glm-5p3-flash",
+   "target": "old-oven",
+   "ms": 4253,
+   "inputTokens": 756,
+   "outputTokens": 419,
+   "cost": 0.0003229,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:22.513Z"
+  },
+  {
+   "id": "2a1e1a36-82cd-4fa8-beb4-84a5419a7f2a",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "street",
+   "ms": 3873,
+   "inputTokens": 3196,
+   "outputTokens": 3008,
+   "cachedInputTokens": 2948,
+   "cost": 0.004627109999999999,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:26.426Z"
+  },
+  {
+   "id": "9dcfe236-9f2b-4685-b14f-f7df5ba2ba93",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "glm-5p3-flash",
+   "target": "bread",
+   "ms": 5356,
+   "inputTokens": 760,
+   "outputTokens": 610,
+   "cachedInputTokens": 512,
+   "cost": 0.00035756,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:26.660Z"
+  },
+  {
+   "id": "1ef26b40-14c6-4125-86f5-8b33e7582a94",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "glm-5p3-flash",
+   "target": "rosa",
+   "ms": 14297,
+   "inputTokens": 1704,
+   "outputTokens": 1275,
+   "cost": 0.0008931,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:32.552Z"
+  },
+  {
+   "id": "146c4c1f-7727-49c4-b748-5b9cd7c2613b",
+   "department": "skeleton",
+   "provider": "code",
+   "model": "house-kit",
+   "target": "rosa",
+   "ms": 148,
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "attempts": 1,
+   "at": "2026-12-16T17:06:32.700Z"
+  },
+  {
+   "id": "1e3e2948-c6ea-49fc-9a66-2ea513ba36fd",
+   "department": "drawing",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "bakery",
+   "ms": 19857,
+   "inputTokens": 6428,
+   "outputTokens": 22893,
+   "cachedInputTokens": 3066,
+   "cost": 0.035623245,
+   "attempts": 2,
+   "at": "2026-12-16T17:06:42.450Z"
+  },
+  {
+   "id": "9428e90a-abd7-4b0d-baff-583276274d95",
+   "department": "animation",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "scene-5",
+   "ms": 5578,
+   "inputTokens": 2525,
+   "outputTokens": 4558,
+   "cachedInputTokens": 2132,
+   "cost": 0.007000365,
+   "attempts": 1,
+   "at": "2026-12-16T17:08:05.625Z"
+  },
+  {
+   "id": "71fe266e-d3dc-46b7-92cd-ff18d471edd9",
+   "department": "animation",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "scene-3",
+   "ms": 7452,
+   "inputTokens": 2478,
+   "outputTokens": 6368,
+   "cachedInputTokens": 2294,
+   "cost": 0.009638205,
+   "attempts": 1,
+   "at": "2026-12-16T17:08:07.491Z"
+  },
+  {
+   "id": "6b4b661d-40f5-4ffe-8366-806877ee17de",
+   "department": "animation",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "scene-2",
+   "ms": 7868,
+   "inputTokens": 2491,
+   "outputTokens": 6058,
+   "cachedInputTokens": 2294,
+   "cost": 0.00917808,
+   "attempts": 1,
+   "at": "2026-12-16T17:08:07.861Z"
+  },
+  {
+   "id": "b0c29c21-9bda-476c-9b6b-40254cb792c1",
+   "department": "animation",
+   "provider": "nexus",
+   "model": "glm-5p3-flash",
+   "target": "scene-1",
+   "ms": 8105,
+   "inputTokens": 2458,
+   "outputTokens": 585,
+   "cost": 0.0006612,
+   "attempts": 1,
+   "at": "2026-12-16T17:08:08.099Z"
+  },
+  {
+   "id": "6836d052-5c07-4dfd-86f7-fb1b07e332aa",
+   "department": "animation",
+   "provider": "nexus",
+   "model": "glm-5p3-flash",
+   "target": "scene-4",
+   "ms": 8706,
+   "inputTokens": 2423,
+   "outputTokens": 1113,
+   "cost": 0.00091995,
+   "attempts": 1,
+   "at": "2026-12-16T17:08:08.766Z"
+  },
+  {
+   "id": "2d279747-c674-41e1-a15b-dbf06c89772d",
+   "department": "notes",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "rosa",
+   "ms": 1546,
+   "inputTokens": 2861,
+   "outputTokens": 406,
+   "cachedInputTokens": 2316,
+   "cost": 0.0008307449999999999,
+   "attempts": 1,
+   "at": "2026-12-16T17:09:29.683Z"
+  },
+  {
+   "id": "4e586503-53b6-4def-8cbb-c1c5110c535c",
+   "department": "notes",
+   "provider": "nexus",
+   "model": "deepseek-v4p1-flash-1214-ultrafast",
+   "target": "scene-5",
+   "ms": 3836,
+   "inputTokens": 6607,
+   "outputTokens": 2541,
+   "cachedInputTokens": 5874,
+   "cost": 0.00413043,
+   "attempts": 1,
+   "at": "2026-12-16T17:10:27.063Z"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "68fcc3c8c59927afce04",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:49.468Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\n\"kind\": \"interior\",\n\"time\": \"morning\",\n\"wall\": { \"color\": \"#A0786A\", \"pattern\": \"panels\", \"accent\": \"#8A6055\", \"wainscot\": \"#6E5A4A\" },\n\"ground\": { \"color\": \"#7A5A48\", \"pattern\": \"boards\" },\n\"view\": \"city\",\n\"pieces\": [\n{ \"id\": \"paper-shelf\", \"kind\": \"shelf\", \"label\": \"paper shelf\", \"plane\": \"wall\", \"x\": 360, \"y\": 300, \"scale\": 1.0, \"color\": \"#6E5A48\", \"accent\": \"#4E7D7A\" },\n{ \"id\": \"pendant\", \"kind\": \"pendant\", \"label\": \"studio lamp\", \"plane\": \"wall\", \"x\": 700, \"y\": 130, \"scale\": 1.0, \"color\": \"#D9CBB0\" },\n{ \"id\": \"clock\", \"kind\": \"clock\", \"label\": \"clock\", \"plane\": \"wall\", \"x\": 960, \"y\": 170, \"scale\": 1.0, \"color\": \"#3A3247\", \"accent\": \"#E6E0D0\" },\n{ \"id\": \"window\", \"kind\": \"window\", \"label\": \"window\", \"plane\": \"wall\", \"x\": 1560, \"y\": 310, \"scale\": 1.0, \"color\": \"#E6DECB\", \"accent\": \"#9C6B5E\" },\n{ \"id\": \"drawing-desk-left\", \"kind\": \"desk\", \"label\": \"drawing desk\", \"plane\": \"floor\", \"x\": 370, \"scale\": 0.85, \"color\": \"#8A6A4E\", \"accent\": \"#4E7D7A\" },\n{ \"id\": \"light-table\", \"kind\": \"drawn\", \"label\": \"light table\", \"plane\": \"floor\", \"x\": 960, \"scale\": 1.0, \"color\": \"#C9B896\", \"accent\": \"#F5EECF\", \"width\": 360, \"height\": 200, \"svg\": \"<g><rect x=\\\"10\\\" y=\\\"40\\\" width=\\\"340\\\" height=\\\"26\\\" rx=\\\"8\\\" fill=\\\"#C9B896\\\"/><rect x=\\\"34\\\" y=\\\"46\\\" width=\\\"292\\\" height=\\\"14\\\" rx=\\\"6\\\" fill=\\\"#F5EECF\\\"/><rect x=\\\"60\\\" y=\\\"18\\\" width=\\\"150\\\" height=\\\"26\\\" rx=\\\"3\\\" fill=\\\"#EDE6D4\\\"/><path d=\\\"M70 28 L200 28\\\" stroke=\\\"#B9AE93\\\" stroke-width=\\\"2\\\" fill=\\\"none\\\"/><path d=\\\"M70 36 L170 36\\\" stroke=\\\"#B9AE93\\\" stroke-width=\\\"2\\\" fill=\\\"none\\\"/><rect x=\\\"40\\\" y=\\\"66\\\" width=\\\"12\\\" height=\\\"124\\\" fill=\\\"#7A6A55\\\"/><rect x=\\\"308\\\" y=\\\"66\\\" width=\\\"12\\\" height=\\\"124\\\" fill=\\\"#7A6A55\\\"/><rect x=\\\"40\\\" y=\\\"184\\\" width=\\\"280\\\" height=\\\"10\\\" fill=\\\"#7A6A55\\\"/></g>\" },\n{ \"id\": \"drawing-desk-right\", \"kind\": \"desk\", \"label\": \"drawing desk\", \"plane\": \"floor\", \"x\": 1580, \"scale\": 0.9, \"color\": \"#8A6A4E\", \"accent\": \"#4E7D7A\" },\n{ \"id\": \"fern\", \"kind\": \"plant\", \"label\": \"plant\", \"plane\": \"front\", \"x\": 70, \"scale\": 1.3, \"color\": \"#5F8A5A\", \"accent\": \"#E6DBC3\" }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 27056,
+      "inputTokens": 3350,
+      "outputTokens": 3113,
+      "reasoningTokens": 2256,
+      "cost": 0.0183872
+    }
+  }
+}

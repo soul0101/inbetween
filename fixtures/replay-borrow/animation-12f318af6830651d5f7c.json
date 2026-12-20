@@ -1,0 +1,18 @@
+{
+  "key": "12f318af6830651d5f7c",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:23:29.049Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 23002,
+      "inputTokens": 2493,
+      "outputTokens": 16000,
+      "reasoningTokens": 16000,
+      "cost": 0.02409183
+    }
+  }
+}

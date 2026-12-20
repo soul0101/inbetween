@@ -1,0 +1,18 @@
+{
+  "key": "9a7fdcd8bf01980bc2cf",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:23:11.570Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"start\":[\"sam\",\"shelf\"],\"holding\":{\"sam\":\"drill\"},\"beats\":[{\"kind\":\"set-up\",\"seconds\":2,\"lineup\":[\"sam\",\"shelf\"],\"acts\":[{\"who\":\"sam\",\"does\":\"write\",\"prop\":\"shelf\",\"face\":\"determined\"}]},{\"kind\":\"action\",\"seconds\":2,\"lineup\":[\"sam\",\"shelf\"],\"acts\":[{\"who\":\"sam\",\"does\":\"press\",\"prop\":\"drill\",\"face\":\"shocked\"}]},{\"kind\":\"reaction\",\"seconds\":1.5,\"lineup\":[\"sam\",\"shelf\"],\"acts\":[{\"who\":\"sam\",\"does\":\"react\",\"face\":\"shocked\"}]},{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"sam\",\"shelf\"],\"acts\":[]}],\"description\":\"Sam works on the shelf with the drill; the drill breaks and Sam looks shocked.\"}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 5525,
+      "inputTokens": 2519,
+      "outputTokens": 2026,
+      "reasoningTokens": 1835,
+      "cost": 0.0032229
+    }
+  }
+}

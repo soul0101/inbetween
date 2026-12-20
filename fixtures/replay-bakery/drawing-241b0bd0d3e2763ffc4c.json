@@ -1,0 +1,18 @@
+{
+  "key": "241b0bd0d3e2763ffc4c",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T16:58:03.989Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{ \"realCm\": 180, \"use\": \"floor\", \"svg\": \"<g><rect x=\\\"20\\\" y=\\\"10\\\" width=\\\"120\\\" height=\\\"160\\\" rx=\\\"6\\\" fill=\\\"#9aa3a8\\\"/><rect x=\\\"20\\\" y=\\\"10\\\" width=\\\"120\\\" height=\\\"18\\\" rx=\\\"6\\\" fill=\\\"#b7bfc4\\\"/><rect x=\\\"30\\\" y=\\\"40\\\" width=\\\"100\\\" height=\\\"8\\\" rx=\\\"4\\\" fill=\\\"#7d868b\\\"/><circle cx=\\\"42\\\" cy=\\\"28\\\" r=\\\"5\\\" fill=\\\"#6f787d\\\"/><circle cx=\\\"60\\\" cy=\\\"28\\\" r=\\\"5\\\" fill=\\\"#6f787d\\\"/><circle cx=\\\"100\\\" cy=\\\"28\\\" r=\\\"5\\\" fill=\\\"#6f787d\\\"/><circle cx=\\\"118\\\" cy=\\\"28\\\" r=\\\"5\\\" fill=\\\"#6f787d\\\"/><rect x=\\\"30\\\" y=\\\"58\\\" width=\\\"100\\\" height=\\\"6\\\" rx=\\\"3\\\" fill=\\\"#c8ced2\\\"/><rect x=\\\"30\\\" y=\\\"74\\\" width=\\\"100\\\" height=\\\"80\\\" rx=\\\"4\\\" fill=\\\"#848d92\\\"/><rect x=\\\"38\\\" y=\\\"82\\\" width=\\\"84\\\" height=\\\"60\\\" rx=\\\"4\\\" fill=\\\"#4a5257\\\"/><rect x=\\\"38\\\" y=\\\"82\\\" width=\\\"84\\\" height=\\\"60\\\" rx=\\\"4\\\" fill=\\\"none\\\" stroke=\\\"#6f787d\\\" stroke-width=\\\"2\\\"/><path d=\\\"M46 134 L92 88 L104 88 L58 134 Z\\\" fill=\\\"#6b757b\\\" opacity=\\\"0.7\\\"/><path d=\\\"M70 134 L108 96 L112 104 L82 134 Z\\\" fill=\\\"#8b959b\\\" opacity=\\\"0.6\\\"/><rect x=\\\"30\\\" y=\\\"162\\\" width=\\\"100\\\" height=\\\"4\\\" rx=\\\"2\\\" fill=\\\"#7d868b\\\"/><rect x=\\\"24\\\" y=\\\"166\\\" width=\\\"14\\\" height=\\\"6\\\" rx=\\\"2\\\" fill=\\\"#6f787d\\\"/><rect x=\\\"122\\\" y=\\\"166\\\" width=\\\"14\\\" height=\\\"6\\\" rx=\\\"2\\\" fill=\\\"#6f787d\\\"/><rect x=\\\"26\\\" y=\\\"14\\\" width=\\\"8\\\" height=\\\"150\\\" rx=\\\"4\\\" fill=\\\"#c8ced2\\\" opacity=\\\"0.5\\\"/></g>\", \"width\": 160, \"height\": 180 }",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 4272,
+      "inputTokens": 707,
+      "outputTokens": 626,
+      "reasoningTokens": 87,
+      "cost": 0.00041904999999999997
+    }
+  }
+}

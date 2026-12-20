@@ -1,0 +1,8 @@
+# Uploaded to Vercel: the app only. Never secrets, private notes or the demo film's media.
+.env*
+!.env.example
+_private/
+video/
+docs/
+*.log
+.vercel/

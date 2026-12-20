@@ -1,0 +1,377 @@
+/* Landing: one viewport on a laptop; script on the left, the sample films on the right. */
+.page {
+  height: 100dvh;
+  overflow: auto;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 0 clamp(20px, 3.4vw, 56px);
+  scrollbar-width: thin;
+}
+
+/* ------------------------------ Top ------------------------------ */
+.top {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.015em;
+}
+.resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--rc);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink2);
+  font-weight: 500;
+  max-width: 50vw;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: border-color var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+.resume:hover {
+  border-color: var(--ink2);
+  color: var(--ink);
+}
+
+/* ------------------------------ Main ------------------------------ */
+.main {
+  display: grid;
+  grid-template-columns: minmax(340px, 410px) minmax(0, 1fr);
+  gap: clamp(40px, 4.4vw, 72px);
+  align-items: start;
+  align-content: safe center;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 0;
+  padding: 8px 0 16px;
+}
+
+.lead {
+  display: grid;
+  gap: 20px;
+  align-content: center;
+}
+.h1 {
+  font-size: clamp(34px, 3vw, 46px);
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.how {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink2);
+  max-width: 42ch;
+  text-wrap: pretty;
+}
+
+/* The script box: the studio's paper, with its action inside. */
+.box {
+  margin-top: 4px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  display: grid;
+  transition: border-color var(--fast) var(--ease), box-shadow var(--fast) var(--ease);
+}
+.box:focus-within {
+  border-color: var(--line2);
+  box-shadow: 0 0 0 3px var(--wash);
+}
+.text {
+  height: clamp(112px, 17vh, 160px);
+  padding: 16px 18px 8px;
+  font-size: 15px;
+  line-height: 1.55;
+  resize: none;
+  outline: none;
+  scrollbar-width: thin;
+}
+.text:focus-visible {
+  outline: none;
+}
+.text::placeholder {
+  color: var(--ink3);
+}
+.boxFoot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 8px 8px 18px;
+}
+.state {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--ink3);
+}
+.boxClosed .state {
+  color: var(--ink2);
+}
+.state kbd {
+  font: 400 11px var(--mono);
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  display: inline-grid;
+  place-items: center;
+  margin-right: 3px;
+  vertical-align: middle;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  color: var(--ink3);
+}
+.example {
+  color: var(--ink2);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--line2);
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+.example:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink2);
+}
+.make {
+  height: 36px;
+  padding: 0 14px;
+  flex: none;
+}
+
+.proof {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink3);
+}
+.proof b {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ------------------------------ Films ------------------------------ */
+.films {
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+.filmsHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.filmsHead h2 {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.filmsHead p {
+  color: var(--ink3);
+  font-size: 13px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 20px;
+  /* Two rows of 16:9 tiles plus captions must fit the viewport: cap the width by the height available. */
+  width: min(100%, calc((100dvh - 290px) * 16 / 9 + 20px));
+  margin: 0 auto;
+}
+
+.tile {
+  min-width: 0;
+  display: grid;
+  gap: 10px;
+  animation: rise var(--mid) var(--ease) both;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.frame {
+  position: relative;
+  border-radius: var(--r);
+  transition: transform var(--mid) var(--ease);
+}
+.open {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r);
+  overflow: hidden;
+  background: var(--wash);
+  box-shadow: 0 0 0 1px var(--line);
+  transition: box-shadow var(--fast) var(--ease);
+}
+.open:focus-visible {
+  outline-offset: 3px;
+  border-radius: var(--r);
+}
+.film {
+  width: 100%;
+  height: 100%;
+}
+.film svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Actions sit on the film, shown on hover or focus. Open is the film itself; this label only shows it. */
+.acts {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  display: flex;
+  gap: 8px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity var(--fast) var(--ease), transform var(--fast) var(--ease);
+}
+.actOpen {
+  height: 30px;
+  padding: 0 12px;
+}
+.actReplay {
+  height: 30px;
+  padding: 0 12px;
+  pointer-events: auto;
+  border-color: transparent;
+  color: var(--ink);
+}
+.actReplay:hover:not(:disabled) {
+  border-color: var(--ink2);
+}
+
+.frame:hover,
+.frame:focus-within {
+  transform: scale(1.015);
+}
+.frame:hover .open,
+.frame:focus-within .open {
+  box-shadow: 0 0 0 1px var(--line2), 0 10px 24px -14px rgba(28, 27, 25, 0.35);
+}
+.frame:hover .acts,
+.frame:focus-within .acts {
+  opacity: 1;
+  transform: none;
+}
+@media (hover: none) {
+  .acts {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.cap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  row-gap: 2px;
+  padding: 0 2px;
+}
+.cap h3 {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.meta {
+  font: 400 11px/20px var(--mono);
+  color: var(--ink3);
+  white-space: nowrap;
+}
+.line {
+  grid-column: 1 / -1;
+  color: var(--ink2);
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Leaving for the studio: the chosen film settles instead of the page blinking. */
+.leaving .frame {
+  transform: scale(0.99);
+}
+
+/* ------------------------------ Foot ------------------------------ */
+.foot {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink3);
+}
+.foot a {
+  color: var(--ink2);
+  text-decoration: underline;
+  text-decoration-color: var(--line2);
+  text-underline-offset: 3px;
+}
+.foot a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink2);
+}
+
+/* ------------------------------ Small screens: stack and scroll ------------------------------ */
+@media (max-width: 960px) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 40px;
+    padding: 16px 0 32px;
+  }
+  .lead {
+    max-width: 560px;
+  }
+  .grid {
+    width: 100%;
+  }
+}
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .filmsHead {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .foot {
+    height: auto;
+    padding: 12px 0 20px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    animation: none;
+  }
+  .frame:hover,
+  .frame:focus-within,
+  .leaving .frame {
+    transform: none;
+  }
+}

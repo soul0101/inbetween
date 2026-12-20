@@ -1,0 +1,1955 @@
+{
+  "id": "ship",
+  "version": 1,
+  "title": "One Week to Ship",
+  "script": "Maya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers build it while the tester hunts for bugs.\nMaya presses the launch button and the phone lights up.\nThe whole team cheers as the first users arrive.",
+  "cast": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "features": [
+        "teal blazer",
+        "dark bun",
+        "lanyard badge"
+      ],
+      "color": "peach",
+      "status": "ready",
+      "kind": "character",
+      "description": "Leads the app team and presses the launch. Teal blazer, dark bun, lanyard badge.",
+      "spec": {
+        "build": {
+          "height": 1.02,
+          "width": 1.17,
+          "head": 1.02,
+          "limb": 1.1
+        },
+        "skin": "#C68B6B",
+        "hair": {
+          "style": "bun",
+          "color": "#3B2A20"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "none",
+          "beard": "none"
+        },
+        "eye": "#3B2A20",
+        "top": {
+          "style": "jacket",
+          "color": "#2F7C78",
+          "sleeve": "long",
+          "trim": "#245B58"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#4A4E57"
+        },
+        "shoes": "#3B2A20",
+        "extras": [
+          {
+            "id": "lanyard-badge",
+            "label": "lanyard badge",
+            "attach": "chest",
+            "layer": "front",
+            "svg": "<path d=\"M -12 -152 L -6 -122\" fill=\"none\" stroke=\"#5B6770\" stroke-width=\"3\"/><path d=\"M 12 -152 L 6 -122\" fill=\"none\" stroke=\"#5B6770\" stroke-width=\"3\"/><rect x=\"-12\" y=\"-126\" width=\"24\" height=\"30\" rx=\"2\" fill=\"#E8E0D0\"/><rect x=\"-12\" y=\"-126\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#2F7C78\"/><rect x=\"-7\" y=\"-113\" width=\"14\" height=\"3\" fill=\"#B9AE9A\"/><rect x=\"-7\" y=\"-106\" width=\"10\" height=\"3\" fill=\"#B9AE9A\"/>"
+          },
+          {
+            "id": "red-scarf",
+            "label": "red scarf",
+            "attach": "neck",
+            "layer": "front",
+            "svg": "<path d=\"M -19 -154 Q 0 -146 19 -154 L 19 -138 Q 0 -130 -19 -138 Z\" fill=\"#B5533C\"/>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "designer",
+      "name": "The Designer",
+      "features": [
+        "mustard sweater",
+        "round glasses",
+        "pencil"
+      ],
+      "color": "sage",
+      "status": "ready",
+      "kind": "character",
+      "description": "Draws every screen of the app on the board. Mustard sweater, round glasses, pencil.",
+      "spec": {
+        "build": {
+          "height": 0.9,
+          "width": 1.02,
+          "head": 1.05,
+          "limb": 0.98
+        },
+        "skin": "#C68B6A",
+        "hair": {
+          "style": "bob",
+          "color": "#1F1B19"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "round",
+          "beard": "none"
+        },
+        "eye": "#3B2A20",
+        "top": {
+          "style": "sweater",
+          "color": "#C9A03A",
+          "sleeve": "long",
+          "trim": "#A77F2C"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#4E5A63"
+        },
+        "shoes": "#3A3F44",
+        "extras": [
+          {
+            "id": "pencil",
+            "label": "pencil",
+            "attach": "handR",
+            "layer": "front",
+            "svg": "<g><rect x=\"23\" y=\"-94\" width=\"8\" height=\"3\" rx=\"1\" fill=\"#B5533C\"/><polygon points=\"23,-91 31,-91 34,-72 26,-72\" fill=\"#D9A441\"/><polygon points=\"26,-72 34,-72 30,-66\" fill=\"#3A2E24\"/></g>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "engineers",
+      "name": "The Engineers",
+      "features": [
+        "grey hoodie",
+        "headphones"
+      ],
+      "color": "sky",
+      "status": "ready",
+      "kind": "character",
+      "count": 2,
+      "description": "Two builders who code the app. Grey hoodies, headphones.",
+      "spec": {
+        "build": {
+          "height": 1,
+          "width": 1,
+          "head": 1,
+          "limb": 1
+        },
+        "skin": "#C08A63",
+        "hair": {
+          "style": "afro",
+          "color": "#6B3F26"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "none",
+          "beard": "none"
+        },
+        "eye": "#2E211A",
+        "top": {
+          "style": "hoodie",
+          "color": "#3E4044",
+          "sleeve": "long"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#5B5347"
+        },
+        "shoes": "#2C2A28",
+        "extras": [
+          {
+            "id": "headphones",
+            "label": "headphones",
+            "attach": "head",
+            "layer": "front",
+            "svg": "<path d=\"M -26 -178 C -26 -204 26 -204 26 -178\" fill=\"none\" stroke=\"#8A8178\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"-31\" y=\"-184\" width=\"10\" height=\"18\" rx=\"4\" fill=\"#8A8178\"/><rect x=\"21\" y=\"-184\" width=\"10\" height=\"18\" rx=\"4\" fill=\"#8A8178\"/><rect x=\"-29\" y=\"-181\" width=\"6\" height=\"12\" rx=\"3\" fill=\"#B0A69A\"/><rect x=\"23\" y=\"-181\" width=\"6\" height=\"12\" rx=\"3\" fill=\"#B0A69A\"/>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tester",
+      "name": "The Tester",
+      "features": [
+        "olive jacket",
+        "curly hair",
+        "magnifying glass"
+      ],
+      "color": "rose",
+      "status": "ready",
+      "kind": "character",
+      "description": "Hunts the bugs out of the app. Olive jacket, curly hair, magnifying glass.",
+      "spec": {
+        "build": {
+          "height": 1.06,
+          "width": 0.88,
+          "head": 0.98,
+          "limb": 0.92
+        },
+        "skin": "#C9A184",
+        "hair": {
+          "style": "curly",
+          "color": "#A7A39B"
+        },
+        "face": {
+          "brows": true,
+          "glasses": "none",
+          "beard": "stubble"
+        },
+        "eye": "#4B3B2F",
+        "top": {
+          "style": "jacket",
+          "color": "#7A7A45",
+          "sleeve": "long",
+          "trim": "#6B6B3A"
+        },
+        "bottom": {
+          "style": "trousers",
+          "color": "#5C5F66"
+        },
+        "shoes": "#4A4440",
+        "extras": [
+          {
+            "id": "magnifying-glass",
+            "label": "magnifying glass",
+            "attach": "handR",
+            "layer": "front",
+            "svg": "<line x1=\"28\" y1=\"-80\" x2=\"36\" y2=\"-90\" stroke=\"#6E6A5E\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"41\" cy=\"-98\" r=\"13\" fill=\"#E8ECEA\" fill-opacity=\"0.45\" stroke=\"#6E6A5E\" stroke-width=\"3\"/>"
+          }
+        ]
+      }
+    },
+    {
+      "id": "app-phone",
+      "name": "The App Phone",
+      "features": [
+        "glowing screen",
+        "slim black case"
+      ],
+      "color": "butter",
+      "status": "ready",
+      "kind": "prop",
+      "description": "The phone the team ships; it lights up at launch. Slim black case, glowing screen.",
+      "spec": {
+        "svg": "<g><rect x=\"12\" y=\"2\" width=\"76\" height=\"166\" rx=\"16\" fill=\"#A9C9BD\" opacity=\"0.14\"/><rect x=\"15\" y=\"5\" width=\"70\" height=\"160\" rx=\"13\" fill=\"#A9C9BD\" opacity=\"0.18\"/><rect x=\"18\" y=\"8\" width=\"64\" height=\"154\" rx=\"11\" fill=\"#26282B\"/><rect x=\"24\" y=\"20\" width=\"52\" height=\"122\" rx=\"4\" fill=\"#C3DCD2\"/><rect x=\"24\" y=\"20\" width=\"52\" height=\"16\" rx=\"4\" fill=\"#A9C9BD\" opacity=\"0.75\"/><rect x=\"30\" y=\"48\" width=\"40\" height=\"22\" rx=\"3\" fill=\"#EEF4F0\" opacity=\"0.9\"/><rect x=\"30\" y=\"78\" width=\"40\" height=\"9\" rx=\"3\" fill=\"#9FBFB4\" opacity=\"0.85\"/><circle cx=\"50\" cy=\"14\" r=\"1.8\" fill=\"#4A4D52\"/><rect x=\"40\" y=\"148\" width=\"20\" height=\"3\" rx=\"1.5\" fill=\"#4A4D52\"/></g>",
+        "width": 100,
+        "height": 170,
+        "grip": {
+          "x": 50,
+          "y": 125
+        },
+        "scale": 0.17
+      }
+    },
+    {
+      "id": "sketch-board",
+      "name": "The Big Board",
+      "features": [
+        "white surface",
+        "sketch grid"
+      ],
+      "color": "sand",
+      "status": "ready",
+      "kind": "prop",
+      "description": "Where the app's screens get sketched. White surface, sketch grid.",
+      "spec": {
+        "svg": "<g><rect x=\"8\" y=\"8\" width=\"134\" height=\"120\" rx=\"5\" fill=\"#8C9490\"/><rect x=\"13\" y=\"13\" width=\"124\" height=\"110\" rx=\"2\" fill=\"#FAF8F2\"/><path d=\"M33 20V116 M53 20V116 M73 20V116 M93 20V116 M113 20V116 M20 34H130 M20 54H130 M20 74H130 M20 94H130\" stroke=\"#DCD6C6\" stroke-width=\"1\" fill=\"none\"/><rect x=\"36\" y=\"40\" width=\"28\" height=\"20\" rx=\"2\" fill=\"none\" stroke=\"#A9A292\" stroke-width=\"1.5\"/><rect x=\"82\" y=\"40\" width=\"28\" height=\"20\" rx=\"2\" fill=\"none\" stroke=\"#A9A292\" stroke-width=\"1.5\"/><path d=\"M40 46H60 M40 51H54 M86 46H106 M86 51H100\" stroke=\"#C08A6A\" stroke-width=\"1.5\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"22\" y=\"118\" width=\"106\" height=\"7\" rx=\"3\" fill=\"#B0A896\"/><rect x=\"70\" y=\"125\" width=\"10\" height=\"42\" fill=\"#8C9490\"/><path d=\"M75 166L38 186 M75 166L112 186\" stroke=\"#8C9490\" stroke-width=\"6\" stroke-linecap=\"round\" fill=\"none\"/></g>",
+        "width": 150,
+        "height": 190,
+        "scale": 0.71
+      }
+    },
+    {
+      "id": "launch-button",
+      "name": "The Launch Button",
+      "features": [
+        "red dome",
+        "metal base"
+      ],
+      "color": "peach",
+      "status": "ready",
+      "kind": "prop",
+      "description": "The button Maya presses to release the app. Red dome, metal base.",
+      "spec": {
+        "svg": "<g><ellipse cx=\"60\" cy=\"104\" rx=\"50\" ry=\"13\" fill=\"#7F8588\"/><rect x=\"10\" y=\"88\" width=\"100\" height=\"16\" fill=\"#9AA0A3\"/><ellipse cx=\"60\" cy=\"88\" rx=\"50\" ry=\"13\" fill=\"#B7BCBE\"/><rect x=\"30\" y=\"76\" width=\"60\" height=\"14\" fill=\"#8F9598\"/><ellipse cx=\"60\" cy=\"76\" rx=\"30\" ry=\"8\" fill=\"#C2C6C7\"/><path d=\"M32,76 A28,26 0 0 1 88,76 Z\" fill=\"#A8443C\"/><ellipse cx=\"50\" cy=\"62\" rx=\"9\" ry=\"6\" fill=\"#C4705F\" opacity=\"0.75\"/></g>",
+        "width": 120,
+        "height": 120,
+        "scale": 0.31
+      }
+    },
+    {
+      "id": "team-workspace",
+      "name": "Team Workspace",
+      "features": [
+        "rows of desks",
+        "sticky-note wall",
+        "city window"
+      ],
+      "color": null,
+      "status": "ready",
+      "kind": "place",
+      "description": "Where the team races to ship the app in a week. Rows of desks, sticky-note wall, city window.",
+      "spec": {
+        "kind": "interior",
+        "time": "day",
+        "wall": {
+          "color": "#8C7693",
+          "pattern": "panels",
+          "accent": "#6F6075",
+          "wainscot": "#6A5B6E"
+        },
+        "ground": {
+          "color": "#5C4F5A",
+          "pattern": "carpet"
+        },
+        "view": "city",
+        "pieces": [
+          {
+            "id": "sticky-note-wall",
+            "kind": "drawn",
+            "label": "sticky-note wall",
+            "plane": "wall",
+            "x": 380,
+            "y": 250,
+            "color": "#6F5F73",
+            "accent": "#B99A55",
+            "svg": "<rect x=\"0\" y=\"0\" width=\"400\" height=\"300\" rx=\"8\" fill=\"#6F5F73\"/><rect x=\"24\" y=\"26\" width=\"64\" height=\"56\" fill=\"#B99A55\"/><rect x=\"104\" y=\"20\" width=\"58\" height=\"62\" fill=\"#6F8F8A\"/><rect x=\"178\" y=\"30\" width=\"70\" height=\"54\" fill=\"#8A8A5A\"/><rect x=\"264\" y=\"22\" width=\"60\" height=\"60\" fill=\"#5A5C60\"/><rect x=\"340\" y=\"34\" width=\"42\" height=\"52\" fill=\"#B99A55\"/><rect x=\"30\" y=\"104\" width=\"72\" height=\"58\" fill=\"#6F8F8A\"/><rect x=\"118\" y=\"98\" width=\"60\" height=\"66\" fill=\"#8A8A5A\"/><rect x=\"194\" y=\"108\" width=\"66\" height=\"54\" fill=\"#B99A55\"/><rect x=\"276\" y=\"100\" width=\"58\" height=\"64\" fill=\"#6F8F8A\"/><rect x=\"350\" y=\"112\" width=\"34\" height=\"50\" fill=\"#5A5C60\"/><rect x=\"26\" y=\"184\" width=\"66\" height=\"58\" fill=\"#8A8A5A\"/><rect x=\"108\" y=\"178\" width=\"62\" height=\"64\" fill=\"#5A5C60\"/><rect x=\"186\" y=\"188\" width=\"70\" height=\"54\" fill=\"#B99A55\"/><rect x=\"272\" y=\"180\" width=\"58\" height=\"62\" fill=\"#6F8F8A\"/><rect x=\"346\" y=\"192\" width=\"38\" height=\"50\" fill=\"#8A8A5A\"/><rect x=\"30\" y=\"252\" width=\"340\" height=\"18\" rx=\"4\" fill=\"#5A4F60\"/>",
+            "width": 400,
+            "height": 300
+          },
+          {
+            "id": "clock",
+            "kind": "clock",
+            "label": "clock",
+            "plane": "wall",
+            "x": 960,
+            "y": 170,
+            "color": "#5A4F60",
+            "accent": "#D8D0C0",
+            "scale": 0.9
+          },
+          {
+            "id": "city-window",
+            "kind": "window",
+            "label": "city window",
+            "plane": "wall",
+            "x": 1560,
+            "y": 320,
+            "color": "#C7C1C9",
+            "accent": "#4F6F7A"
+          },
+          {
+            "id": "desk-left",
+            "kind": "desk",
+            "label": "desk",
+            "plane": "floor",
+            "x": 330,
+            "color": "#7A6A5A",
+            "accent": "#4F7F7A",
+            "scale": 0.9
+          },
+          {
+            "id": "desk-middle",
+            "kind": "desk",
+            "label": "desk",
+            "plane": "floor",
+            "x": 960,
+            "color": "#7A6A5A",
+            "accent": "#4F7F7A",
+            "scale": 0.9
+          },
+          {
+            "id": "desk-right",
+            "kind": "desk",
+            "label": "desk",
+            "plane": "floor",
+            "x": 1590,
+            "color": "#7A6A5A",
+            "accent": "#4F7F7A",
+            "scale": 0.9
+          },
+          {
+            "id": "foreground-plant",
+            "kind": "plant",
+            "label": "plant",
+            "plane": "front",
+            "x": 74,
+            "color": "#4E6F5A",
+            "accent": "#8A6A4E",
+            "scale": 1.4
+          }
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-1",
+      "line": "Maya's team has one week to ship their new app.",
+      "mentions": [
+        {
+          "castId": "maya",
+          "start": 0,
+          "end": 6
+        },
+        {
+          "castId": "designer",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "castId": "app-phone",
+          "start": 39,
+          "end": 46
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F4F1EA",
+        "floor": "#EDE9E0",
+        "shape": "arch",
+        "shapeColor": "#E3E7EF",
+        "shapeX": 1400
+      },
+      "duration": 6.17,
+      "actors": [
+        {
+          "id": "maya",
+          "rig": "maya",
+          "x": 1082,
+          "facing": 1,
+          "prop": "app-phone"
+        },
+        {
+          "id": "designer",
+          "rig": "designer",
+          "row": "back"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "designer",
+          "verb": "enter",
+          "t0": 0,
+          "t1": 1.79,
+          "params": {
+            "from": "left",
+            "x": 838
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "maya",
+          "verb": "emote",
+          "t0": 0.05,
+          "t1": 1.79,
+          "params": {
+            "emotion": "determined"
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 1.79,
+          "t1": 2.99,
+          "params": {
+            "emotion": "worried"
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "maya",
+          "verb": "emote",
+          "t0": 1.79,
+          "t1": 2.09,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "maya",
+          "verb": "face",
+          "t0": 1.99,
+          "t1": 2.39,
+          "params": {
+            "dir": "left"
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 2.44,
+          "t1": 4.27,
+          "params": {
+            "motion": "present"
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 2.92,
+          "t1": 4.34,
+          "params": {
+            "motion": "react"
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 2.99,
+          "t1": 3.29,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 4.42,
+          "t1": 5.67,
+          "params": {
+            "motion": "nod"
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 4.42,
+          "t1": 5.67,
+          "params": {
+            "emotion": "determined"
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "maya",
+          "verb": "emote",
+          "t0": 4.9,
+          "t1": 5.67,
+          "params": {
+            "emotion": "proud"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "team-workspace",
+      "caption": {
+        "text": "Maya's team has one week to ship their new app.",
+        "position": "bottom"
+      },
+      "description": "The Designer arrives ready to work. Maya holds the App Phone up, proud."
+    },
+    {
+      "id": "scene-2",
+      "line": "The designer sketches every screen on a big board.",
+      "mentions": [
+        {
+          "castId": "designer",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "castId": "sketch-board",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F2F4F1",
+        "floor": "#E9EDE8",
+        "shape": "panel",
+        "shapeColor": "#DCE6E2",
+        "shapeX": 300
+      },
+      "duration": 7.54,
+      "actors": [
+        {
+          "id": "maya",
+          "rig": "maya",
+          "x": 1275,
+          "facing": 1
+        },
+        {
+          "id": "designer",
+          "rig": "designer"
+        },
+        {
+          "id": "sketch-board",
+          "rig": "sketch-board"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "designer",
+          "verb": "enter",
+          "t0": 0,
+          "t1": 1.49,
+          "params": {
+            "from": "left",
+            "x": 960
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 0.19,
+          "t1": 1.12,
+          "params": {
+            "motion": "nod",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "sketch-board",
+          "verb": "enter",
+          "t0": 0.3,
+          "t1": 0.99,
+          "params": {
+            "style": "drop",
+            "x": 645
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 1.49,
+          "t1": 2.99,
+          "params": {
+            "motion": "think",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "maya",
+          "verb": "face",
+          "t0": 1.85,
+          "t1": 2.15,
+          "params": {
+            "dir": "left"
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 2.19,
+          "t1": 3.13,
+          "params": {
+            "motion": "nod",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "designer",
+          "verb": "move",
+          "t0": 3.14,
+          "t1": 3.59,
+          "params": {
+            "x": 864
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "maya",
+          "verb": "move",
+          "t0": 3.22,
+          "t1": 3.67,
+          "params": {
+            "x": 1204
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "sketch-board",
+          "verb": "do",
+          "t0": 3.22,
+          "t1": 4.72,
+          "params": {
+            "motion": "pulse",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 3.59,
+          "t1": 4.94,
+          "params": {
+            "motion": "write",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 3.95,
+          "t1": 5.45,
+          "params": {
+            "motion": "think",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "designer",
+          "verb": "face",
+          "t0": 5.09,
+          "t1": 5.39,
+          "params": {
+            "dir": "right"
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 5.43,
+          "t1": 6.8,
+          "params": {
+            "motion": "present",
+            "speed": 1.33
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 5.79,
+          "t1": 7.04,
+          "params": {
+            "motion": "clap",
+            "speed": 1.33
+          }
+        }
+      ],
+      "camera": [],
+      "place": "team-workspace",
+      "caption": {
+        "text": "The designer sketches every screen on a big board.",
+        "position": "bottom"
+      },
+      "description": "The Designer thinks, then draws every screen on the Big Board. Maya claps, impressed."
+    },
+    {
+      "id": "scene-3",
+      "line": "Two engineers build it while the tester hunts for bugs.",
+      "mentions": [
+        {
+          "castId": "engineers",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "castId": "app-phone",
+          "start": 20,
+          "end": 22
+        },
+        {
+          "castId": "tester",
+          "start": 29,
+          "end": 39
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F5F2F0",
+        "floor": "#EDE8E4",
+        "shape": "disc",
+        "shapeColor": "#E8DEE6",
+        "shapeX": 1600
+      },
+      "duration": 7.13,
+      "actors": [
+        {
+          "id": "sketch-board",
+          "rig": "sketch-board",
+          "x": 1212
+        },
+        {
+          "id": "engineers-1",
+          "rig": "engineers",
+          "prop": "app-phone"
+        },
+        {
+          "id": "engineers-2",
+          "rig": "engineers"
+        },
+        {
+          "id": "tester",
+          "rig": "tester",
+          "row": "back"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "engineers-2",
+          "verb": "enter",
+          "t0": 0,
+          "t1": 1.55,
+          "params": {
+            "from": "left",
+            "x": 994
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "tester",
+          "verb": "enter",
+          "t0": 0.08,
+          "t1": 1.06,
+          "params": {
+            "from": "right",
+            "x": 1387
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "engineers-1",
+          "verb": "enter",
+          "t0": 0.3,
+          "t1": 1.44,
+          "params": {
+            "from": "left",
+            "x": 654
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 1.55,
+          "t1": 2.94,
+          "params": {
+            "motion": "present",
+            "speed": 1.32,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "engineers-2",
+          "verb": "face",
+          "t0": 1.96,
+          "t1": 2.26,
+          "params": {
+            "dir": "left"
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 1.98,
+          "t1": 3.49,
+          "params": {
+            "motion": "point",
+            "speed": 1.32
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 2.3,
+          "t1": 3.25,
+          "params": {
+            "motion": "nod",
+            "speed": 1.32,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 3.17,
+          "t1": 4.54,
+          "params": {
+            "motion": "type",
+            "speed": 1.32,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "engineers-2",
+          "verb": "face",
+          "t0": 3.58,
+          "t1": 3.88,
+          "params": {
+            "dir": "right"
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 3.59,
+          "t1": 5.11,
+          "params": {
+            "motion": "think",
+            "speed": 1.32
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 3.92,
+          "t1": 5.29,
+          "params": {
+            "motion": "type",
+            "speed": 1.32,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 5.11,
+          "t1": 6.63,
+          "params": {
+            "motion": "point",
+            "speed": 1.32
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "tester",
+          "verb": "emote",
+          "t0": 5.11,
+          "t1": 6.63,
+          "params": {
+            "emotion": "shocked"
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 5.52,
+          "t1": 6.6,
+          "params": {
+            "motion": "react",
+            "speed": 1.32,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c15",
+          "actor": "engineers-1",
+          "verb": "emote",
+          "t0": 5.65,
+          "t1": 6.63,
+          "params": {
+            "emotion": "worried"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "team-workspace",
+      "caption": {
+        "text": "Two engineers build it while the tester hunts for bugs.",
+        "position": "bottom"
+      },
+      "description": "The Engineers type, worried, while the Tester finds a bug and freezes, shocked."
+    },
+    {
+      "id": "scene-4",
+      "line": "Maya presses the launch button and the phone lights up.",
+      "mentions": [
+        {
+          "castId": "maya",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "castId": "launch-button",
+          "start": 17,
+          "end": 30
+        },
+        {
+          "castId": "app-phone",
+          "start": 39,
+          "end": 44
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F3F3F6",
+        "floor": "#E9E9EF",
+        "shape": "window",
+        "shapeColor": "#DDE2EE",
+        "shapeX": 250
+      },
+      "duration": 7.63,
+      "actors": [
+        {
+          "id": "engineers-1",
+          "rig": "engineers",
+          "x": 629,
+          "facing": 1
+        },
+        {
+          "id": "engineers-2",
+          "rig": "engineers",
+          "x": 803,
+          "facing": 1,
+          "row": "back"
+        },
+        {
+          "id": "tester",
+          "rig": "tester",
+          "x": 976,
+          "facing": -1
+        },
+        {
+          "id": "maya",
+          "rig": "maya",
+          "x": 1291,
+          "facing": -1,
+          "prop": "app-phone"
+        },
+        {
+          "id": "launch-button",
+          "rig": "launch-button",
+          "x": 946,
+          "y": 670
+        },
+        {
+          "id": "designer",
+          "rig": "designer",
+          "x": 1620,
+          "facing": -1,
+          "row": "fore"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "maya",
+          "verb": "face",
+          "t0": 0.27,
+          "t1": 0.64,
+          "params": {
+            "dir": "right"
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 0.69,
+          "t1": 2.36,
+          "params": {
+            "motion": "present",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 1.25,
+          "t1": 2.4,
+          "params": {
+            "motion": "nod",
+            "speed": 1.09,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 1.26,
+          "t1": 2.4,
+          "params": {
+            "motion": "nod",
+            "speed": 1.09,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "tester",
+          "verb": "face",
+          "t0": 1.27,
+          "t1": 1.64,
+          "params": {
+            "dir": "right"
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 1.68,
+          "t1": 2.83,
+          "params": {
+            "motion": "nod",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 2.62,
+          "t1": 3.73,
+          "params": {
+            "motion": "nod",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 2.63,
+          "t1": 3.74,
+          "params": {
+            "motion": "nod",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "maya",
+          "verb": "face",
+          "t0": 2.72,
+          "t1": 3.09,
+          "params": {
+            "dir": "left"
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 3.14,
+          "t1": 4.43,
+          "params": {
+            "motion": "press",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 3.57,
+          "t1": 4.85,
+          "params": {
+            "emotion": "thinking"
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "engineers-2",
+          "verb": "emote",
+          "t0": 3.78,
+          "t1": 4.98,
+          "params": {
+            "emotion": "determined"
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "engineers-1",
+          "verb": "emote",
+          "t0": 3.79,
+          "t1": 4.99,
+          "params": {
+            "emotion": "determined"
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "tester",
+          "verb": "emote",
+          "t0": 3.79,
+          "t1": 4.99,
+          "params": {
+            "emotion": "thinking"
+          }
+        },
+        {
+          "id": "c15",
+          "actor": "launch-button",
+          "verb": "do",
+          "t0": 4.71,
+          "t1": 6.54,
+          "params": {
+            "motion": "pulse",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c16",
+          "actor": "maya",
+          "verb": "hold",
+          "t0": 4.8,
+          "t1": 5.9,
+          "params": {
+            "prop": "app-phone",
+            "at": "overhead"
+          }
+        },
+        {
+          "id": "c17",
+          "actor": "maya",
+          "verb": "emote",
+          "t0": 4.8,
+          "t1": 7.13,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c18",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 4.85,
+          "t1": 5.15,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c19",
+          "actor": "engineers-2",
+          "verb": "emote",
+          "t0": 4.98,
+          "t1": 5.28,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c20",
+          "actor": "engineers-1",
+          "verb": "emote",
+          "t0": 4.99,
+          "t1": 5.29,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c21",
+          "actor": "tester",
+          "verb": "emote",
+          "t0": 4.99,
+          "t1": 5.29,
+          "params": {
+            "emotion": "neutral"
+          }
+        },
+        {
+          "id": "c22",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 5.44,
+          "t1": 6.97,
+          "params": {
+            "motion": "clap",
+            "speed": 1.09,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c23",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 5.45,
+          "t1": 6.98,
+          "params": {
+            "motion": "clap",
+            "speed": 1.09,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c24",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 5.46,
+          "t1": 7.13,
+          "params": {
+            "motion": "cheer",
+            "speed": 1.09
+          }
+        },
+        {
+          "id": "c25",
+          "actor": "maya",
+          "verb": "hold",
+          "t0": 6.26,
+          "t1": 6.54,
+          "params": {
+            "prop": "app-phone",
+            "at": "hand"
+          }
+        }
+      ],
+      "camera": [],
+      "place": "team-workspace",
+      "caption": {
+        "text": "Maya presses the launch button and the phone lights up.",
+        "position": "bottom"
+      },
+      "description": "Maya presses the Launch Button and the App Phone lights up. The Engineers clap, determined."
+    },
+    {
+      "id": "scene-5",
+      "line": "The whole team cheers as the first users arrive.",
+      "mentions": [
+        {
+          "castId": "designer",
+          "start": 4,
+          "end": 14
+        }
+      ],
+      "status": "ready",
+      "set": {
+        "wall": "#F6F3EC",
+        "floor": "#EEE9DF",
+        "shape": "arch",
+        "shapeColor": "#E6E2D2",
+        "shapeX": 1500
+      },
+      "duration": 7.73,
+      "actors": [
+        {
+          "id": "engineers-1",
+          "rig": "engineers",
+          "x": 606,
+          "facing": 1,
+          "row": "back"
+        },
+        {
+          "id": "tester",
+          "rig": "tester",
+          "x": 778,
+          "facing": 1
+        },
+        {
+          "id": "maya",
+          "rig": "maya",
+          "x": 1018,
+          "facing": 1,
+          "prop": "app-phone"
+        },
+        {
+          "id": "designer",
+          "rig": "designer",
+          "x": 1258,
+          "facing": -1
+        },
+        {
+          "id": "engineers-2",
+          "rig": "engineers",
+          "x": 1430,
+          "facing": -1,
+          "row": "back"
+        }
+      ],
+      "clips": [
+        {
+          "id": "c1",
+          "actor": "maya",
+          "verb": "do",
+          "t0": 0.16,
+          "t1": 1.65,
+          "params": {
+            "motion": "present",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c2",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 0.55,
+          "t1": 1.57,
+          "params": {
+            "motion": "nod",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c3",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 0.73,
+          "t1": 2.35,
+          "params": {
+            "motion": "think",
+            "speed": 1.23,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c4",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 0.74,
+          "t1": 2.36,
+          "params": {
+            "motion": "point",
+            "speed": 1.23,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c5",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 0.75,
+          "t1": 1.9,
+          "params": {
+            "motion": "react",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c6",
+          "actor": "engineers-1",
+          "verb": "emote",
+          "t0": 1.38,
+          "t1": 7.1,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c7",
+          "actor": "tester",
+          "verb": "emote",
+          "t0": 1.38,
+          "t1": 7.1,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c8",
+          "actor": "maya",
+          "verb": "emote",
+          "t0": 1.38,
+          "t1": 7.1,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c9",
+          "actor": "designer",
+          "verb": "emote",
+          "t0": 1.38,
+          "t1": 7.1,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c10",
+          "actor": "engineers-2",
+          "verb": "emote",
+          "t0": 1.38,
+          "t1": 7.1,
+          "params": {
+            "emotion": "happy"
+          }
+        },
+        {
+          "id": "c11",
+          "actor": "maya",
+          "verb": "hold",
+          "t0": 1.89,
+          "t1": 2.86,
+          "params": {
+            "prop": "app-phone",
+            "at": "overhead"
+          }
+        },
+        {
+          "id": "c12",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 2.28,
+          "t1": 3.63,
+          "params": {
+            "motion": "clap",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c13",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 2.46,
+          "t1": 3.94,
+          "params": {
+            "motion": "cheer",
+            "speed": 1.23,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c14",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 2.47,
+          "t1": 3.83,
+          "params": {
+            "motion": "clap",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c15",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 2.48,
+          "t1": 3.97,
+          "params": {
+            "motion": "cheer",
+            "speed": 1.23,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c16",
+          "actor": "maya",
+          "verb": "hold",
+          "t0": 3.19,
+          "t1": 3.43,
+          "params": {
+            "prop": "app-phone",
+            "at": "hand"
+          }
+        },
+        {
+          "id": "c17",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 3.76,
+          "t1": 5.24,
+          "params": {
+            "motion": "cheer",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c18",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 4.26,
+          "t1": 5.61,
+          "params": {
+            "motion": "clap",
+            "speed": 1.23,
+            "amplitude": 0.94
+          }
+        },
+        {
+          "id": "c19",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 4.27,
+          "t1": 5.62,
+          "params": {
+            "motion": "clap",
+            "speed": 1.23,
+            "amplitude": 0.97
+          }
+        },
+        {
+          "id": "c20",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 4.28,
+          "t1": 5.56,
+          "params": {
+            "motion": "jump",
+            "speed": 1.23
+          }
+        },
+        {
+          "id": "c21",
+          "actor": "maya",
+          "verb": "hold",
+          "t0": 5.48,
+          "t1": 6.46,
+          "params": {
+            "prop": "app-phone",
+            "at": "overhead"
+          }
+        },
+        {
+          "id": "c22",
+          "actor": "tester",
+          "verb": "do",
+          "t0": 5.61,
+          "t1": 6.69,
+          "params": {
+            "motion": "clap",
+            "speed": 1.54
+          }
+        },
+        {
+          "id": "c23",
+          "actor": "designer",
+          "verb": "do",
+          "t0": 5.61,
+          "t1": 6.69,
+          "params": {
+            "motion": "clap",
+            "speed": 1.54
+          }
+        },
+        {
+          "id": "c24",
+          "actor": "engineers-2",
+          "verb": "do",
+          "t0": 5.7,
+          "t1": 6.78,
+          "params": {
+            "motion": "clap",
+            "speed": 1.54
+          }
+        },
+        {
+          "id": "c25",
+          "actor": "engineers-1",
+          "verb": "do",
+          "t0": 5.74,
+          "t1": 6.83,
+          "params": {
+            "motion": "clap",
+            "speed": 1.54
+          }
+        }
+      ],
+      "camera": [],
+      "place": "team-workspace",
+      "time": "golden",
+      "caption": {
+        "text": "The whole team cheers as the first users arrive.",
+        "position": "bottom"
+      },
+      "description": "The whole team cheers and claps as the first users arrive. Everyone is happy."
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "scope": {
+        "kind": "character",
+        "castId": "maya"
+      },
+      "text": "Give them a red scarf",
+      "status": "applied",
+      "changes": [
+        {
+          "id": "change-00ff47f8",
+          "summary": "Maya wears a red scarf",
+          "ops": [
+            {
+              "target": {
+                "kind": "cast",
+                "id": "maya"
+              },
+              "op": "add",
+              "path": "/spec/extras/-",
+              "value": {
+                "id": "red-scarf",
+                "label": "red scarf",
+                "attach": "neck",
+                "layer": "front",
+                "svg": "<path d=\"M -19 -154 Q 0 -146 19 -154 L 19 -138 Q 0 -130 -19 -138 Z\" fill=\"#B5533C\"/>"
+              }
+            }
+          ],
+          "inverse": [
+            {
+              "op": "remove",
+              "path": "/spec/extras/1",
+              "target": {
+                "kind": "cast",
+                "id": "maya"
+              }
+            }
+          ]
+        }
+      ],
+      "undone": [],
+      "reply": "Done: maya wears a red scarf.",
+      "at": "2026-12-16T16:45:12.656Z"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "a1f15a52-1741-4ebe-8c59-a297d2e72ee9",
+      "department": "breakdown",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3108,
+      "inputTokens": 1404,
+      "outputTokens": 2440,
+      "cost": 0.012434832,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:11.831Z"
+    },
+    {
+      "id": "49ce69c0-08f9-4375-a619-bd82182c3301",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "glm-5p3-flash",
+      "target": "maya",
+      "ms": 6842,
+      "inputTokens": 1675,
+      "outputTokens": 1161,
+      "cost": 0.00080103,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:11.838Z"
+    },
+    {
+      "id": "f982eb0c-758e-46b5-91bf-985f15b97071",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "maya",
+      "ms": 151,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:11.990Z"
+    },
+    {
+      "id": "94979014-b664-446b-b4cd-69be161f260c",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "designer",
+      "ms": 4024,
+      "inputTokens": 1733,
+      "outputTokens": 1994,
+      "cost": 0.010089071999999998,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:11.838Z"
+    },
+    {
+      "id": "b4eef8b1-ba14-4201-9bc0-139a0405e42a",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "designer",
+      "ms": 128,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.119Z"
+    },
+    {
+      "id": "51c76de0-797a-4963-be18-7016ea8d260b",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "engineers",
+      "ms": 3839,
+      "inputTokens": 1738,
+      "outputTokens": 2722,
+      "cost": 0.013589472,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:11.839Z"
+    },
+    {
+      "id": "38dce3ed-9d7e-42f5-bcc4-5d5c5d737517",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "engineers",
+      "ms": 126,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.244Z"
+    },
+    {
+      "id": "9314fd45-534b-4829-bee9-d12a83af39a2",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "glm-5p3-flash",
+      "target": "tester",
+      "ms": 3949,
+      "inputTokens": 1674,
+      "outputTokens": 586,
+      "cost": 0.00037513999999999994,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.246Z"
+    },
+    {
+      "id": "811c0152-acbe-44e2-91b8-727a4bb87441",
+      "department": "skeleton",
+      "provider": "code",
+      "model": "house-kit",
+      "target": "tester",
+      "ms": 124,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.371Z"
+    },
+    {
+      "id": "0b89b1ff-cd54-473c-a0a7-8376ed627161",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "app-phone",
+      "ms": 2900,
+      "inputTokens": 784,
+      "outputTokens": 1140,
+      "cost": 0.005888304,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.247Z"
+    },
+    {
+      "id": "88ab5809-a59a-4d5e-909a-e9e78cb2954a",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "sketch-board",
+      "ms": 2634,
+      "inputTokens": 784,
+      "outputTokens": 1230,
+      "cost": 0.006249744,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.247Z"
+    },
+    {
+      "id": "472b5cda-9031-44b2-9452-5d8c682eb0e6",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "launch-button",
+      "ms": 1526,
+      "inputTokens": 784,
+      "outputTokens": 810,
+      "cost": 0.004828799999999999,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.376Z"
+    },
+    {
+      "id": "8d33b678-71f6-4ee7-8d73-02c48446bfad",
+      "department": "drawing",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "team-workspace",
+      "ms": 6056,
+      "inputTokens": 3060,
+      "outputTokens": 6329,
+      "cost": 0.032360111999999996,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.376Z"
+    },
+    {
+      "id": "90fc6b36-d395-4a0f-b657-8d4cb7c2da7d",
+      "department": "animation",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "scene-1",
+      "ms": 6578,
+      "inputTokens": 2398,
+      "outputTokens": 4892,
+      "cost": 0.024145967999999997,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.429Z"
+    },
+    {
+      "id": "500b26b7-da68-4cef-95ce-7bb700fc1d53",
+      "department": "animation",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "scene-2",
+      "ms": 9437,
+      "inputTokens": 2359,
+      "outputTokens": 8703,
+      "cost": 0.04230259199999999,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.459Z"
+    },
+    {
+      "id": "43ca5d13-6af7-4464-b21e-68869f187885",
+      "department": "animation",
+      "provider": "replay",
+      "model": "glm-5p3-flash",
+      "target": "scene-3",
+      "ms": 8079,
+      "inputTokens": 2303,
+      "outputTokens": 1306,
+      "cost": 0.00099845,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.527Z"
+    },
+    {
+      "id": "c3a00115-39de-49e6-a1fa-c0ad4df8302b",
+      "department": "animation",
+      "provider": "replay",
+      "model": "glm-5p3-flash",
+      "target": "scene-4",
+      "ms": 8283,
+      "inputTokens": 2306,
+      "outputTokens": 1370,
+      "cost": 0.0008005,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.593Z"
+    },
+    {
+      "id": "19d720d3-32c4-4497-bc2f-1d4efc7e4ff0",
+      "department": "animation",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "scene-5",
+      "ms": 6012,
+      "inputTokens": 2392,
+      "outputTokens": 4750,
+      "cost": 0.023125536,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.655Z"
+    },
+    {
+      "id": "f3d83107-5af6-43c6-acc4-be3cba5bfc95",
+      "department": "notes",
+      "provider": "replay",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "target": "maya",
+      "ms": 1049,
+      "inputTokens": 2511,
+      "outputTokens": 376,
+      "cost": 0.0026353439999999995,
+      "attempts": 1,
+      "at": "2026-12-16T16:45:12.659Z"
+    }
+  ]
+}

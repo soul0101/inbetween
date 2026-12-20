@@ -1,0 +1,144 @@
+/* Design tokens and base styles. */
+:root {
+  --bg: #f4efe6;
+  --paper: #fffdf8;
+  --ink: #1c1b19;
+  --ink2: #5c5850;
+  --ink3: #8f897e;
+  --line: #e4dccd;
+  --line2: #d6cebd;
+  /* Hairline between rows inside a card. */
+  --hair: #efe8db;
+  /* Quiet fill: hover, the user's own words, timeline blocks. */
+  --wash: #f1ece2;
+  /* What just changed, on paper. */
+  --fresh: #fbf4dc;
+  /* Words a breakdown found, underlined by kind; also the model bar. */
+  --k-char: #d99a7f;
+  --k-obj: #9db48b;
+  --k-place: #8fb0cb;
+  --bad: #b5543c;
+  /* Model families, wherever a served model is named. */
+  --f-claude: #c0663f;
+  --f-deepseek: #4f7cae;
+  --f-glm: #5f8f55;
+  --f-kimi: #9a5d86;
+  --f-other: #8f897e;
+  --r6: 6px;
+  --well: #ede7da;
+  --butter: #f0dc98;
+  --peach: #edc9b4;
+  --sage: #c8d6bf;
+  --sky: #c2d3e2;
+  --rose: #e6c8cb;
+  --sand: #ddd1ba;
+  --r: 12px;
+  --rc: 8px;
+  --ui: var(--font-ui), "Hanken Grotesk", system-ui, sans-serif;
+  --mono: var(--font-mono), "DM Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --fast: 160ms;
+  --mid: 220ms;
+  --top: 52px;
+  --side: 224px;
+  --agent: 360px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 13px/1.45 var(--ui);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--butter);
+}
+
+/* Identity colours: a cast member keeps its colour everywhere. */
+.c-peach { --c: var(--peach); }
+.c-sage { --c: var(--sage); }
+.c-sky { --c: var(--sky); }
+.c-rose { --c: var(--rose); }
+.c-butter { --c: var(--butter); }
+.c-sand { --c: var(--sand); }
+.c-plain { --c: var(--line2); }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
+
+/* The progress ring is the only thing that loops. */
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ring-spin {
+  animation: ring-spin 1.1s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring-spin {
+    animation: none;
+  }
+}

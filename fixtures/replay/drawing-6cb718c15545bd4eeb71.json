@@ -1,0 +1,18 @@
+{
+  "key": "6cb718c15545bd4eeb71",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:22.402Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"realCm\": 10, \"use\": \"table\", \"svg\": \"<g><path d=\\\"M84 60 C106 57 106 89 84 86\\\" fill=\\\"none\\\" stroke=\\\"#E6DFD1\\\" stroke-width=\\\"9\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M26 46 L84 46 L80 99 Q79 106 71 106 L39 106 Q31 106 30 99 Z\\\" fill=\\\"#F2EDE3\\\"/><path d=\\\"M84 46 L80 99 Q79 106 71 106 L64 106 L69 46 Z\\\" fill=\\\"#DED6C6\\\"/><ellipse cx=\\\"55\\\" cy=\\\"46\\\" rx=\\\"29\\\" ry=\\\"7.5\\\" fill=\\\"#FAF7F0\\\" stroke=\\\"#D9D1C1\\\" stroke-width=\\\"1.2\\\"/><ellipse cx=\\\"55\\\" cy=\\\"47\\\" rx=\\\"24\\\" ry=\\\"5.2\\\" fill=\\\"#6B4B39\\\"/><path d=\\\"M44 34 C40 28 48 24 44 16\\\" fill=\\\"none\\\" stroke=\\\"#9FA9A6\\\" stroke-width=\\\"2.6\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.75\\\"/><path d=\\\"M55 32 C51 25 59 21 55 12\\\" fill=\\\"none\\\" stroke=\\\"#9FA9A6\\\" stroke-width=\\\"2.6\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.75\\\"/><path d=\\\"M66 34 C62 28 70 24 66 16\\\" fill=\\\"none\\\" stroke=\\\"#9FA9A6\\\" stroke-width=\\\"2.6\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.75\\\"/></g>\", \"width\": 120, \"height\": 120}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 2699,
+      "inputTokens": 784,
+      "outputTokens": 1182,
+      "reasoningTokens": 771,
+      "cost": 0.0066143999999999994
+    }
+  }
+}

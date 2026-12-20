@@ -1,0 +1,18 @@
+{
+  "key": "71a4f5954f5e1bb43391",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:23:15.835Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"start\":[\"sam\"],\"holding\":{\"maria\":\"drill\"},\"beats\":[{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"sam\",\"maria\"],\"acts\":[{\"who\":\"sam\",\"does\":\"nod\",\"to\":\"maria\"},{\"who\":\"maria\",\"does\":\"emote\",\"emotion\":\"warm\"}]},{\"kind\":\"action\",\"seconds\":2,\"lineup\":[\"sam\",\"maria\"],\"acts\":[{\"who\":\"maria\",\"does\":\"give\",\"to\":\"sam\",\"prop\":\"drill\"},{\"who\":\"sam\",\"does\":\"emote\",\"emotion\":\"happy\"}]},{\"kind\":\"reaction\",\"seconds\":2.4,\"lineup\":[\"sam\",\"maria\"],\"acts\":[{\"who\":\"sam\",\"does\":\"nod\",\"to\":\"maria\"},{\"who\":\"maria\",\"does\":\"wave\",\"to\":\"sam\"}]},{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"sam\",\"maria\"],\"acts\":[]}],\"description\":\"Maria hands Sam a drill at her front door. Sam is grateful and Maria is warm.\"}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 4196,
+      "inputTokens": 2492,
+      "outputTokens": 2054,
+      "reasoningTokens": 1821,
+      "cost": 0.003172455
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "e81ff2cc7b39921798c3",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:18.894Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"build\": { \"height\": 1.0, \"width\": 0.9, \"head\": 0.95, \"limb\": 0.9 },\n\"skin\": \"#C9A184\",\n\"hair\": { \"style\": \"curly\", \"color\": \"#A7A39B\" },\n\"face\": { \"brows\": true, \"glasses\": \"none\", \"beard\": \"stubble\", \"moustache\": false },\n\"eye\": \"#4B3B2F\",\n\"top\": { \"style\": \"jacket\", \"color\": \"#7A7A45\", \"sleeve\": \"long\", \"trim\": \"#6B6B3A\" },\n\"bottom\": { \"style\": \"trousers\", \"color\": \"#5C5F66\" },\n\"shoes\": \"#4A4440\",\n\"extras\": [\n{ \"id\": \"magnifying-glass\", \"label\": \"magnifying glass\", \"attach\": \"handR\", \"layer\": \"front\", \"svg\": \"<line x1=\\\"28\\\" y1=\\\"-80\\\" x2=\\\"36\\\" y2=\\\"-90\\\" stroke=\\\"#6E6A5E\\\" stroke-width=\\\"4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"41\\\" cy=\\\"-98\\\" r=\\\"13\\\" fill=\\\"#E8ECEA\\\" fill-opacity=\\\"0.45\\\" stroke=\\\"#6E6A5E\\\" stroke-width=\\\"3\\\"/>\" }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 3949,
+      "inputTokens": 1674,
+      "outputTokens": 586,
+      "reasoningTokens": 264,
+      "cost": 0.00037513999999999994
+    }
+  }
+}

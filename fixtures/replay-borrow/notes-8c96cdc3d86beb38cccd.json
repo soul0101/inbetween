@@ -1,0 +1,18 @@
+{
+  "key": "8c96cdc3d86beb38cccd",
+  "department": "notes",
+  "recordedAt": "2026-12-16T12:24:16.948Z",
+  "hint": "The note is about the character \"sam\".\n\nNote: \"Give her a red scarf\"\n\nDocuments you may patch:\n\nTarget { \"kind\": \"cast\",",
+  "result": {
+    "text": "{\"reply\":\"I gave her a red scarf at the neck and kept the rest.\",\"changes\":[{\"summary\":\"She wears a red scarf around her neck.\",\"ops\":[{\"target\":{\"kind\":\"cast\",\"id\":\"sam\"},\"op\":\"add\",\"path\":\"/spec/extras/-\",\"value\":{\"id\":\"red-scarf\",\"label\":\"Red scarf\",\"attach\":\"neck\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M-19 -152 Q0 -146 19 -152 L19 -138 Q0 -132 -19 -138 Z\\\" fill=\\\"#B5533C\\\"/><path d=\\\"M8 -140 L16 -140 L15 -112 L9 -112 Z\\\" fill=\\\"#A34A34\\\"/>\"}}]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 1869,
+      "inputTokens": 2998,
+      "outputTokens": 437,
+      "reasoningTokens": 277,
+      "cost": 0.00091245
+    }
+  }
+}

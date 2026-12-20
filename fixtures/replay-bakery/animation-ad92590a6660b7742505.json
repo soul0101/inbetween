@@ -1,0 +1,18 @@
+{
+  "key": "ad92590a6660b7742505",
+  "department": "animation",
+  "recordedAt": "2026-12-15T16:58:19.671Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\n\"start\": [\"rosa\", \"old-oven\"],\n\"holding\": {},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"rosa\", \"old-oven\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"present\", \"to\": \"old-oven\", \"face\": \"warm\" } ] },\n{ \"kind\": \"action\", \"seconds\": 1.5, \"lineup\": [\"rosa\", \"old-oven\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"press\", \"prop\": \"old-oven\", \"face\": \"determined\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.8, \"lineup\": [\"rosa\", \"old-oven\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"cheer\", \"face\": \"happy\" }, { \"who\": \"old-oven\", \"does\": \"pulse\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"rosa\", \"old-oven\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 8004,
+      "inputTokens": 2285,
+      "outputTokens": 753,
+      "reasoningTokens": 496,
+      "cost": 0.0065122
+    }
+  }
+}

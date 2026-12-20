@@ -1,0 +1,18 @@
+{
+  "key": "5dc876a3d00675cd1a6e",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:19.047Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"build\":{\"height\":0.96,\"width\":1.18,\"head\":1.05,\"limb\":0.92},\"skin\":\"#C68B6A\",\"hair\":{\"style\":\"afro\",\"color\":\"#DCD7CC\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"full\",\"moustache\":false},\"eye\":\"#4A3B32\",\"top\":{\"style\":\"apron\",\"color\":\"#C9A03A\",\"sleeve\":\"long\",\"trim\":\"#8A6A2F\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#5B5F57\"},\"shoes\":\"#3E3A34\",\"extras\":[{\"id\":\"pencil\",\"label\":\"pencil\",\"attach\":\"handR\",\"layer\":\"front\",\"svg\":\"<g><rect x=\\\"24\\\" y=\\\"-98\\\" width=\\\"6\\\" height=\\\"34\\\" fill=\\\"#C9A03A\\\"/><rect x=\\\"24\\\" y=\\\"-98\\\" width=\\\"6\\\" height=\\\"4\\\" fill=\\\"#B5533C\\\"/><polygon points=\\\"24,-64 30,-64 27,-56\\\" fill=\\\"#E3C98F\\\"/><polygon points=\\\"26,-59 28,-59 27,-56\\\" fill=\\\"#3E3A34\\\"/></g>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3806,
+      "inputTokens": 1733,
+      "outputTokens": 2458,
+      "reasoningTokens": 2165,
+      "cost": 0.013877999999999998
+    }
+  }
+}

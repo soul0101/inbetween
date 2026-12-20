@@ -1,0 +1,18 @@
+{
+  "key": "d3605530f3f42621596c",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T16:39:38.837Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\"kind\":\"interior\",\"time\":\"morning\",\"wall\":{\"color\":\"#7E9C86\",\"pattern\":\"tiles\",\"accent\":\"#5F7F6A\",\"wainscot\":\"#5E7266\"},\"ground\":{\"color\":\"#6E5A4A\",\"pattern\":\"tiles\"},\"view\":\"city\",\"pieces\":[{\"id\":\"shop-window\",\"kind\":\"window\",\"label\":\"shop window\",\"plane\":\"wall\",\"x\":1560,\"y\":300,\"scale\":1.0,\"color\":\"#5E4F40\",\"accent\":\"#A88462\"},{\"id\":\"bread-shelves-1\",\"kind\":\"shelf\",\"label\":\"bread shelves\",\"plane\":\"wall\",\"x\":380,\"y\":250,\"scale\":1.0,\"color\":\"#6B5A48\",\"accent\":\"#8F6F5A\"},{\"id\":\"bread-shelves-2\",\"kind\":\"shelf\",\"label\":\"bread shelves\",\"plane\":\"wall\",\"x\":380,\"y\":430,\"scale\":1.0,\"color\":\"#6B5A48\",\"accent\":\"#8F6F5A\"},{\"id\":\"wall-clock\",\"kind\":\"clock\",\"label\":\"wall clock\",\"plane\":\"wall\",\"x\":960,\"y\":180,\"scale\":1.0,\"color\":\"#4F5A52\",\"accent\":\"#D6CFC0\"},{\"id\":\"flour-counter\",\"kind\":\"counter\",\"label\":\"flour counter\",\"plane\":\"floor\",\"x\":360,\"scale\":0.9,\"color\":\"#6B5A48\",\"accent\":\"#B8A88A\"},{\"id\":\"side-table\",\"kind\":\"table\",\"label\":\"side table\",\"plane\":\"floor\",\"x\":1600,\"scale\":1.0,\"color\":\"#7A6A58\",\"accent\":\"#B58A6A\"},{\"id\":\"front-plant\",\"kind\":\"plant\",\"label\":\"front plant\",\"plane\":\"front\",\"x\":120,\"scale\":1.5,\"color\":\"#4F7A5E\",\"accent\":\"#A67B5B\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 9427,
+      "inputTokens": 3198,
+      "outputTokens": 8178,
+      "reasoningTokens": 7731,
+      "cost": 0.01346625
+    }
+  }
+}

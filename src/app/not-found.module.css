@@ -1,0 +1,38 @@
+/* The 404: the landing page's frame and type, one line and a way back. */
+.page {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 64px 1fr;
+  padding: 0 clamp(20px, 3.4vw, 56px);
+  background: var(--bg);
+  color: var(--ink);
+}
+.brand {
+  align-self: center;
+  justify-self: start;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.015em;
+}
+.body {
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding-bottom: 64px;
+}
+.line {
+  font-size: 18px;
+  font-weight: 500;
+}
+.back {
+  color: var(--ink2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line2);
+  transition: color var(--fast) var(--ease);
+}
+.back:hover {
+  color: var(--ink);
+}

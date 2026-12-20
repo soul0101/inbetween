@@ -1,0 +1,18 @@
+{
+  "key": "be55ea3ccec8369931ff",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:25.084Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\"kind\":\"interior\",\"time\":\"day\",\"wall\":{\"color\":\"#8A7A8F\",\"pattern\":\"panels\",\"accent\":\"#6F6075\",\"wainscot\":\"#6A5B6E\"},\"ground\":{\"color\":\"#5C4F5A\",\"pattern\":\"carpet\"},\"view\":\"city\",\"pieces\":[{\"id\":\"sticky-note-wall\",\"kind\":\"drawn\",\"label\":\"sticky-note wall\",\"plane\":\"wall\",\"x\":380,\"y\":250,\"scale\":1,\"color\":\"#6F5F73\",\"accent\":\"#B99A55\",\"svg\":\"<rect x=\\\"0\\\" y=\\\"0\\\" width=\\\"400\\\" height=\\\"300\\\" rx=\\\"8\\\" fill=\\\"#6F5F73\\\"/><rect x=\\\"24\\\" y=\\\"26\\\" width=\\\"64\\\" height=\\\"56\\\" fill=\\\"#B99A55\\\"/><rect x=\\\"104\\\" y=\\\"20\\\" width=\\\"58\\\" height=\\\"62\\\" fill=\\\"#6F8F8A\\\"/><rect x=\\\"178\\\" y=\\\"30\\\" width=\\\"70\\\" height=\\\"54\\\" fill=\\\"#8A8A5A\\\"/><rect x=\\\"264\\\" y=\\\"22\\\" width=\\\"60\\\" height=\\\"60\\\" fill=\\\"#5A5C60\\\"/><rect x=\\\"340\\\" y=\\\"34\\\" width=\\\"42\\\" height=\\\"52\\\" fill=\\\"#B99A55\\\"/><rect x=\\\"30\\\" y=\\\"104\\\" width=\\\"72\\\" height=\\\"58\\\" fill=\\\"#6F8F8A\\\"/><rect x=\\\"118\\\" y=\\\"98\\\" width=\\\"60\\\" height=\\\"66\\\" fill=\\\"#8A8A5A\\\"/><rect x=\\\"194\\\" y=\\\"108\\\" width=\\\"66\\\" height=\\\"54\\\" fill=\\\"#B99A55\\\"/><rect x=\\\"276\\\" y=\\\"100\\\" width=\\\"58\\\" height=\\\"64\\\" fill=\\\"#6F8F8A\\\"/><rect x=\\\"350\\\" y=\\\"112\\\" width=\\\"34\\\" height=\\\"50\\\" fill=\\\"#5A5C60\\\"/><rect x=\\\"26\\\" y=\\\"184\\\" width=\\\"66\\\" height=\\\"58\\\" fill=\\\"#8A8A5A\\\"/><rect x=\\\"108\\\" y=\\\"178\\\" width=\\\"62\\\" height=\\\"64\\\" fill=\\\"#5A5C60\\\"/><rect x=\\\"186\\\" y=\\\"188\\\" width=\\\"70\\\" height=\\\"54\\\" fill=\\\"#B99A55\\\"/><rect x=\\\"272\\\" y=\\\"180\\\" width=\\\"58\\\" height=\\\"62\\\" fill=\\\"#6F8F8A\\\"/><rect x=\\\"346\\\" y=\\\"192\\\" width=\\\"38\\\" height=\\\"50\\\" fill=\\\"#8A8A5A\\\"/><rect x=\\\"30\\\" y=\\\"252\\\" width=\\\"340\\\" height=\\\"18\\\" rx=\\\"4\\\" fill=\\\"#5A4F60\\\"/>\",\"width\":400,\"height\":300},{\"id\":\"city-window\",\"kind\":\"window\",\"label\":\"city window\",\"plane\":\"wall\",\"x\":1560,\"y\":320,\"scale\":1,\"color\":\"#C7C1C9\",\"accent\":\"#4F6F7A\"},{\"id\":\"clock\",\"kind\":\"clock\",\"label\":\"clock\",\"plane\":\"wall\",\"x\":960,\"y\":170,\"scale\":0.9,\"color\":\"#5A4F60\",\"accent\":\"#D8D0C0\"},{\"id\":\"desk-left\",\"kind\":\"desk\",\"label\":\"desk\",\"plane\":\"floor\",\"x\":330,\"scale\":0.9,\"color\":\"#7A6A5A\",\"accent\":\"#4F7F7A\"},{\"id\":\"desk-middle\",\"kind\":\"desk\",\"label\":\"desk\",\"plane\":\"floor\",\"x\":960,\"scale\":0.9,\"color\":\"#7A6A5A\",\"accent\":\"#4F7F7A\"},{\"id\":\"desk-right\",\"kind\":\"desk\",\"label\":\"desk\",\"plane\":\"floor\",\"x\":1590,\"scale\":0.9,\"color\":\"#7A6A5A\",\"accent\":\"#4F7F7A\"},{\"id\":\"foreground-plant\",\"kind\":\"plant\",\"label\":\"plant\",\"plane\":\"front\",\"x\":120,\"scale\":1.4,\"color\":\"#4E6F5A\",\"accent\":\"#8A6A4E\"},{\"id\":\"foreground-boxes\",\"kind\":\"boxes\",\"label\":\"boxes\",\"plane\":\"front\",\"x\":1820,\"scale\":1.3,\"color\":\"#8A6A4E\",\"accent\":\"#B99A55\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 6056,
+      "inputTokens": 3060,
+      "outputTokens": 6329,
+      "reasoningTokens": 5333,
+      "cost": 0.032360111999999996
+    }
+  }
+}

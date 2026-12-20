@@ -1,0 +1,310 @@
+/* Cast item screen. */
+.screen {
+  height: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 16px;
+}
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  min-height: 0;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.missing {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  justify-items: center;
+  color: var(--ink2);
+}
+
+/* The drawing */
+.art {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--c, var(--bg)) 28%, var(--paper));
+  overflow: hidden;
+}
+.stage,
+.propStage {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  user-select: none;
+}
+.fig {
+  transition: opacity var(--mid) var(--ease);
+}
+.big {
+  height: 70%;
+  max-width: 70%;
+}
+.tabs {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  display: flex;
+  background: rgba(255, 253, 248, 0.9);
+  border-radius: var(--rc);
+  padding: 2px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.tabs button {
+  padding: 4px 10px;
+  border-radius: var(--r6);
+  font-size: 12px;
+  color: var(--ink2);
+  font-weight: 500;
+}
+.tabs button.on {
+  background: var(--ink);
+  color: #fff;
+}
+.skip {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  z-index: 4;
+}
+.state {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink2);
+  background: rgba(244, 239, 230, 0.6);
+  z-index: 5;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Moves and Feels */
+.try {
+  flex: none;
+  border-top: 1px solid var(--line);
+  padding: 10px 12px;
+  display: grid;
+  gap: 8px;
+  background: var(--paper);
+}
+.tryRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.tryRow h2 {
+  width: 52px;
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink2);
+}
+.chips {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+  padding: 2px;
+  margin: -2px;
+}
+.chips::-webkit-scrollbar {
+  display: none;
+}
+.m {
+  padding: 4px 9px;
+  border-radius: var(--r6);
+  font-size: 12px;
+  color: var(--ink2);
+  box-shadow: inset 0 0 0 1px var(--line);
+  white-space: nowrap;
+  flex: none;
+}
+.m:hover {
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line2);
+}
+.m.on {
+  background: var(--ink);
+  color: #fff;
+  box-shadow: none;
+}
+
+/* A place in its frame */
+.placeArt {
+  padding: 24px;
+}
+.placeFit {
+  container-type: size;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+.placeStage {
+  position: relative;
+  width: min(100cqw, 100cqh * 16 / 9);
+  aspect-ratio: 16 / 9;
+  border-radius: var(--rc);
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--line);
+  transition:
+    box-shadow 400ms var(--ease),
+    background-color 400ms var(--ease);
+}
+.placeStage.deepStage {
+  overflow: visible;
+  box-shadow: none;
+}
+.depthBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+}
+.depthBtn.on {
+  border-color: var(--ink);
+}
+
+/* The side card */
+.info {
+  padding: 16px;
+  gap: 16px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.info > * {
+  flex: none;
+}
+.nmRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nm {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: left;
+  border-radius: 4px;
+  min-width: 0;
+}
+.nmInput {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  height: auto;
+  flex: 1;
+}
+.remove {
+  margin-left: auto;
+  color: var(--ink3);
+}
+.desc {
+  color: var(--ink2);
+  font-size: 13px;
+  line-height: 1.5;
+  cursor: text;
+  border-radius: 4px;
+}
+.descEmpty {
+  color: var(--ink3);
+}
+.descEdit {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.h2 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink2);
+  margin-bottom: 4px;
+}
+.ft li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 30px;
+  border-bottom: 1px solid var(--hair);
+}
+.ft li:last-child {
+  border-bottom: 0;
+}
+.ft li.quiet,
+.quiet {
+  color: var(--ink3);
+}
+.ft li.fresh {
+  background: var(--fresh);
+  margin: 0 -8px;
+  padding: 0 8px;
+  border-radius: 4px;
+}
+.ftText {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+}
+.ftX {
+  width: 20px;
+  height: 20px;
+  opacity: 0;
+  color: var(--ink3);
+}
+.ft li:hover .ftX,
+.ftX:focus-visible {
+  opacity: 1;
+}
+.ftInput {
+  flex: 1;
+  height: 26px;
+}
+.in {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+.in button {
+  aspect-ratio: 16 / 9;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+  background: var(--wash);
+}
+.in button svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.in button span {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  font: 400 10px var(--mono);
+  background: var(--paper);
+  border-radius: 3px;
+  padding: 0 4px;
+}

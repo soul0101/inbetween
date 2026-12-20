@@ -1,0 +1,18 @@
+{
+  "key": "c86dbd5160bcf4398ae0",
+  "department": "breakdown",
+  "recordedAt": "2026-12-15T16:57:49.716Z",
+  "hint": "Script, one scene per line:\n1. Rosa opens her bakery before sunrise.\n2. A long line of customers waits on the street out",
+  "result": {
+    "text": "{\"title\":\"Rosa's New Oven\",\"cast\":[{\"id\":\"rosa\",\"name\":\"Rosa\",\"kind\":\"character\",\"features\":[\"white apron\",\"grey bun\",\"rolling pin\"]},{\"id\":\"customers\",\"name\":\"Customers\",\"kind\":\"character\",\"features\":[\"blue coats\",\"woolly hats\",\"shopping bags\"],\"count\":4},{\"id\":\"neighbours\",\"name\":\"Neighbours\",\"kind\":\"character\",\"features\":[\"green jackets\",\"work gloves\",\"tool belts\"],\"count\":3},{\"id\":\"old-oven\",\"name\":\"Old Oven\",\"kind\":\"prop\",\"features\":[\"scuffed door\",\"rusty dials\"]},{\"id\":\"new-oven\",\"name\":\"New Oven\",\"kind\":\"prop\",\"features\":[\"shiny steel\",\"glass door\"]},{\"id\":\"bakery\",\"name\":\"Bakery\",\"kind\":\"place\",\"features\":[\"bread shelves\",\"flour counter\",\"warm lights\"]},{\"id\":\"street\",\"name\":\"Street\",\"kind\":\"place\",\"features\":[\"shopfronts\",\"street lamps\",\"cobblestones\"]}],\"scenes\":[{\"place\":\"bakery\",\"time\":\"morning\",\"mentions\":[{\"castId\":\"rosa\",\"phrase\":\"Rosa\"},{\"castId\":\"bakery\",\"phrase\":\"her bakery\"}],\"set\":{\"wall\":\"#FDF6EC\",\"floor\":\"#F3E9D2\",\"shape\":\"arch\",\"shapeColor\":\"#EAD9B8\",\"shapeX\":1500}},{\"place\":\"street\",\"mentions\":[{\"castId\":\"customers\",\"phrase\":\"customers\"},{\"castId\":\"street\",\"phrase\":\"the street\"}],\"set\":{\"wall\":\"#F2F7FB\",\"floor\":\"#E6EEF5\",\"shape\":\"window\",\"shapeColor\":\"#D6E4F0\",\"shapeX\":300}},{\"place\":\"bakery\",\"mentions\":[{\"castId\":\"old-oven\",\"phrase\":\"old oven\"},{\"castId\":\"rosa\",\"phrase\":\"Rosa\"}],\"set\":{\"wall\":\"#FBF4F0\",\"floor\":\"#F0E4DA\",\"shape\":\"panel\",\"shapeColor\":\"#E8D3C4\",\"shapeX\":1600}},{\"place\":\"bakery\",\"mentions\":[{\"castId\":\"neighbours\",\"phrase\":\"neighbours\"},{\"castId\":\"new-oven\",\"phrase\":\"new oven\"}],\"set\":{\"wall\":\"#F7F9F2\",\"floor\":\"#EAF0E2\",\"shape\":\"disc\",\"shapeColor\":\"#DCE8D0\",\"shapeX\":1400}}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 6587,
+      "inputTokens": 1385,
+      "outputTokens": 5577,
+      "reasoningTokens": 5049,
+      "cost": 0.028431599999999998
+    }
+  }
+}

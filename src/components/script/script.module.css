@@ -1,0 +1,309 @@
+/* Script screen. */
+.solo {
+  height: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-rows: minmax(0, 620px) auto;
+  align-content: center;
+  justify-items: center;
+}
+.page {
+  width: min(680px, 100%);
+  height: 100%;
+  max-height: 620px;
+  align-self: center;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 28px 32px;
+  display: grid;
+}
+.page:has(.text:focus-visible) {
+  border-color: var(--line2);
+}
+.text {
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+  resize: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+/* The page's border shows focus; beats the global focus ring whatever the stylesheet order. */
+.text:focus-visible {
+  outline: none;
+}
+.text::placeholder {
+  color: var(--ink3);
+}
+
+.screen {
+  height: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 388px;
+  gap: 16px;
+}
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+/* Lines */
+.lines {
+  padding: 8px 0;
+}
+.ln {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  padding: 12px 20px 12px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.ln.pending {
+  color: var(--ink3);
+}
+.ln.pending p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.no {
+  font: 400 11px var(--mono);
+  color: var(--ink3);
+  text-align: right;
+  padding: 4px 14px 0 0;
+}
+.body {
+  min-width: 0;
+}
+.say {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  cursor: text;
+  border-radius: 4px;
+}
+.say:hover {
+  background: var(--wash);
+}
+.edit {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  resize: none;
+  outline: none;
+  field-sizing: content;
+  border-radius: 4px;
+  box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px var(--line2);
+  background: var(--paper);
+}
+.say mark {
+  background: none;
+  color: inherit;
+  border-bottom: 1.5px solid;
+  transition: background var(--fast) var(--ease);
+}
+.say mark.kc {
+  border-color: var(--k-char);
+}
+.say mark.ko {
+  border-color: var(--k-obj);
+}
+.say mark.kp {
+  border-color: var(--k-place);
+}
+.say mark.hot {
+  background: var(--wash);
+  border-bottom-width: 2px;
+}
+.meta {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink3);
+  font-size: 12px;
+  min-height: 20px;
+}
+.pl {
+  color: var(--ink2);
+}
+.av {
+  display: inline-flex;
+}
+.av > span {
+  margin-left: -4px;
+  display: inline-flex;
+}
+.av > span:first-child {
+  margin-left: 0;
+}
+.head {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--wash);
+  box-shadow: 0 0 0 1.5px var(--paper);
+}
+.add {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: var(--ink3);
+  padding: 14px 20px 12px 44px;
+  font-size: 14px;
+  border-radius: 0 0 var(--r) var(--r);
+}
+.add:hover {
+  color: var(--ink2);
+}
+.err {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--bad);
+}
+.addErr {
+  padding: 0 20px 12px 44px;
+}
+
+/* Found */
+.found {
+  padding: 6px 0;
+}
+.hd {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 10px 16px 6px;
+}
+.hd h2 {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink2);
+}
+.hd span {
+  font: 400 11px var(--mono);
+  color: var(--ink3);
+}
+.sep {
+  height: 1px;
+  background: var(--hair);
+  margin: 6px 0;
+}
+.it {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px;
+  padding: 8px 16px;
+}
+.it:hover,
+.it.on {
+  background: var(--wash);
+}
+.thLink {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+.th {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--rc);
+}
+.itBody {
+  min-width: 0;
+}
+.itHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nm {
+  font-weight: 600;
+  font-size: 13px;
+}
+.nm:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--line2);
+  text-underline-offset: 3px;
+}
+.itHead small {
+  font: 400 11px var(--mono);
+  color: var(--ink3);
+}
+.desc {
+  color: var(--ink2);
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: text;
+  border-radius: 4px;
+}
+.descEmpty {
+  color: var(--ink3);
+}
+.descEdit {
+  display: block;
+  width: 100%;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.4;
+  resize: none;
+  outline: none;
+  field-sizing: content;
+  background: var(--paper);
+  border-radius: 4px;
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--line2);
+}
+.ghostTh {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--rc);
+  background: var(--wash);
+}
+.ghostLines {
+  display: grid;
+  gap: 8px;
+  padding-top: 4px;
+}
+.ghostLines i {
+  display: block;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--wash);
+}
+.center {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink2);
+  padding: 20px;
+  text-align: center;
+}
+
+/* Under the empty page: the way to the samples, or why the live studio is not taking work. */
+.note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--ink2);
+  text-align: center;
+}
+.toSamples {
+  color: var(--ink2);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--line2);
+  text-underline-offset: 3px;
+}
+.toSamples:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink2);
+}

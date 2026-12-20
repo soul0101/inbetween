@@ -1,0 +1,18 @@
+{
+  "key": "bee9e6c7b4f6319f6aec",
+  "department": "animation",
+  "recordedAt": "2026-12-15T16:58:16.932Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\n\"start\": [\"old-oven\", \"rosa\"],\n\"holding\": {},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"old-oven\", \"rosa\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"press\", \"prop\": \"old-oven\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"old-oven\", \"rosa\", \"customers-1\"], \"acts\": [ { \"who\": \"old-oven\", \"does\": \"shake\" }, { \"who\": \"rosa\", \"does\": \"react\", \"face\": \"shocked\" }, { \"who\": \"customers-1\", \"does\": \"react\", \"to\": \"old-oven\", \"face\": \"shocked\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.5, \"lineup\": [\"old-oven\", \"rosa\", \"customers-1\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"emote\", \"emotion\": \"worried\" }, { \"who\": \"customers-1\", \"does\": \"shrug\", \"to\": \"rosa\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"old-oven\", \"rosa\", \"customers-1\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 5262,
+      "inputTokens": 2260,
+      "outputTokens": 717,
+      "reasoningTokens": 405,
+      "cost": 0.0006975
+    }
+  }
+}

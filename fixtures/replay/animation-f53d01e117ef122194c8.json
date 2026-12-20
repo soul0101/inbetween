@@ -1,0 +1,18 @@
+{
+  "key": "f53d01e117ef122194c8",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:17:29.674Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\n\"start\": [\"master\"],\n\"holding\": { \"master\": \"drawn-character\" },\n\"beats\": [\n{\n\"kind\": \"set-up\",\n\"seconds\": 1.5,\n\"lineup\": [\"master\", \"quick-hands-1\", \"quick-hands-2\", \"quick-hands-3\", \"quick-hands-4\"],\n\"acts\": [\n{ \"who\": \"master\", \"does\": \"putdown\", \"prop\": \"drawn-character\", \"face\": \"proud\" },\n{ \"who\": \"quick-hands-1\", \"does\": \"wave\", \"to\": \"master\", \"face\": \"happy\" },\n{ \"who\": \"quick-hands-2\", \"does\": \"nod\", \"to\": \"master\" },\n{ \"who\": \"quick-hands-3\", \"does\": \"nod\", \"to\": \"master\" },\n{ \"who\": \"quick-hands-4\", \"does\": \"point\", \"to\": \"master\" }\n]\n},\n{\n\"kind\": \"action\",\n\"seconds\": 2,\n\"lineup\": [\"master\", \"drawn-character\", \"quick-hands-1\", \"quick-hands-2\", \"quick-hands-3\", \"quick-hands-4\"],\n\"acts\": [\n{ \"who\": \"quick-hands-1\", \"does\": \"lift\", \"prop\": \"drawn-character\", \"face\": \"determined\" },\n{ \"who\": \"quick-hands-2\", \"does\": \"lift\", \"prop\": \"drawn-character\", \"face\": \"determined\" },\n{ \"who\": \"master\", \"does\": \"point\", \"to\": \"quick-hands-1\" },\n{ \"who\": \"quick-hands-3\", \"does\": \"point\", \"to\": \"quick-hands-1\" },\n{ \"who\": \"quick-hands-4\", \"does\": \"nod\", \"to\": \"quick-hands-1\" }\n]\n},\n{\n\"kind\": \"reaction\",\n\"seconds\": 1.8,\n\"lineup\": [\"quick-hands-3\", \"quick-hands-1\", \"quick-hands-2\", \"quick-hands-4\", \"master\"],\n\"acts\": [\n{ \"who\": \"quick-hands-1\", \"does\": \"nod\", \"to\": \"master\", \"face\": \"happy\" },\n{ \"who\": \"quick-hands-2\", \"does\": \"emote\", \"emotion\": \"happy\", \"to\": \"master\" },\n{ \"who\": \"quick-hands-3\", \"does\": \"cheer\", \"to\": \"quick-hands-1\" },\n{ \"who\": \"quick-hands-4\", \"does\": \"cheer\", \"to\": \"quick-hands-2\" },\n{ \"who\": \"master\", \"does\": \"clap\", \"to\": \"quick-hands-1\", \"face\": \"happy\" }\n]\n},\n{\n\"kind\": \"hold\",\n\"seconds\": 0.8,\n\"lineup\": [\"quick-hands-3\", \"quick-hands-1\", \"quick-hands-2\", \"quick-hands-4\", \"master\"],\n\"acts\": []\n}\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 36396,
+      "inputTokens": 2336,
+      "outputTokens": 3888,
+      "reasoningTokens": 3204,
+      "cost": 0.0203776
+    }
+  }
+}

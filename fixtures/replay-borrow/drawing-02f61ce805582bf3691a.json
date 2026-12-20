@@ -1,0 +1,18 @@
+{
+  "key": "02f61ce805582bf3691a",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:10.050Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"realCm\":22,\"use\":\"hand\",\"svg\":\"<g><line x1=\\\"6\\\" y1=\\\"48\\\" x2=\\\"26\\\" y2=\\\"48\\\" stroke=\\\"#9AA0A3\\\" stroke-width=\\\"5\\\" stroke-linecap=\\\"round\\\"/><polygon points=\\\"24,36 46,32 46,64 24,60\\\" fill=\\\"#6F767A\\\"/><rect x=\\\"44\\\" y=\\\"30\\\" width=\\\"10\\\" height=\\\"38\\\" rx=\\\"4\\\" fill=\\\"#565C60\\\"/><rect x=\\\"52\\\" y=\\\"26\\\" width=\\\"82\\\" height=\\\"46\\\" rx=\\\"12\\\" fill=\\\"#D9B44A\\\"/><rect x=\\\"70\\\" y=\\\"22\\\" width=\\\"34\\\" height=\\\"8\\\" rx=\\\"4\\\" fill=\\\"#C6A03C\\\"/><line x1=\\\"108\\\" y1=\\\"40\\\" x2=\\\"122\\\" y2=\\\"40\\\" stroke=\\\"#B4923A\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><line x1=\\\"108\\\" y1=\\\"52\\\" x2=\\\"122\\\" y2=\\\"52\\\" stroke=\\\"#B4923A\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M100,70 L126,70 L132,118 L106,118 Z\\\" fill=\\\"#2B2A28\\\"/><polygon points=\\\"96,72 88,76 88,88 96,90\\\" fill=\\\"#4A4642\\\"/><rect x=\\\"98\\\" y=\\\"116\\\" width=\\\"44\\\" height=\\\"22\\\" rx=\\\"6\\\" fill=\\\"#2B2A28\\\"/><rect x=\\\"106\\\" y=\\\"124\\\" width=\\\"22\\\" height=\\\"4\\\" rx=\\\"2\\\" fill=\\\"#6A6660\\\"/></g>\",\"width\":160,\"height\":150,\"grip\":{\"x\":114,\"y\":96}}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 7307,
+      "inputTokens": 821,
+      "outputTokens": 1651,
+      "reasoningTokens": 1236,
+      "cost": 0.00261018
+    }
+  }
+}

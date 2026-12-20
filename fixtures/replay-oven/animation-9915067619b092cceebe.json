@@ -1,0 +1,19 @@
+{
+  "key": "9915067619b092cceebe",
+  "department": "animation",
+  "recordedAt": "2026-12-16T16:39:45.676Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\n\"start\":[\"bread\",\"rosa\",\"old-oven\"],\n\"holding\":{},\n\"beats\":[\n{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"bread\",\"rosa\",\"old-oven\"],\"acts\":[\n{\"who\":\"rosa\",\"does\":\"press\",\"prop\":\"old-oven\"},\n{\"who\":\"old-oven\",\"does\":\"pulse\"},\n{\"who\":\"bread\",\"does\":\"pulse\"}\n]},\n{\"kind\":\"action\",\"seconds\":1.5,\"lineup\":[\"bread\",\"rosa\",\"old-oven\"],\"acts\":[\n{\"who\":\"old-oven\",\"does\":\"shake\"},\n{\"who\":\"rosa\",\"does\":\"react\"},\n{\"who\":\"bread\",\"does\":\"shake\"}\n]},\n{\"kind\":\"reaction\",\"seconds\":1.5,\"lineup\":[\"bread\",\"rosa\",\"old-oven\"],\"acts\":[\n{\"who\":\"rosa\",\"does\":\"emote\",\"emotion\":\"worried\"},\n{\"who\":\"old-oven\",\"does\":\"pulse\"},\n{\"who\":\"bread\",\"does\":\"pulse\"}\n]},\n{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"bread\",\"rosa\",\"old-oven\"],\"acts\":[]}\n],\n\"description\":\"Rosa's old oven breaks and she looks worried; the bread is on the counter.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 6357,
+      "inputTokens": 2512,
+      "outputTokens": 4754,
+      "reasoningTokens": 4485,
+      "cachedInputTokens": 2314,
+      "cost": 0.007222604999999999
+    }
+  }
+}

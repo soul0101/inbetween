@@ -1,0 +1,18 @@
+{
+  "key": "36f57fca12117a06a0e4",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:17.792Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"build\": { \"height\": 0.9, \"width\": 1.15, \"head\": 1.0, \"limb\": 1.0 },\n\"skin\": \"#C68B6B\",\n\"hair\": { \"style\": \"bun\", \"color\": \"#3B2A20\" },\n\"face\": { \"brows\": true, \"glasses\": \"none\", \"beard\": \"none\", \"moustache\": false },\n\"eye\": \"#3B2A20\",\n\"top\": { \"style\": \"jacket\", \"color\": \"#2F7C78\", \"sleeve\": \"long\", \"trim\": \"#245B58\" },\n\"bottom\": { \"style\": \"trousers\", \"color\": \"#4A4E57\" },\n\"shoes\": \"#3B2A20\",\n\"extras\": [\n{\n\"id\": \"lanyard-badge\",\n\"label\": \"lanyard badge\",\n\"attach\": \"chest\",\n\"layer\": \"front\",\n\"svg\": \"<path d=\\\"M -12 -152 L -6 -122\\\" fill=\\\"none\\\" stroke=\\\"#5B6770\\\" stroke-width=\\\"3\\\"/><path d=\\\"M 12 -152 L 6 -122\\\" fill=\\\"none\\\" stroke=\\\"#5B6770\\\" stroke-width=\\\"3\\\"/><rect x=\\\"-12\\\" y=\\\"-126\\\" width=\\\"24\\\" height=\\\"30\\\" rx=\\\"2\\\" fill=\\\"#E8E0D0\\\"/><rect x=\\\"-12\\\" y=\\\"-126\\\" width=\\\"24\\\" height=\\\"7\\\" rx=\\\"2\\\" fill=\\\"#2F7C78\\\"/><rect x=\\\"-7\\\" y=\\\"-113\\\" width=\\\"14\\\" height=\\\"3\\\" fill=\\\"#B9AE9A\\\"/><rect x=\\\"-7\\\" y=\\\"-106\\\" width=\\\"10\\\" height=\\\"3\\\" fill=\\\"#B9AE9A\\\"/>\"\n}\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 6842,
+      "inputTokens": 1675,
+      "outputTokens": 1161,
+      "reasoningTokens": 751,
+      "cost": 0.00080103
+    }
+  }
+}

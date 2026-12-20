@@ -1,0 +1,18 @@
+{
+  "key": "b49a0712eacc36d85506",
+  "department": "breakdown",
+  "recordedAt": "2026-12-16T05:44:17.055Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\"cast\":{\"rosa\":\"Runs the bakery and worries when the oven fails. White apron, grey bun, rolling pin.\",\"customers\":\"Queue outside and worry when the oven breaks. Four in blue coats, woolly hats, shopping bags.\",\"neighbours\":\"Deliver a replacement oven and celebrate with Rosa. Three in green jackets, work gloves, tool belts.\",\"old-oven\":\"Fails on Rosa and leaves her worried. Scuffed door, rusty dials.\",\"new-oven\":\"Replaces the broken one and makes everyone cheer. Shiny steel, glass door.\",\"bakery\":\"Where Rosa opens before dawn, the oven fails, and neighbours deliver a new one. Bread shelves, flour counter, warm lights.\",\"street\":\"Where customers queue outside the bakery before dawn. Shopfronts, street lamps, cobblestones.\"},\"scenes\":{\"scene-1\":\"Rosa opens the bakery before dawn; the Old Oven glows warm and she feels content.\",\"scene-2\":\"A long queue waits on the cobbles; Rosa is happy with the customers.\",\"scene-3\":\"The Old Oven breaks down; Rosa and a customer look worried.\",\"scene-4\":\"The neighbours deliver the New Oven and everyone cheers; Rosa is happy.\"}}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 3795,
+      "inputTokens": 808,
+      "outputTokens": 2226,
+      "reasoningTokens": 1961,
+      "cost": 0.003642
+    }
+  }
+}

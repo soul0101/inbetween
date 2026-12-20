@@ -1,0 +1,18 @@
+{
+  "key": "e0759b8c8f239be8f544",
+  "department": "breakdown",
+  "recordedAt": "2026-12-15T15:18:10.934Z",
+  "hint": "Script, one scene per line:\n1. Maya's team has one week to ship their new app.\n2. The designer sketches every screen on ",
+  "result": {
+    "text": "{\"title\": \"One Week to Ship\", \"cast\": [{\"id\": \"maya\", \"name\": \"Maya\", \"kind\": \"character\", \"features\": [\"teal blazer\", \"dark bun\", \"lanyard badge\"], \"count\": 1}, {\"id\": \"designer\", \"name\": \"The Designer\", \"kind\": \"character\", \"features\": [\"mustard sweater\", \"round glasses\", \"pencil\"], \"count\": 1}, {\"id\": \"engineers\", \"name\": \"The Engineers\", \"kind\": \"character\", \"features\": [\"grey hoodie\", \"headphones\"], \"count\": 2}, {\"id\": \"tester\", \"name\": \"The Tester\", \"kind\": \"character\", \"features\": [\"olive jacket\", \"curly hair\", \"magnifying glass\"], \"count\": 1}, {\"id\": \"app-phone\", \"name\": \"The App Phone\", \"kind\": \"prop\", \"features\": [\"glowing screen\", \"slim black case\"], \"count\": 1}, {\"id\": \"sketch-board\", \"name\": \"The Big Board\", \"kind\": \"prop\", \"features\": [\"white surface\", \"sketch grid\"], \"count\": 1}, {\"id\": \"launch-button\", \"name\": \"The Launch Button\", \"kind\": \"prop\", \"features\": [\"red dome\", \"metal base\"], \"count\": 1}, {\"id\": \"team-workspace\", \"name\": \"Team Workspace\", \"kind\": \"place\", \"features\": [\"rows of desks\", \"sticky-note wall\", \"city window\"], \"count\": 1}], \"scenes\": [{\"place\": \"team-workspace\", \"mentions\": [{\"castId\": \"maya\", \"phrase\": \"Maya's\"}, {\"castId\": \"designer\", \"phrase\": \"team\"}, {\"castId\": \"app-phone\", \"phrase\": \"new app\"}], \"set\": {\"wall\": \"#F4F1EA\", \"floor\": \"#EDE9E0\", \"shape\": \"arch\", \"shapeColor\": \"#E3E7EF\", \"shapeX\": 1400}}, {\"place\": \"team-workspace\", \"mentions\": [{\"castId\": \"designer\", \"phrase\": \"The designer\"}, {\"castId\": \"sketch-board\", \"phrase\": \"big board\"}], \"set\": {\"wall\": \"#F2F4F1\", \"floor\": \"#E9EDE8\", \"shape\": \"panel\", \"shapeColor\": \"#DCE6E2\", \"shapeX\": 300}}, {\"place\": \"team-workspace\", \"mentions\": [{\"castId\": \"engineers\", \"phrase\": \"Two engineers\"}, {\"castId\": \"tester\", \"phrase\": \"the tester\"}, {\"castId\": \"app-phone\", \"phrase\": \"it\"}], \"set\": {\"wall\": \"#F5F2F0\", \"floor\": \"#EDE8E4\", \"shape\": \"disc\", \"shapeColor\": \"#E8DEE6\", \"shapeX\": 1600}}, {\"place\": \"team-workspace\", \"mentions\": [{\"castId\": \"maya\", \"phrase\": \"Maya\"}, {\"castId\": \"launch-button\", \"phrase\": \"launch button\"}, {\"castId\": \"app-phone\", \"phrase\": \"phone\"}], \"set\": {\"wall\": \"#F3F3F6\", \"floor\": \"#E9E9EF\", \"shape\": \"window\", \"shapeColor\": \"#DDE2EE\", \"shapeX\": 250}}, {\"place\": \"team-workspace\", \"mentions\": [{\"castId\": \"designer\", \"phrase\": \"whole team\"}, {\"castId\": \"engineers\", \"phrase\": \"whole team\"}, {\"castId\": \"tester\", \"phrase\": \"whole team\"}], \"set\": {\"wall\": \"#F6F3EC\", \"floor\": \"#EEE9DF\", \"shape\": \"arch\", \"shapeColor\": \"#E6E2D2\", \"shapeX\": 1500}}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3108,
+      "inputTokens": 1404,
+      "outputTokens": 2440,
+      "reasoningTokens": 1551,
+      "cost": 0.012434832
+    }
+  }
+}

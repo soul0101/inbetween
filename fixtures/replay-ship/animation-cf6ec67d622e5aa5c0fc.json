@@ -1,0 +1,18 @@
+{
+  "key": "cf6ec67d622e5aa5c0fc",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:18:39.244Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\"start\":[\"engineers-1\",\"tester\",\"maya\",\"designer\",\"engineers-2\"],\"holding\":{\"maya\":\"app-phone\"},\"beats\":[{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"engineers-1\",\"tester\",\"maya\",\"designer\",\"engineers-2\"],\"acts\":[{\"who\":\"maya\",\"does\":\"present\",\"to\":\"designer\"},{\"who\":\"designer\",\"does\":\"nod\",\"to\":\"maya\"},{\"who\":\"engineers-1\",\"does\":\"point\",\"to\":\"maya\"},{\"who\":\"engineers-2\",\"does\":\"think\"},{\"who\":\"tester\",\"does\":\"react\"}]},{\"kind\":\"action\",\"seconds\":2,\"lineup\":[\"engineers-1\",\"tester\",\"maya\",\"designer\",\"engineers-2\"],\"acts\":[{\"who\":\"maya\",\"does\":\"lift\"},{\"who\":\"designer\",\"does\":\"clap\"},{\"who\":\"engineers-1\",\"does\":\"cheer\"},{\"who\":\"engineers-2\",\"does\":\"cheer\"},{\"who\":\"tester\",\"does\":\"clap\"}]},{\"kind\":\"reaction\",\"seconds\":1.8,\"lineup\":[\"engineers-1\",\"tester\",\"maya\",\"designer\",\"engineers-2\"],\"acts\":[{\"who\":\"designer\",\"does\":\"cheer\"},{\"who\":\"engineers-1\",\"does\":\"clap\"},{\"who\":\"engineers-2\",\"does\":\"clap\"},{\"who\":\"tester\",\"does\":\"jump\"},{\"who\":\"maya\",\"does\":\"emote\",\"emotion\":\"proud\"}]},{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"engineers-1\",\"tester\",\"maya\",\"designer\",\"engineers-2\"],\"acts\":[]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 6012,
+      "inputTokens": 2392,
+      "outputTokens": 4750,
+      "reasoningTokens": 4365,
+      "cost": 0.023125536
+    }
+  }
+}

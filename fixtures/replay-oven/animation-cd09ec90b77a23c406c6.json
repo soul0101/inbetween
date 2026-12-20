@@ -1,0 +1,19 @@
+{
+  "key": "cd09ec90b77a23c406c6",
+  "department": "animation",
+  "recordedAt": "2026-12-16T16:39:55.931Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\n\"start\": [\"neighbours-1\",\"neighbours-2\",\"new-oven\",\"rosa\",\"bread\",\"neighbours-3\",\"neighbours-4\"],\n\"holding\": {},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 1.5, \"lineup\": [\"neighbours-1\",\"neighbours-2\",\"new-oven\",\"rosa\",\"bread\",\"neighbours-3\",\"neighbours-4\"], \"acts\": [\n{ \"who\": \"bread\", \"does\": \"pulse\" },\n{ \"who\": \"rosa\", \"does\": \"emote\", \"emotion\": \"warm\" },\n{ \"who\": \"neighbours\", \"does\": \"emote\", \"emotion\": \"happy\" }\n] },\n{ \"kind\": \"action\", \"seconds\": 2.0, \"lineup\": [\"neighbours-1\",\"neighbours-2\",\"new-oven\",\"rosa\",\"neighbours-3\",\"neighbours-4\"], \"acts\": [\n{ \"who\": \"rosa\", \"does\": \"lift\", \"prop\": \"bread\", \"face\": \"proud\" },\n{ \"who\": \"neighbours\", \"does\": \"cheer\" }\n] },\n{ \"kind\": \"reaction\", \"seconds\": 1.8, \"lineup\": [\"neighbours-1\",\"neighbours-2\",\"new-oven\",\"rosa\",\"neighbours-3\",\"neighbours-4\"], \"acts\": [\n{ \"who\": \"neighbours\", \"does\": \"clap\" },\n{ \"who\": \"rosa\", \"does\": \"emote\", \"emotion\": \"happy\" }\n] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"neighbours-1\",\"neighbours-2\",\"new-oven\",\"rosa\",\"neighbours-3\",\"neighbours-4\"], \"acts\": [] }\n],\n\"description\": \"Rosa holds the warm bread overhead, proud, and the neighbours cheer and clap.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 7517,
+      "inputTokens": 2546,
+      "outputTokens": 7220,
+      "reasoningTokens": 6776,
+      "cachedInputTokens": 2314,
+      "cost": 0.010934355
+    }
+  }
+}

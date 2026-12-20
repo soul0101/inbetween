@@ -1,0 +1,217 @@
+{
+ "part": "walkthrough",
+ "partDuration": 64.5,
+ "speechEndsAt": 84.2,
+ "proposedLastCueEnd": 84.5,
+ "overrun": 20,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 28,
+   "text": "Let's make one.",
+   "oldAt": 0.6,
+   "oldEnd": 1.8,
+   "newAt": 0.1,
+   "newEnd": 1.3,
+   "matched": "3/3"
+  },
+  {
+   "cue": 29,
+   "text": "Rosa's oven just died, and her street is raising money for a new one.",
+   "oldAt": 2.1,
+   "oldEnd": 6.3,
+   "newAt": 1.3,
+   "newEnd": 5.56,
+   "matched": "14/14"
+  },
+  {
+   "cue": 30,
+   "text": "I paste in her story, five lines,",
+   "oldAt": 6.6,
+   "oldEnd": 8.8,
+   "newAt": 5.56,
+   "newEnd": 7.94,
+   "matched": "7/7"
+  },
+  {
+   "cue": 31,
+   "text": "and Nexus works out who's in it.",
+   "oldAt": 9.2,
+   "oldEnd": 10.9,
+   "newAt": 7.94,
+   "newEnd": 10.68,
+   "matched": "7/7"
+  },
+  {
+   "cue": 32,
+   "text": "Then it draws everyone: Rosa, her neighbours, the bakery, even the bread.",
+   "oldAt": 11.8,
+   "oldEnd": 16.9,
+   "newAt": 10.68,
+   "newEnd": 15.74,
+   "matched": "12/12"
+  },
+  {
+   "cue": 33,
+   "text": "This panel shows every job, and the model Nexus picked for it. I never chose one.",
+   "oldAt": 17.2,
+   "oldEnd": 22.6,
+   "newAt": 15.8,
+   "newEnd": 21.12,
+   "matched": "16/16"
+  },
+  {
+   "cue": 34,
+   "text": "And Rosa arrives already rigged.",
+   "oldAt": 23.6,
+   "oldEnd": 26,
+   "newAt": 21.12,
+   "newEnd": 23.82,
+   "matched": "5/5"
+  },
+  {
+   "cue": 35,
+   "text": "She can walk, wave, cheer. Look happy, worried, properly shocked.",
+   "oldAt": 26.3,
+   "oldEnd": 30.7,
+   "newAt": 23.82,
+   "newEnd": 29.68,
+   "matched": "9/10"
+  },
+  {
+   "cue": 36,
+   "text": "Nobody placed a single bone.",
+   "oldAt": 31.1,
+   "oldEnd": 32.8,
+   "newAt": 30.04,
+   "newEnd": 32.56,
+   "matched": "5/5"
+  },
+  {
+   "cue": 37,
+   "text": "If I want a pose, I just grab her hand and move it.",
+   "oldAt": 33.1,
+   "oldEnd": 36.2,
+   "newAt": 32.74,
+   "newEnd": 36.1,
+   "matched": "13/13"
+  },
+  {
+   "cue": 38,
+   "text": "Same for the neighbours, all three.",
+   "oldAt": 36.5,
+   "oldEnd": 38.3,
+   "newAt": 36.1,
+   "newEnd": 38.4,
+   "matched": "6/6"
+  },
+  {
+   "cue": 39,
+   "text": "I hit Animate, and under a minute after pasting, all five scenes are staged.",
+   "oldAt": 39.2,
+   "oldEnd": 44.5,
+   "newAt": 38.68,
+   "newEnd": 43.82,
+   "matched": "14/14"
+  },
+  {
+   "cue": 40,
+   "text": "And it's not a slideshow.",
+   "oldAt": 45.4,
+   "oldEnd": 46.9,
+   "newAt": 43.82,
+   "newEnd": 45.98,
+   "matched": "5/5"
+  },
+  {
+   "cue": 41,
+   "text": "The neighbours walk in, carry the new oven together, and everybody cheers.",
+   "oldAt": 47.3,
+   "oldEnd": 52.3,
+   "newAt": 45.98,
+   "newEnd": 50.44,
+   "matched": "12/12"
+  },
+  {
+   "cue": 42,
+   "text": "Say I want Rosa in a red apron. I just ask.",
+   "oldAt": 53.2,
+   "oldEnd": 56.3,
+   "newAt": 50.46,
+   "newEnd": 53.68,
+   "matched": "11/11"
+  },
+  {
+   "cue": 43,
+   "text": "It's a tiny job, so Nexus hands it to a small, fast model.",
+   "oldAt": 56.6,
+   "oldEnd": 60.5,
+   "newAt": 53.68,
+   "newEnd": 58.16,
+   "matched": "13/13"
+  },
+  {
+   "cue": 44,
+   "text": "Under two seconds, a tenth of a cent.",
+   "oldAt": 60.9,
+   "oldEnd": 63.3,
+   "newAt": 58.8,
+   "newEnd": 62.06,
+   "matched": "8/8"
+  },
+  {
+   "cue": 45,
+   "text": "And there's only one Rosa, so she's red in every scene.",
+   "oldAt": 63.6,
+   "oldEnd": 67.3,
+   "newAt": 62.06,
+   "newEnd": 66.92,
+   "matched": "11/11"
+  },
+  {
+   "cue": 46,
+   "text": "Or I pick the bookcase and ask for bread shelves.",
+   "oldAt": 68.3,
+   "oldEnd": 70.9,
+   "newAt": 66.92,
+   "newEnd": 69.9,
+   "matched": "9/10"
+  },
+  {
+   "cue": 47,
+   "text": "Only that piece changes. Nothing gets re-rolled.",
+   "oldAt": 71.2,
+   "oldEnd": 74.1,
+   "newAt": 70.44,
+   "newEnd": 73.8,
+   "matched": "8/8"
+  },
+  {
+   "cue": 48,
+   "text": "Export, and it's a real video file, ready to post.",
+   "oldAt": 75,
+   "oldEnd": 78.3,
+   "newAt": 74.08,
+   "newEnd": 77.36,
+   "matched": "10/10"
+  },
+  {
+   "cue": 49,
+   "text": "The whole film: fifteen jobs, nine cents.",
+   "oldAt": 79.2,
+   "oldEnd": 81.4,
+   "newAt": 77.36,
+   "newEnd": 81.32,
+   "matched": "7/7"
+  },
+  {
+   "cue": 50,
+   "text": "On Claude Opus alone, about a dollar thirty.",
+   "oldAt": 81.8,
+   "oldEnd": 84.8,
+   "newAt": 81.32,
+   "newEnd": 84.5,
+   "matched": "6/8"
+  }
+ ]
+}

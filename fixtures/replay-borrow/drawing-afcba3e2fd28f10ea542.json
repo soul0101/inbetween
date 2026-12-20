@@ -1,0 +1,18 @@
+{
+  "key": "afcba3e2fd28f10ea542",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:09.858Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"realCm\":15,\"use\":\"hand\",\"svg\":\"<g><rect x=\\\"6\\\" y=\\\"4\\\" width=\\\"78\\\" height=\\\"152\\\" rx=\\\"13\\\" fill=\\\"#4C5762\\\"/><rect x=\\\"12\\\" y=\\\"14\\\" width=\\\"66\\\" height=\\\"132\\\" rx=\\\"7\\\" fill=\\\"#EDE7DA\\\"/><line x1=\\\"36\\\" y1=\\\"9\\\" x2=\\\"54\\\" y2=\\\"9\\\" stroke=\\\"#2F3944\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><rect x=\\\"27\\\" y=\\\"38\\\" width=\\\"36\\\" height=\\\"36\\\" rx=\\\"9\\\" fill=\\\"#3D7FB8\\\"/><circle cx=\\\"45\\\" cy=\\\"56\\\" r=\\\"8\\\" fill=\\\"#F2EEE4\\\"/><rect x=\\\"22\\\" y=\\\"86\\\" width=\\\"16\\\" height=\\\"16\\\" rx=\\\"4\\\" fill=\\\"#8FA98C\\\"/><rect x=\\\"52\\\" y=\\\"86\\\" width=\\\"16\\\" height=\\\"16\\\" rx=\\\"4\\\" fill=\\\"#C08A6E\\\"/><line x1=\\\"33\\\" y1=\\\"138\\\" x2=\\\"57\\\" y2=\\\"138\\\" stroke=\\\"#B9B2A2\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/></g>\",\"width\":90,\"height\":160,\"grip\":{\"x\":45,\"y\":122}}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 2996,
+      "inputTokens": 815,
+      "outputTokens": 1182,
+      "reasoningTokens": 877,
+      "cost": 0.0018919349999999998
+    }
+  }
+}

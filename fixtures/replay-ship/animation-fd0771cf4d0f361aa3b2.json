@@ -1,0 +1,18 @@
+{
+  "key": "fd0771cf4d0f361aa3b2",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:18:40.007Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"start\": [\"designer\", \"engineers-1\", \"engineers-2\", \"tester\", \"maya\", \"launch-button\"],\n\"holding\": { \"maya\": \"app-phone\" },\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"designer\", \"engineers-1\", \"engineers-2\", \"tester\", \"maya\", \"launch-button\"],\n\"acts\": [\n{ \"who\": \"maya\", \"does\": \"present\", \"prop\": \"app-phone\", \"to\": \"designer\" },\n{ \"who\": \"designer\", \"does\": \"nod\", \"to\": \"maya\" },\n{ \"who\": \"engineers-1\", \"does\": \"nod\", \"to\": \"maya\" },\n{ \"who\": \"engineers-2\", \"does\": \"nod\", \"to\": \"maya\" },\n{ \"who\": \"tester\", \"does\": \"nod\", \"to\": \"maya\" }\n] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"designer\", \"engineers-1\", \"engineers-2\", \"tester\", \"maya\", \"launch-button\"],\n\"acts\": [\n{ \"who\": \"maya\", \"does\": \"press\", \"prop\": \"launch-button\", \"face\": \"determined\" },\n{ \"who\": \"designer\", \"does\": \"emote\", \"emotion\": \"thinking\" },\n{ \"who\": \"engineers-1\", \"does\": \"emote\", \"emotion\": \"determined\" },\n{ \"who\": \"engineers-2\", \"does\": \"emote\", \"emotion\": \"determined\" },\n{ \"who\": \"tester\", \"does\": \"emote\", \"emotion\": \"thinking\" }\n] },\n{ \"kind\": \"reaction\", \"seconds\": 2, \"lineup\": [\"designer\", \"engineers-1\", \"engineers-2\", \"tester\", \"maya\", \"launch-button\"],\n\"acts\": [\n{ \"who\": \"maya\", \"does\": \"lift\", \"prop\": \"app-phone\", \"face\": \"happy\" },\n{ \"who\": \"launch-button\", \"does\": \"pulse\" },\n{ \"who\": \"designer\", \"does\": \"cheer\" },\n{ \"who\": \"engineers-1\", \"does\": \"clap\" },\n{ \"who\": \"engineers-2\", \"does\": \"clap\" },\n{ \"who\": \"tester\", \"does\": \"cheer\" }\n] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"designer\", \"engineers-1\", \"engineers-2\", \"tester\", \"maya\", \"launch-button\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 8283,
+      "inputTokens": 2306,
+      "outputTokens": 1370,
+      "reasoningTokens": 776,
+      "cost": 0.0008005
+    }
+  }
+}

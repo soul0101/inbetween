@@ -1,0 +1,18 @@
+{
+  "key": "caabffc9bf9ae8aa8ecf",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:16:53.224Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\n\"start\": [\"founder\", \"coffee\"],\n\"holding\": { \"founder\": \"story\" },\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"founder\", \"coffee\"], \"acts\": [ { \"who\": \"founder\", \"does\": \"talk\", \"face\": \"warm\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"founder\", \"coffee\"], \"acts\": [ { \"who\": \"founder\", \"does\": \"present\", \"prop\": \"story\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.5, \"lineup\": [\"founder\", \"coffee\"], \"acts\": [ { \"who\": \"founder\", \"does\": \"shrug\", \"face\": \"worried\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"founder\", \"coffee\"], \"acts\": [] }\n],\n\"caption\": \"A founder has a story to tell and nobody to animate it.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 3751,
+      "inputTokens": 2361,
+      "outputTokens": 424,
+      "reasoningTokens": 186,
+      "cost": 0.00056615
+    }
+  }
+}

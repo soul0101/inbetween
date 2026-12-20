@@ -1,0 +1,18 @@
+{
+  "key": "1c259d521930d939c4eb",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:28.765Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"kind\":\"exterior\",\"time\":\"day\",\"ground\":{\"color\":\"#8B8072\",\"pattern\":\"pavement\"},\"view\":\"trees\",\"pieces\":[{\"id\":\"house\",\"kind\":\"building\",\"label\":\"house facade\",\"plane\":\"mid\",\"x\":960,\"scale\":1,\"color\":\"#8C7A6B\",\"accent\":\"#D9C7A3\"},{\"id\":\"front-door\",\"kind\":\"door\",\"label\":\"front door\",\"plane\":\"wall\",\"x\":960,\"y\":304,\"scale\":1,\"color\":\"#5F7B72\",\"accent\":\"#D9C7A3\"},{\"id\":\"fence-left\",\"kind\":\"fence\",\"label\":\"picket fence\",\"plane\":\"mid\",\"x\":260,\"scale\":0.9,\"color\":\"#A89F8E\"},{\"id\":\"streetlamp-right\",\"kind\":\"streetlamp\",\"label\":\"street lamp\",\"plane\":\"floor\",\"x\":1560,\"scale\":1,\"color\":\"#6E6A66\"},{\"id\":\"porch-step-flower-pots\",\"kind\":\"drawn\",\"label\":\"porch step and flower pots\",\"plane\":\"floor\",\"x\":960,\"scale\":1,\"color\":\"#B56A5A\",\"accent\":\"#6F8F5A\",\"width\":400,\"height\":220,\"svg\":\"<rect x=\\\"10\\\" y=\\\"184\\\" width=\\\"380\\\" height=\\\"36\\\" fill=\\\"#8A8072\\\"/><rect x=\\\"40\\\" y=\\\"160\\\" width=\\\"320\\\" height=\\\"24\\\" fill=\\\"#A89F8E\\\"/><polygon points=\\\"50,110 110,110 100,160 60,160\\\" fill=\\\"#B56A5A\\\"/><rect x=\\\"45\\\" y=\\\"100\\\" width=\\\"70\\\" height=\\\"14\\\" fill=\\\"#C97B6B\\\"/><line x1=\\\"80\\\" y1=\\\"100\\\" x2=\\\"70\\\" y2=\\\"60\\\" stroke=\\\"#6F8F5A\\\" stroke-width=\\\"4\\\"/><line x1=\\\"80\\\" y1=\\\"100\\\" x2=\\\"90\\\" y2=\\\"60\\\" stroke=\\\"#6F8F5A\\\" stroke-width=\\\"4\\\"/><ellipse cx=\\\"70\\\" cy=\\\"60\\\" rx=\\\"14\\\" ry=\\\"8\\\" fill=\\\"#6F8F5A\\\"/><ellipse cx=\\\"90\\\" cy=\\\"60\\\" rx=\\\"14\\\" ry=\\\"8\\\" fill=\\\"#6F8F5A\\\"/><circle cx=\\\"70\\\" cy=\\\"48\\\" r=\\\"8\\\" fill=\\\"#D9A05B\\\"/><circle cx=\\\"90\\\" cy=\\\"48\\\" r=\\\"8\\\" fill=\\\"#D9A05B\\\"/><polygon points=\\\"290,110 350,110 340,160 300,160\\\" fill=\\\"#B56A5A\\\"/><rect x=\\\"285\\\" y=\\\"100\\\" width=\\\"70\\\" height=\\\"14\\\" fill=\\\"#C97B6B\\\"/><line x1=\\\"320\\\" y1=\\\"100\\\" x2=\\\"310\\\" y2=\\\"60\\\" stroke=\\\"#6F8F5A\\\" stroke-width=\\\"4\\\"/><line x1=\\\"320\\\" y1=\\\"100\\\" x2=\\\"330\\\" y2=\\\"60\\\" stroke=\\\"#6F8F5A\\\" stroke-width=\\\"4\\\"/><ellipse cx=\\\"310\\\" cy=\\\"60\\\" rx=\\\"14\\\" ry=\\\"8\\\" fill=\\\"#6F8F5A\\\"/><ellipse cx=\\\"330\\\" cy=\\\"60\\\" rx=\\\"14\\\" ry=\\\"8\\\" fill=\\\"#6F8F5A\\\"/><circle cx=\\\"310\\\" cy=\\\"48\\\" r=\\\"8\\\" fill=\\\"#D9A05B\\\"/><circle cx=\\\"330\\\" cy=\\\"48\\\" r=\\\"8\\\" fill=\\\"#D9A05B\\\"/>\"},{\"id\":\"bush-front\",\"kind\":\"bush\",\"label\":\"bush\",\"plane\":\"front\",\"x\":1860,\"scale\":1.3,\"color\":\"#5F7D5A\",\"accent\":\"#5F7D5A\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 16685,
+      "inputTokens": 3208,
+      "outputTokens": 10780,
+      "reasoningTokens": 9900,
+      "cost": 0.016287405
+    }
+  }
+}

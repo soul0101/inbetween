@@ -1,0 +1,18 @@
+{
+  "key": "8c300dcb8c2a8497c036",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:18:33.170Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"start\": [\"sketch-board\"],\n\"holding\": { \"engineers-1\": \"app-phone\" },\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"engineers-1\", \"engineers-2\", \"sketch-board\", \"tester\"], \"acts\": [ { \"who\": \"engineers-1\", \"does\": \"present\", \"prop\": \"app-phone\" }, { \"who\": \"engineers-2\", \"does\": \"nod\", \"to\": \"engineers-1\" }, { \"who\": \"tester\", \"does\": \"point\", \"to\": \"sketch-board\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"engineers-1\", \"engineers-2\", \"sketch-board\", \"tester\"], \"acts\": [ { \"who\": \"engineers-1\", \"does\": \"type\", \"prop\": \"sketch-board\" }, { \"who\": \"engineers-2\", \"does\": \"type\", \"prop\": \"sketch-board\" }, { \"who\": \"tester\", \"does\": \"think\", \"to\": \"sketch-board\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 2, \"lineup\": [\"engineers-1\", \"engineers-2\", \"sketch-board\", \"tester\"], \"acts\": [ { \"who\": \"tester\", \"does\": \"point\", \"to\": \"sketch-board\", \"face\": \"shocked\" }, { \"who\": \"engineers-2\", \"does\": \"react\", \"to\": \"tester\" }, { \"who\": \"engineers-1\", \"does\": \"emote\", \"emotion\": \"worried\", \"to\": \"tester\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 1, \"lineup\": [\"engineers-1\", \"engineers-2\", \"sketch-board\", \"tester\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 8079,
+      "inputTokens": 2303,
+      "outputTokens": 1306,
+      "reasoningTokens": 874,
+      "cost": 0.00099845
+    }
+  }
+}

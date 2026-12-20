@@ -1,0 +1,100 @@
+{
+ "part": "feature",
+ "partDuration": 27,
+ "speechEndsAt": 29.66,
+ "proposedLastCueEnd": 29.96,
+ "overrun": 2.96,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 51,
+   "text": "My favorite feature about Fireworks Nexus is Auto.",
+   "oldAt": 0.6,
+   "oldEnd": 4.1,
+   "newAt": 0.65,
+   "newEnd": 3.94,
+   "matched": "8/8"
+  },
+  {
+   "cue": 52,
+   "text": "I never have to pick a model,",
+   "oldAt": 4.4,
+   "oldEnd": 6.4,
+   "newAt": 3.94,
+   "newEnd": 5.84,
+   "matched": "7/7"
+  },
+  {
+   "cue": 53,
+   "text": "not in my coding agent, and not in my app.",
+   "oldAt": 6.7,
+   "oldEnd": 9.6,
+   "newAt": 5.84,
+   "newEnd": 9.02,
+   "matched": "10/10"
+  },
+  {
+   "cue": 54,
+   "text": "While Opus was building the animation engine,",
+   "oldAt": 9.9,
+   "oldEnd": 12.7,
+   "newAt": 9.02,
+   "newEnd": 12.08,
+   "matched": "7/7"
+  },
+  {
+   "cue": 55,
+   "text": "Auto noticed eighty-eight of my turns were routine,",
+   "oldAt": 13.1,
+   "oldEnd": 15.9,
+   "newAt": 12.22,
+   "newEnd": 14.7,
+   "matched": "9/9"
+  },
+  {
+   "cue": 56,
+   "text": "and quietly sent them to DeepSeek.",
+   "oldAt": 16.3,
+   "oldEnd": 18,
+   "newAt": 14.7,
+   "newEnd": 17.36,
+   "matched": "6/6"
+  },
+  {
+   "cue": 57,
+   "text": "Inside Inbetween, it does the same thing, job by job.",
+   "oldAt": 18.4,
+   "oldEnd": 21.6,
+   "newAt": 17.4,
+   "newEnd": 21.16,
+   "matched": "10/10"
+  },
+  {
+   "cue": 58,
+   "text": "One scene went to DeepSeek, the next to GLM.",
+   "oldAt": 22,
+   "oldEnd": 24.4,
+   "newAt": 21.16,
+   "newEnd": 24.3,
+   "matched": "9/9"
+  },
+  {
+   "cue": 59,
+   "text": "I didn't write a single line of routing code.",
+   "oldAt": 24.7,
+   "oldEnd": 26.9,
+   "newAt": 24.3,
+   "newEnd": 26.74,
+   "matched": "9/9"
+  },
+  {
+   "cue": 60,
+   "text": "It just picks the right model, every time.",
+   "oldAt": 27.2,
+   "oldEnd": 29.9,
+   "newAt": 26.74,
+   "newEnd": 29.96,
+   "matched": "8/8"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+.venv/
+rvm/
+__pycache__/
+recorder/logs/

@@ -1,0 +1,140 @@
+{
+  "pain": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 421,
+        "y": 30,
+        "w": 1162,
+        "h": 1050
+      },
+      "duration": 27.867,
+      "fps": 30,
+      "frames": 836,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 26.48
+      }
+    }
+  },
+  "product": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 360,
+        "y": 33,
+        "w": 1294,
+        "h": 1047
+      },
+      "duration": 12.4,
+      "fps": 30,
+      "frames": 372,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 13.47
+      }
+    }
+  },
+  "build": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 246,
+        "y": 0,
+        "w": 1421,
+        "h": 1080
+      },
+      "duration": 36.9,
+      "fps": 30,
+      "frames": 1107,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 22.56
+      }
+    }
+  },
+  "nexus": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 267,
+        "y": 0,
+        "w": 1373,
+        "h": 1080
+      },
+      "duration": 14.367,
+      "fps": 30,
+      "frames": 431,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 22.6
+      }
+    }
+  },
+  "walkthrough": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 409,
+        "y": 43,
+        "w": 1230,
+        "h": 1037
+      },
+      "duration": 86.5,
+      "fps": 30,
+      "frames": 2595,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 23.67
+      }
+    }
+  },
+  "feature": {
+    "video": true,
+    "audio": true,
+    "meta": {
+      "w": 1920,
+      "h": 1080,
+      "bbox": {
+        "x": 215,
+        "y": 14,
+        "w": 1416,
+        "h": 1066
+      },
+      "duration": 31.6,
+      "fps": 30,
+      "frames": 948,
+      "rvm": {
+        "variant": "resnet50",
+        "downsample_ratio": 0.25,
+        "device": "mps",
+        "fps": 23.15
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "e9a1819b5147ed527c43",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T16:39:29.240Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\"build\":{\"height\":0.9,\"width\":0.95,\"head\":1.0,\"limb\":0.95},\"skin\":\"#C99A78\",\"hair\":{\"style\":\"bun\",\"color\":\"#A7A39B\"},\"face\":{\"brows\":true,\"glasses\":\"round\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#4B3A2F\",\"top\":{\"style\":\"apron\",\"color\":\"#D2BC94\",\"sleeve\":\"long\",\"trim\":\"#F2EFE6\"},\"bottom\":{\"style\":\"skirt\",\"color\":\"#6B5A63\"},\"shoes\":\"#4A4642\",\"extras\":[{\"id\":\"white-apron\",\"label\":\"white apron\",\"attach\":\"chest\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M -12 -139 L 12 -139 L 13 -114 L 19 -112 L 21 -78 Q 0 -74 -21 -78 L -19 -112 L -13 -114 Z\\\" fill=\\\"#F2EFE6\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 5257,
+      "inputTokens": 1755,
+      "outputTokens": 3332,
+      "reasoningTokens": 3096,
+      "cost": 0.005656125
+    }
+  }
+}

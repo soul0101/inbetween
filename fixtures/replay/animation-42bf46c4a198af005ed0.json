@@ -1,0 +1,18 @@
+{
+  "key": "42bf46c4a198af005ed0",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:17:10.213Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 16791,
+      "inputTokens": 2451,
+      "outputTokens": 16000,
+      "reasoningTokens": 16000,
+      "cost": 0.077156352
+    }
+  }
+}

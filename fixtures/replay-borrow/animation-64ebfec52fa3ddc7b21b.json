@@ -1,0 +1,18 @@
+{
+  "key": "64ebfec52fa3ddc7b21b",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:23:49.179Z",
+  "hint": "Your answer failed validation:\n- The answer was empty.\n\nReturn the complete corrected JSON object only, with every probl",
+  "result": {
+    "text": "{\n\"start\":[\"sam\"],\n\"holding\":{\"sam\":\"borrow-app\"},\n\"beats\":[\n{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"sam\"],\"acts\":[{\"who\":\"sam\",\"does\":\"press\",\"prop\":\"borrow-app\"}]},\n{\"kind\":\"action\",\"seconds\":2,\"lineup\":[\"sam\"],\"acts\":[{\"who\":\"sam\",\"does\":\"present\"}]},\n{\"kind\":\"reaction\",\"seconds\":1.5,\"lineup\":[\"sam\"],\"acts\":[{\"who\":\"sam\",\"does\":\"nod\"}]},\n{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"sam\"],\"acts\":[]}\n],\n\"description\":\"Sam opens the Borrow app on her phone and finds a drill two doors down, relieved.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 20129,
+      "inputTokens": 2529,
+      "outputTokens": 10496,
+      "reasoningTokens": 10329,
+      "cost": 0.015823604999999998
+    }
+  }
+}

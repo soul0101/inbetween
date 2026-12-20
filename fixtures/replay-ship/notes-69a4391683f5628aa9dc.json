@@ -1,0 +1,18 @@
+{
+  "key": "69a4391683f5628aa9dc",
+  "department": "notes",
+  "recordedAt": "2026-12-15T15:18:41.118Z",
+  "hint": "The note is about the character \"maya\".\n\nNote: \"Give them a red scarf\"\n\nDocuments you may patch:\n\nTarget { \"kind\": \"cast",
+  "result": {
+    "text": "{\"changes\":[{\"summary\":\"Maya wears a red scarf.\",\"ops\":[{\"target\":{\"kind\":\"cast\",\"id\":\"maya\"},\"op\":\"add\",\"path\":\"/spec/extras/-\",\"value\":{\"id\":\"red-scarf\",\"label\":\"red scarf\",\"attach\":\"neck\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M -19 -154 Q 0 -146 19 -154 L 19 -138 Q 0 -130 -19 -138 Z\\\" fill=\\\"#B5533C\\\"/>\"}}]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 1049,
+      "inputTokens": 2511,
+      "outputTokens": 376,
+      "reasoningTokens": 262,
+      "cost": 0.0026353439999999995
+    }
+  }
+}

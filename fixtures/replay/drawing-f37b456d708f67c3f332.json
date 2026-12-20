@@ -1,0 +1,18 @@
+{
+  "key": "f37b456d708f67c3f332",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:18.732Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\n\"build\": { \"height\": 1.0, \"width\": 0.9, \"head\": 0.95, \"limb\": 0.9 },\n\"skin\": \"#C89B7B\",\n\"hair\": { \"style\": \"bun\", \"color\": \"#A7A39B\" },\n\"face\": { \"brows\": true, \"glasses\": \"round\", \"beard\": \"none\", \"moustache\": false },\n\"eye\": \"#4A423C\",\n\"top\": { \"style\": \"jacket\", \"color\": \"#2F7C78\", \"sleeve\": \"long\", \"trim\": \"#256360\" },\n\"bottom\": { \"style\": \"trousers\", \"color\": \"#5B5A55\" },\n\"shoes\": \"#3E3B37\",\n\"extras\": []\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 3492,
+      "inputTokens": 1682,
+      "outputTokens": 379,
+      "reasoningTokens": 191,
+      "cost": 0.00044179999999999995
+    }
+  }
+}

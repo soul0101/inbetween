@@ -1,0 +1,179 @@
+{
+  "_note": "Seeded from scripts/rosa-session.project.json (open-models-only run; the same project as the screen recordings and public/film/rosa.mp4). Refresh with scripts/seed-ledger.mjs.",
+  "source": "scripts/rosa-session.project.json",
+  "baseline": {
+    "model": "Claude Opus 5.5",
+    "ratesPerMTok": {
+      "input": 4,
+      "output": 20
+    },
+    "isEstimate": true
+  },
+  "jobs": [
+    {
+      "label": "Read the script",
+      "department": "breakdown",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 6930,
+      "cost": 0.009662,
+      "opusCost": 0.127276,
+      "attempts": 1
+    },
+    {
+      "label": "Draw the new oven",
+      "department": "drawing",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 3024,
+      "cost": 0.003066,
+      "opusCost": 0.040076,
+      "attempts": 1
+    },
+    {
+      "label": "Design Neighbours",
+      "department": "drawing",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 4107,
+      "cost": 0.003781,
+      "opusCost": 0.055528,
+      "attempts": 1
+    },
+    {
+      "label": "Draw the old oven",
+      "department": "drawing",
+      "model": "GLM 5.3 Flash",
+      "modelId": "glm-5p3-flash",
+      "family": "glm",
+      "ms": 4253,
+      "cost": 0.000323,
+      "opusCost": 0.011404,
+      "attempts": 1
+    },
+    {
+      "label": "Design the street",
+      "department": "drawing",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 3873,
+      "cost": 0.004627,
+      "opusCost": 0.072944,
+      "attempts": 1
+    },
+    {
+      "label": "Draw the bread",
+      "department": "drawing",
+      "model": "GLM 5.3 Flash",
+      "modelId": "glm-5p3-flash",
+      "family": "glm",
+      "ms": 5356,
+      "cost": 0.000358,
+      "opusCost": 0.01524,
+      "attempts": 1
+    },
+    {
+      "label": "Design Rosa",
+      "department": "drawing",
+      "model": "GLM 5.3 Flash",
+      "modelId": "glm-5p3-flash",
+      "family": "glm",
+      "ms": 14297,
+      "cost": 0.000893,
+      "opusCost": 0.032316,
+      "attempts": 1
+    },
+    {
+      "label": "Design the bakery",
+      "department": "drawing",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 19857,
+      "cost": 0.035623,
+      "opusCost": 0.483572,
+      "attempts": 2
+    },
+    {
+      "label": "Stage scene 5",
+      "department": "animation",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 5578,
+      "cost": 0.007,
+      "opusCost": 0.10126,
+      "attempts": 1
+    },
+    {
+      "label": "Stage scene 3",
+      "department": "animation",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 7452,
+      "cost": 0.009638,
+      "opusCost": 0.137272,
+      "attempts": 1
+    },
+    {
+      "label": "Stage scene 2",
+      "department": "animation",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 7868,
+      "cost": 0.009178,
+      "opusCost": 0.131124,
+      "attempts": 1
+    },
+    {
+      "label": "Stage scene 1",
+      "department": "animation",
+      "model": "GLM 5.3 Flash",
+      "modelId": "glm-5p3-flash",
+      "family": "glm",
+      "ms": 8105,
+      "cost": 0.000661,
+      "opusCost": 0.021532,
+      "attempts": 1
+    },
+    {
+      "label": "Stage scene 4",
+      "department": "animation",
+      "model": "GLM 5.3 Flash",
+      "modelId": "glm-5p3-flash",
+      "family": "glm",
+      "ms": 8706,
+      "cost": 0.00092,
+      "opusCost": 0.031952,
+      "attempts": 1
+    },
+    {
+      "label": "Note on Rosa",
+      "department": "notes",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 1546,
+      "cost": 0.000831,
+      "opusCost": 0.019564,
+      "attempts": 1
+    },
+    {
+      "label": "Note on scene 5",
+      "department": "notes",
+      "model": "DeepSeek V4.1 Flash",
+      "modelId": "deepseek-v4p1-flash-1214-ultrafast",
+      "family": "deepseek",
+      "ms": 3836,
+      "cost": 0.00413,
+      "opusCost": 0.077248,
+      "attempts": 1
+    }
+  ]
+}

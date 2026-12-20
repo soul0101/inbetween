@@ -1,0 +1,18 @@
+{
+  "key": "b80b703538a81ef8ef60",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:20.559Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\"realCm\":120,\"use\":\"floor\",\"svg\":\"<g><rect x=\\\"8\\\" y=\\\"8\\\" width=\\\"134\\\" height=\\\"120\\\" rx=\\\"5\\\" fill=\\\"#8C9490\\\"/><rect x=\\\"13\\\" y=\\\"13\\\" width=\\\"124\\\" height=\\\"110\\\" rx=\\\"2\\\" fill=\\\"#FAF8F2\\\"/><path d=\\\"M33 20V116 M53 20V116 M73 20V116 M93 20V116 M113 20V116 M20 34H130 M20 54H130 M20 74H130 M20 94H130\\\" stroke=\\\"#DCD6C6\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\"/><rect x=\\\"36\\\" y=\\\"40\\\" width=\\\"28\\\" height=\\\"20\\\" rx=\\\"2\\\" fill=\\\"none\\\" stroke=\\\"#A9A292\\\" stroke-width=\\\"1.5\\\"/><rect x=\\\"82\\\" y=\\\"40\\\" width=\\\"28\\\" height=\\\"20\\\" rx=\\\"2\\\" fill=\\\"none\\\" stroke=\\\"#A9A292\\\" stroke-width=\\\"1.5\\\"/><path d=\\\"M40 46H60 M40 51H54 M86 46H106 M86 51H100\\\" stroke=\\\"#C08A6A\\\" stroke-width=\\\"1.5\\\" stroke-linecap=\\\"round\\\" fill=\\\"none\\\"/><rect x=\\\"22\\\" y=\\\"118\\\" width=\\\"106\\\" height=\\\"7\\\" rx=\\\"3\\\" fill=\\\"#B0A896\\\"/><rect x=\\\"70\\\" y=\\\"125\\\" width=\\\"10\\\" height=\\\"42\\\" fill=\\\"#8C9490\\\"/><path d=\\\"M75 166L38 186 M75 166L112 186\\\" stroke=\\\"#8C9490\\\" stroke-width=\\\"6\\\" stroke-linecap=\\\"round\\\" fill=\\\"none\\\"/></g>\",\"width\":150,\"height\":190}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 2634,
+      "inputTokens": 784,
+      "outputTokens": 1230,
+      "reasoningTokens": 818,
+      "cost": 0.006249744
+    }
+  }
+}

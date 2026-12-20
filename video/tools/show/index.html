@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inbetween</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face { font-family: "Hanken Grotesk"; src: url("/fonts/hanken-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+  @font-face { font-family: "DM Mono"; src: url("/fonts/dmmono-400.woff2") format("woff2"); font-weight: 400; font-display: block; }
+  @font-face { font-family: "DM Mono"; src: url("/fonts/dmmono-500.woff2") format("woff2"); font-weight: 500; font-display: block; }
+  :root { --bg: #F4EFE6; --paper: #FFFDF8; --ink: #1C1B19; --accent: #FFC93C; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; background: var(--bg); color: var(--ink); overflow: hidden; font-family: "Hanken Grotesk", system-ui, sans-serif; }
+  body.idle { cursor: none; }
+  #stage { position: absolute; left: 50%; top: 50%; aspect-ratio: 16 / 9; width: min(100vw, calc(100vh * 16 / 9)); transform: translate(-50%, -50%); background: var(--bg); overflow: hidden; }
+  #stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; background: var(--bg); }
+  #stage video.on { opacity: 1; }
+  .card { position: absolute; inset: 0; display: none; place-content: center; text-align: center; background: var(--bg); container-type: size; }
+  .card.on { display: grid; }
+  #live h1 { font-weight: 800; font-size: 11cqh; letter-spacing: -0.035em; line-height: 1; }
+  #live p { margin-top: 3.2cqh; font-family: "DM Mono", monospace; font-size: 2.6cqh; letter-spacing: 0.02em; }
+  #live p span { background: var(--accent); padding: 0.35em 0.7em; border-radius: 0.3em; }
+  #hint { position: fixed; left: 16px; bottom: 12px; font: 12px "DM Mono", monospace; color: #8a8478; opacity: 0; transition: opacity .4s; pointer-events: none; }
+  #hint.on { opacity: 1; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="card" id="live"><div><h1>Inbetween</h1><p><span>Rosa's New Oven</span></p></div></div>
+</div>
+<div id="hint"></div>
+<script src="/slides.js"></script>
+<script>
+"use strict";
+const S = window.SHOW;
+const ORIGIN = location.origin;
+const stage = document.getElementById("stage");
+const hint = document.getElementById("hint");
+
+// ---------- sources ----------
+const files = {};      // file -> { el, offset, src }
+const vids = {};       // src -> <video>
+let cues = {};         // file -> lines [{at,end,text}]
+const partAt = {};     // part -> its start (s) in its file
+// A beat's segment in its file's own seconds.
+function seg(spec) { const file = S.PART_FILE[spec.part]; const p0 = partAt[spec.part] || 0; return { file, from: p0 + spec.from, to: p0 + spec.to }; }
+
+async function exists(url) { try { return (await (await fetch("/has" + url, { cache: "no-store" })).json()).ok; } catch { return false; } }
+async function setupSources() {
+  for (const file of ["intro", "walkthrough", "outro"]) {
+    let pick = S.SOURCES.placeholder[file];
+    if (S.USE === "show" || (S.USE === "auto" && await exists(S.SOURCES.show[file].src))) pick = S.SOURCES.show[file];
+    let el = vids[pick.src];
+    if (!el) {
+      el = document.createElement("video");
+      el.src = pick.src; el.muted = true; el.playsInline = true; el.preload = "auto";
+      stage.prepend(el); vids[pick.src] = el;
+    }
+    files[file] = { el, offset: pick.offset, src: pick.src };
+  }
+  try { const c = await (await fetch("/out/show/cues.json", { cache: "no-store" })).json();
+    for (const k of Object.keys(c)) if (c[k] && c[k].lines) { cues[k] = c[k].lines; for (const [part, r] of Object.entries(c[k].parts || {})) partAt[part] = r.at; } } catch (e) { console.warn("no cues.json", e); }
+}
+
+// ---------- state ----------
+let i = 0, step = 0, fallback = false, started = false, playing = null; // playing = { file, a, b }
+let t0 = null;
+const beat = () => S.BEATS[i];
+
+function showOnly(el) {
+  for (const v of Object.values(vids)) { v.classList.toggle("on", v === el); if (v !== el) v.pause(); }
+  document.getElementById("live").classList.toggle("on", !el);
+}
+function seek(el, t) { return new Promise((r) => { if (Math.abs(el.currentTime - t) < 0.02) return r(); const d = () => { el.removeEventListener("seeked", d); r(); }; el.addEventListener("seeked", d); el.currentTime = t; }); }
+
+async function runClip(beatSpec, mode) { // mode: "play" | "arm" | "hold"
+  const spec = seg(beatSpec);
+  const f = files[spec.file]; if (!f) return;
+  const a = f.offset + spec.from, b = f.offset + spec.to, el = f.el;
+  showOnly(el);
+  playing = { file: spec.file, a, b, el, offset: f.offset };
+  if (mode === "hold") { el.pause(); await seek(el, b - 0.04); return; }
+  const near = Math.abs(el.currentTime - a) < 0.12;
+  if (!near) await seek(el, a);
+  if (mode === "arm") { el.pause(); return; }
+  if (!t0) t0 = Date.now();
+  el.play().catch(() => {});
+}
+// hold on the last frame of the segment
+function watch() {
+  const p = playing;
+  if (p && !p.el.paused && p.el.currentTime >= p.b - 0.02) { p.el.pause(); p.el.currentTime = p.b - 0.04; }
+  requestAnimationFrame(watch);
+}
+setInterval(() => { const p = playing; if (p && !p.el.paused && p.el.currentTime >= p.b - 0.02) { p.el.pause(); p.el.currentTime = p.b - 0.04; } }, 40);
+
+function enter(how) { // how: "play" | "hold"
+  const B = beat(); started = false;
+  if (B.kind === "live") { showOnly(null); playing = null; step = how === "hold" ? S.STEPS.length - 1 : 0; }
+  else if (B.armed && how !== "hold") runClip(B, "arm");
+  else { started = true; runClip(B, how); }
+  render();
+}
+function next() {
+  if (fallback) { fallback = false; if (beat().kind === "live") i = Math.min(i + 1, S.BEATS.length - 1); enter("play"); return; }
+  const B = beat();
+  if (B.kind === "live" && step < S.STEPS.length - 1) { step++; render(); return; }
+  if (B.kind === "clip" && B.armed && !started) { started = true; runClip(B, "play"); render(); return; }
+  if (i < S.BEATS.length - 1) { i++; enter("play"); }
+}
+function prev() {
+  if (fallback) { fallback = false; enter("hold"); return; }
+  const B = beat();
+  if (B.kind === "live" && step > 0) { step--; render(); return; }
+  if (i > 0) { i--; enter("hold"); }
+}
+function toggleFallback() {
+  fallback = !fallback;
+  if (fallback) { started = true; runClip(S.FALLBACK, "play"); } else enter("hold");
+  render();
+}
+function restart() { fallback = false; i = 0; step = 0; t0 = null; enter("play"); flash("Reset to the first slide"); }
+
+// ---------- prompter model ----------
+function clipLines(beatSpec) {
+  const spec = seg(beatSpec);
+  const L = (cues[spec.file] || []).filter((l) => l.at >= spec.from - 0.05 && l.at < spec.to - 0.05).map((l) => ({ text: l.text, at: l.at, end: l.end }));
+  for (const x of beatSpec.extra || []) L.push({ text: x });
+  return L;
+}
+function fileTime() { const p = playing; return p ? p.el.currentTime - p.offset : 0; }
+function firstLineOf(k) {
+  const B = S.BEATS[k]; if (!B) return "";
+  if (B.kind === "live") return "▸ " + S.STEPS[0].do;
+  if (B.before) return "▸ " + B.before.do;
+  return (clipLines(B)[0] || {}).text || "";
+}
+function model() {
+  const B = beat();
+  if (fallback) return clipModel(S.FALLBACK, "Live demo · FALLBACK CLIP", "Press Next to end the fallback and go to the closing");
+  if (B.kind === "live") return { kind: "steps", section: B.section, steps: S.STEPS, step };
+  if (B.before && !started) return { kind: "steps", section: B.section, steps: [{ do: B.before.do, lines: B.before.lines }, { do: B.before.then, lines: [] }], step: 0, single: true };
+  return clipModel(B, B.section, firstLineOf(i + 1));
+}
+function clipModel(beatSpec, section, after) {
+  const L = clipLines(beatSpec);
+  const spec = seg(beatSpec);
+  const t = started ? fileTime() : spec.from - 1;
+  const timed = L.filter((l) => l.at != null);
+  let k = 0;
+  timed.forEach((l, j) => { if (t >= l.at - 0.15) k = j; });
+  const doneTimed = !timed.length || (started && t >= timed[timed.length - 1].end + 0.1);
+  if (doneTimed && L.length > timed.length) k = timed.length + 0; // the first extra line
+  // Manual prompter: the whole beat's lines stay put; only Next moves on.
+  return { kind: "block", section, lines: L.map((l) => l.text), next: after, armed: !started, beatKey: i + "|" + (fallback ? "fb" : "") };
+  const now = L[k] || { text: "" };
+  const nxt = L[k + 1] ? L[k + 1].text : after;
+  const prog = now.at != null && started ? Math.max(0, Math.min(1, (t - now.at) / Math.max(0.3, now.end - now.at))) : 0;
+  return { kind: "line", section, now: now.text, next: nxt, prog, armed: !started };
+}
+
+// ---------- prompter view (Document PiP or popup; both are rendered from here) ----------
+const views = new Set();
+const CSS = `
+@font-face { font-family: "Hanken Grotesk"; src: url("${ORIGIN}/fonts/hanken-latin.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "DM Mono"; src: url("${ORIGIN}/fonts/dmmono-400.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "DM Mono"; src: url("${ORIGIN}/fonts/dmmono-500.woff2") format("woff2"); font-weight: 500; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { background: #1C1B19; color: #FFFDF8; font-family: "Hanken Grotesk", system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden; user-select: none; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px 0; font: 500 12px "DM Mono", monospace; letter-spacing: .04em; color: #b9b2a3; }
+.top .sec { text-transform: uppercase; }
+.timer { cursor: pointer; font-variant-numeric: tabular-nums; } .timer.warn { color: #FFC93C; } .timer.over { color: #ff7a6b; }
+.main { flex: 1; overflow-y: auto; padding: 8px 14px 6px; }
+.now { font-weight: 650; font-size: 30px; line-height: 1.18; letter-spacing: -0.01em; }
+.bar { height: 3px; background: #3a3833; margin: 8px 0 10px; border-radius: 2px; overflow: hidden; } .bar i { display: block; height: 100%; background: #FFC93C; }
+.next { font-size: 19px; line-height: 1.25; color: #8a8478; }
+.armed { font: 500 12px "DM Mono", monospace; color: #1C1B19; background: #FFC93C; display: inline-block; padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; }
+.step { padding: 6px 0 10px; }
+.step + .step { border-top: 1px solid #34322d; }
+.do { font: 500 13px "DM Mono", monospace; color: #FFC93C; }
+.do .n { color: #8a8478; margin-right: 6px; }
+.do .w { color: #8a8478; margin-left: 8px; }
+.lines { margin-top: 6px; font-size: 23px; line-height: 1.28; font-weight: 600; }
+.lines p + p { margin-top: 6px; }
+.step.later { opacity: .45; } .step.later .lines { font-size: 16px; font-weight: 500; }
+.copies { margin-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
+.copy { font: 500 13px "DM Mono", monospace; background: #FFFDF8; color: #1C1B19; border: 0; border-radius: 6px; padding: 7px 11px; cursor: pointer; }
+.copy.ok { background: #FFC93C; }
+.nav { display: flex; gap: 8px; padding: 8px 10px 10px; }
+.nav button { flex: 1; font: 700 20px "Hanken Grotesk", sans-serif; padding: 14px 0; border: 0; border-radius: 10px; cursor: pointer; background: #34322d; color: #FFFDF8; }
+.nav button.go { flex: 2; background: #FFC93C; color: #1C1B19; }
+.nav button.fb { flex: 0 0 auto; padding: 14px 12px; font: 500 12px "DM Mono", monospace; background: #26241f; color: #8a8478; }
+.nav button.fb.on { background: #ff7a6b; color: #1C1B19; }
+.nav button:active { transform: translateY(1px); }
+`;
+function mountView(win) {
+  const d = win.document;
+  d.title = "Prompter";
+  const st = d.createElement("style"); st.textContent = CSS; d.head.append(st);
+  d.body.innerHTML = `<div class="top"><span class="sec"></span><span class="timer" title="click to reset">0:00 / 5:00</span></div>
+    <div class="main"></div>
+    <div class="nav"><button class="pv">◀ Prev</button><button class="go">Next ▶</button><button class="fb">Fallback</button></div>`;
+  d.querySelector(".pv").onclick = () => prev();
+  d.querySelector(".go").onclick = () => next();
+  d.querySelector(".fb").onclick = () => toggleFallback();
+  d.querySelector(".timer").onclick = () => { t0 = started || playing ? Date.now() : null; tick(); };
+  d.addEventListener("keydown", onKey);
+  const v = { win, d, key: "" };
+  views.add(v);
+  win.addEventListener("pagehide", () => views.delete(v));
+  render();
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+function copyText(v, btn, text) {
+  const done = () => { btn.classList.add("ok"); const o = btn.textContent; btn.textContent = "Copied"; setTimeout(() => { btn.classList.remove("ok"); btn.textContent = o; }, 1200); };
+  const fallbackCopy = () => { const ta = v.d.createElement("textarea"); ta.value = text; v.d.body.append(ta); ta.select(); try { v.d.execCommand("copy"); done(); } catch {} ta.remove(); };
+  try { v.win.navigator.clipboard.writeText(text).then(done, fallbackCopy); } catch { fallbackCopy(); }
+}
+function render() {
+  const m = model();
+  for (const v of views) {
+    if (v.win.closed) { views.delete(v); continue; }
+    const d = v.d;
+    d.querySelector(".sec").textContent = m.section;
+    d.querySelector(".fb").classList.toggle("on", fallback);
+    const main = d.querySelector(".main");
+    if (m.kind === "block") {
+      const key = "block|" + m.beatKey + "|" + m.armed;
+      if (v.key !== key) {
+        v.key = key;
+        main.innerHTML = (m.armed ? `<div class="armed">Next plays the clip</div>` : "") +
+          m.lines.map((l) => `<div class="now" style="margin-bottom:10px">${esc(l)}</div>`).join("") +
+          `<div class="next" style="margin-top:14px">${esc(m.next || "")}</div>`;
+        main.scrollTop = 0;
+      }
+      continue;
+    }
+    if (m.kind === "line") {
+      const key = "line|" + m.now + "|" + m.next + "|" + m.armed;
+      if (v.key !== key) {
+        v.key = key;
+        main.innerHTML = (m.armed ? `<div class="armed">Next plays the clip</div>` : "") +
+          `<div class="now">${esc(m.now)}</div><div class="bar"><i></i></div><div class="next">${esc(m.next || "")}</div>`;
+      }
+      main.querySelector(".bar i").style.width = (m.prog * 100).toFixed(1) + "%";
+    } else {
+      const key = "steps|" + i + "|" + m.step + "|" + (m.single ? 1 : 0);
+      if (v.key === key) continue;
+      v.key = key;
+      main.innerHTML = m.steps.map((s, k) => k < m.step ? "" : `
+        <div class="step ${k === m.step ? "cur" : "later"}" data-k="${k}">
+          <div class="do">${m.single ? "" : `<span class="n">${k + 1}/${m.steps.length}</span>`}${esc(s.do)}${s.wait && k === m.step ? `<span class="w">wait ${esc(s.wait)}</span>` : ""}</div>
+          ${s.lines.length ? `<div class="lines">${(k === m.step ? s.lines : s.lines.slice(0, 1)).map((l) => `<p>${esc(l)}</p>`).join("")}</div>` : ""}
+          ${k === m.step && s.copy ? `<div class="copies">${s.copy.map((c, j) => `<button class="copy" data-j="${j}">Copy ${esc(c.label)}</button>`).join("")}</div>` : ""}
+        </div>`).join("");
+      main.scrollTop = 0;
+      const cur = m.steps[m.step];
+      main.querySelectorAll(".copy").forEach((b) => (b.onclick = () => copyText(v, b, cur.copy[+b.dataset.j].text)));
+    }
+  }
+}
+function tick() {
+  const s = t0 ? Math.floor((Date.now() - t0) / 1000) : 0;
+  const txt = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")} / 5:00`;
+  for (const v of views) { const el = v.d.querySelector(".timer"); if (!el) continue; el.textContent = txt; el.classList.toggle("warn", s >= 270 && s < 300); el.classList.toggle("over", s >= 300); }
+}
+setInterval(() => { render(); tick(); }, 100);
+
+async function openPiP() {
+  if (!("documentPictureInPicture" in window)) { flash("Document PiP not available: opening popup prompter (S)"); return openPopup(); }
+  if (window.documentPictureInPicture.window) { window.documentPictureInPicture.window.focus(); return; }
+  try {
+    const win = await window.documentPictureInPicture.requestWindow({ width: 620, height: 330 });
+    mountView(win);
+  } catch (e) { flash("PiP failed: " + e.message); console.warn(e); }
+}
+function openPopup() {
+  const win = window.open("", "inbetween-prompter", "popup,width=640,height=380,left=640,top=80");
+  if (!win) { flash("Popup blocked: allow popups for this page"); return; }
+  for (const v of views) if (v.win === win) { win.focus(); return; }
+  win.document.open(); win.document.write("<!DOCTYPE html><html><head><meta charset='utf-8'></head><body></body></html>"); win.document.close();
+  mountView(win);
+}
+
+// ---------- keys / mouse ----------
+function flash(msg) { hint.textContent = msg; hint.classList.add("on"); clearTimeout(flash.t); flash.t = setTimeout(() => hint.classList.remove("on"), 2500); }
+function onKey(e) {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key;
+  if (k === "ArrowRight" || k === " " || k === "PageDown" || k === "Enter") { e.preventDefault(); next(); }
+  else if (k === "ArrowLeft" || k === "PageUp" || k === "Backspace") { e.preventDefault(); prev(); }
+  else if (k === "f" || k === "F") { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+  else if (k === "p" || k === "P") openPiP();
+  else if (k === "s" || k === "S") openPopup();
+  else if (k === "b" || k === "B") toggleFallback();
+  else if (k === "r" || k === "R") restart();
+}
+document.addEventListener("keydown", onKey);
+stage.addEventListener("click", () => next());
+let idleT; document.addEventListener("mousemove", () => { document.body.classList.remove("idle"); clearTimeout(idleT); idleT = setTimeout(() => document.body.classList.add("idle"), 1500); });
+
+// test hooks (headless verification)
+window.__show = { clipLines, next, prev, toggleFallback, restart, model, get i() { return i; }, get step() { return step; }, files, cues, openPopup, mountView };
+
+setupSources().then(() => { enter("play"); requestAnimationFrame(watch); flash("P prompter · S popup prompter · F fullscreen · B fallback · R reset"); });
+</script>
+</body>
+</html>

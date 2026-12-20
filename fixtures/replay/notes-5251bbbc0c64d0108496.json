@@ -1,0 +1,18 @@
+{
+  "key": "5251bbbc0c64d0108496",
+  "department": "notes",
+  "recordedAt": "2026-12-15T15:17:31.981Z",
+  "hint": "The note is about the character \"founder\".\n\nNote: \"Give her a red scarf\"\n\nDocuments you may patch:\n\nTarget { \"kind\": \"ca",
+  "result": {
+    "text": "{\"changes\":[{\"summary\":\"She wears a red scarf.\",\"ops\":[{\"target\":{\"kind\":\"cast\",\"id\":\"founder\"},\"op\":\"add\",\"path\":\"/spec/extras/-\",\"value\":{\"id\":\"red-scarf\",\"label\":\"red scarf\",\"attach\":\"neck\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M-19 -150 Q0 -160 19 -150 L19 -138 Q0 -148 -19 -138 Z\\\" fill=\\\"#B5533C\\\"/><path d=\\\"M-6 -140 L-2 -112 L8 -112 L4 -140 Z\\\" fill=\\\"#B5533C\\\"/>\"}}]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 2240,
+      "inputTokens": 2279,
+      "outputTokens": 447,
+      "reasoningTokens": 304,
+      "cost": 0.004880399999999999
+    }
+  }
+}

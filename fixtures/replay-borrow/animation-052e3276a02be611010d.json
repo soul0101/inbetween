@@ -1,0 +1,18 @@
+{
+  "key": "052e3276a02be611010d",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:24:15.027Z",
+  "hint": "Your answer failed validation:\n- The answer was empty.\n\nReturn the complete corrected JSON object only, with every probl",
+  "result": {
+    "text": "{\n\"start\": [\"maria\", \"shelf\", \"sam\"],\n\"holding\": {},\n\"beats\": [\n{\n\"kind\": \"set-up\",\n\"seconds\": 1.5,\n\"lineup\": [\"maria\", \"shelf\", \"sam\", \"cake\"],\n\"acts\": [\n{ \"who\": \"sam\", \"does\": \"present\", \"to\": \"maria\" },\n{ \"who\": \"maria\", \"does\": \"clap\", \"to\": \"sam\" },\n{ \"who\": \"cake\", \"does\": \"slide\" }\n]\n},\n{\n\"kind\": \"action\",\n\"seconds\": 2,\n\"lineup\": [\"maria\", \"shelf\", \"sam\", \"cake\"],\n\"acts\": [\n{ \"who\": \"sam\", \"does\": \"pick-up\", \"prop\": \"cake\" },\n{ \"who\": \"maria\", \"does\": \"nod\", \"to\": \"sam\" }\n]\n},\n{\n\"kind\": \"reaction\",\n\"seconds\": 1.8,\n\"lineup\": [\"shelf\", \"sam\", \"maria\"],\n\"acts\": [\n{ \"who\": \"sam\", \"does\": \"give\", \"to\": \"maria\" },\n{ \"who\": \"maria\", \"does\": \"cheer\", \"to\": \"sam\" }\n]\n},\n{\n\"kind\": \"hold\",\n\"seconds\": 0.8,\n\"lineup\": [\"sam\", \"shelf\", \"maria\"],\n\"acts\": []\n}\n],\n\"description\": \"The shelf is up at Maria's door, and Sam gives Maria a cake. Maria is happy.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 21678,
+      "inputTokens": 2580,
+      "outputTokens": 8854,
+      "reasoningTokens": 8511,
+      "cost": 0.014248499999999999
+    }
+  }
+}

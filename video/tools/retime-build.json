@@ -1,0 +1,109 @@
+{
+ "part": "build",
+ "partDuration": 36,
+ "speechEndsAt": 31.62,
+ "proposedLastCueEnd": 31.92,
+ "overrun": 0,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 12,
+   "text": "I built it in Claude Code,",
+   "oldAt": 0.3,
+   "oldEnd": 2.8,
+   "newAt": 0,
+   "newEnd": 2.02,
+   "matched": "5/6"
+  },
+  {
+   "cue": 13,
+   "text": "through Fireworks Nexus.",
+   "oldAt": 2.9,
+   "oldEnd": 4.7,
+   "newAt": 2.02,
+   "newEnd": 3.62,
+   "matched": "3/3"
+  },
+  {
+   "cue": 14,
+   "text": "Open plus closed: one orchestrator, fifty-three agents.",
+   "oldAt": 4.9,
+   "oldEnd": 8,
+   "newAt": 3.72,
+   "newEnd": 8.3,
+   "matched": "8/8"
+  },
+  {
+   "cue": 15,
+   "text": "Opus took the engine and the visuals.",
+   "oldAt": 8.2,
+   "oldEnd": 11.2,
+   "newAt": 8.44,
+   "newEnd": 10.56,
+   "matched": "7/7"
+  },
+  {
+   "cue": 16,
+   "text": "Sonnet tested. Haiku looked things up.",
+   "oldAt": 11.4,
+   "oldEnd": 13.8,
+   "newAt": 10.64,
+   "newEnd": 13.6,
+   "matched": "5/6"
+  },
+  {
+   "cue": 17,
+   "text": "Then Nexus Auto went further.",
+   "oldAt": 14.1,
+   "oldEnd": 16.4,
+   "newAt": 13.72,
+   "newEnd": 15.88,
+   "matched": "5/5"
+  },
+  {
+   "cue": 18,
+   "text": "It sent eighty-eight routine turns",
+   "oldAt": 16.6,
+   "oldEnd": 19.6,
+   "newAt": 15.88,
+   "newEnd": 18.06,
+   "matched": "6/6"
+  },
+  {
+   "cue": 19,
+   "text": "to DeepSeek, an open model, without me asking.",
+   "oldAt": 19.8,
+   "oldEnd": 23.2,
+   "newAt": 18.06,
+   "newEnd": 21.4,
+   "matched": "5/8"
+  },
+  {
+   "cue": 20,
+   "text": "Here's the receipt, from my Nexus dashboard:",
+   "oldAt": 23.6,
+   "oldEnd": 26.6,
+   "newAt": 21.5,
+   "newEnd": 24.22,
+   "matched": "7/7"
+  },
+  {
+   "cue": 21,
+   "text": "fifty-four dollars saved in two days.",
+   "oldAt": 26.8,
+   "oldEnd": 30.4,
+   "newAt": 24.22,
+   "newEnd": 27.1,
+   "matched": "6/7"
+  },
+  {
+   "cue": 22,
+   "text": "Three dollars spent, against an estimated fifty-seven on Claude Opus.",
+   "oldAt": 30.6,
+   "oldEnd": 35.2,
+   "newAt": 27.1,
+   "newEnd": 31.92,
+   "matched": "9/11"
+  }
+ ]
+}

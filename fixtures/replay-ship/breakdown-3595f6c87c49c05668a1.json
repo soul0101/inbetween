@@ -1,0 +1,18 @@
+{
+  "key": "3595f6c87c49c05668a1",
+  "department": "breakdown",
+  "recordedAt": "2026-12-16T05:44:13.258Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{ \"cast\": { \"maya\": \"Leads the app team and presses the launch. Teal blazer, dark bun, lanyard badge.\", \"designer\": \"Draws every screen of the app on the board. Mustard sweater, round glasses, pencil.\", \"engineers\": \"Two builders who code the app. Grey hoodies, headphones.\", \"tester\": \"Hunts the bugs out of the app. Olive jacket, curly hair, magnifying glass.\", \"app-phone\": \"The phone the team ships; it lights up at launch. Slim black case, glowing screen.\", \"sketch-board\": \"Where the app's screens get sketched. White surface, sketch grid.\", \"launch-button\": \"The button Maya presses to release the app. Red dome, metal base.\", \"team-workspace\": \"Where the team races to ship the app in a week. Rows of desks, sticky-note wall, city window.\" }, \"scenes\": { \"scene-1\": \"The Designer arrives ready to work. Maya holds the App Phone up, proud.\", \"scene-2\": \"The Designer thinks, then draws every screen on the Big Board. Maya claps, impressed.\", \"scene-3\": \"The Engineers type, worried, while the Tester finds a bug and freezes, shocked.\", \"scene-4\": \"Maya presses the Launch Button and the App Phone lights up. The Engineers clap, determined.\", \"scene-5\": \"The whole team cheers and claps as the first users arrive. Everyone is happy.\" } }",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 6243,
+      "inputTokens": 898,
+      "outputTokens": 797,
+      "reasoningTokens": 478,
+      "cost": 0.0005332
+    }
+  }
+}

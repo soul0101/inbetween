@@ -1,0 +1,18 @@
+{
+  "key": "728358e98052fd0394fa",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T16:39:35.537Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{ \"realCm\": 90, \"use\": \"floor\", \"svg\": \"<g><rect x=\\\"20\\\" y=\\\"18\\\" width=\\\"100\\\" height=\\\"104\\\" rx=\\\"6\\\" fill=\\\"#E8E0CE\\\"/><rect x=\\\"20\\\" y=\\\"18\\\" width=\\\"100\\\" height=\\\"10\\\" rx=\\\"4\\\" fill=\\\"#D8CFB8\\\"/><circle cx=\\\"42\\\" cy=\\\"30\\\" r=\\\"4\\\" fill=\\\"#C9A227\\\"/><circle cx=\\\"42\\\" cy=\\\"30\\\" r=\\\"2\\\" fill=\\\"#8A5A33\\\"/><circle cx=\\\"98\\\" cy=\\\"30\\\" r=\\\"4\\\" fill=\\\"#C9A227\\\"/><circle cx=\\\"98\\\" cy=\\\"30\\\" r=\\\"2\\\" fill=\\\"#8A5A33\\\"/><rect x=\\\"32\\\" y=\\\"44\\\" width=\\\"76\\\" height=\\\"58\\\" rx=\\\"4\\\" fill=\\\"#3E3A45\\\"/><rect x=\\\"32\\\" y=\\\"44\\\" width=\\\"76\\\" height=\\\"6\\\" rx=\\\"3\\\" fill=\\\"#4C4754\\\"/><line x1=\\\"44\\\" y1=\\\"52\\\" x2=\\\"96\\\" y2=\\\"52\\\" stroke=\\\"#6B6472\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><rect x=\\\"30\\\" y=\\\"108\\\" width=\\\"80\\\" height=\\\"6\\\" rx=\\\"3\\\" fill=\\\"#D8CFB8\\\"/><path d=\\\"M36 24 l5 3 l-2 5 l-5 -2 z\\\" fill=\\\"#B08968\\\"/><path d=\\\"M108 70 l4 4 l-4 3 l-3 -4 z\\\" fill=\\\"#B08968\\\"/><path d=\\\"M60 22 l3 4 l-4 3 z\\\" fill=\\\"#B08968\\\"/><rect x=\\\"26\\\" y=\\\"122\\\" width=\\\"10\\\" height=\\\"8\\\" fill=\\\"#7A6A55\\\"/><rect x=\\\"104\\\" y=\\\"122\\\" width=\\\"10\\\" height=\\\"8\\\" fill=\\\"#7A6A55\\\"/><rect x=\\\"30\\\" y=\\\"70\\\" width=\\\"80\\\" height=\\\"2\\\" fill=\\\"#2E2B36\\\"/></g>\", \"width\": 140, \"height\": 132 }",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 8305,
+      "inputTokens": 755,
+      "outputTokens": 614,
+      "reasoningTokens": 132,
+      "cost": 0.00042025
+    }
+  }
+}

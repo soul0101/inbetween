@@ -1,0 +1,55 @@
+{
+ "part": "nexus",
+ "partDuration": 13.5,
+ "speechEndsAt": 11.26,
+ "proposedLastCueEnd": 11.56,
+ "overrun": 0,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 23,
+   "text": "That gave me the design.",
+   "oldAt": 0.3,
+   "oldEnd": 2.4,
+   "newAt": 0.62,
+   "newEnd": 1.98,
+   "matched": "5/5"
+  },
+  {
+   "cue": 24,
+   "text": "A film is many small jobs:",
+   "oldAt": 2.6,
+   "oldEnd": 5,
+   "newAt": 1.98,
+   "newEnd": 4.36,
+   "matched": "5/6"
+  },
+  {
+   "cue": 25,
+   "text": "script, characters, scenes, edits.",
+   "oldAt": 5.1,
+   "oldEnd": 7.2,
+   "newAt": 4.36,
+   "newEnd": 7.38,
+   "matched": "4/4"
+  },
+  {
+   "cue": 26,
+   "text": "Each is a call to Nexus,",
+   "oldAt": 7.4,
+   "oldEnd": 9.8,
+   "newAt": 7.38,
+   "newEnd": 8.96,
+   "matched": "6/6"
+  },
+  {
+   "cue": 27,
+   "text": "and Nexus picks the model.",
+   "oldAt": 9.9,
+   "oldEnd": 12.6,
+   "newAt": 8.96,
+   "newEnd": 11.56,
+   "matched": "5/5"
+  }
+ ]
+}

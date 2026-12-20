@@ -1,0 +1,18 @@
+{
+  "key": "9a29827667ce0024e217",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:22.407Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{ \"realCm\": 25, \"use\": \"hand\", \"svg\": \"<g><path d=\\\"M30 18 Q30 10 38 10 L102 10 Q110 10 110 18 L110 122 Q110 130 102 130 L38 130 Q30 130 30 122 Z\\\" fill=\\\"#A8433E\\\"/><path d=\\\"M30 18 Q30 10 38 10 L46 10 L46 130 L38 130 Q30 130 30 122 Z\\\" fill=\\\"#8E3634\\\"/><rect x=\\\"52\\\" y=\\\"14\\\" width=\\\"52\\\" height=\\\"112\\\" rx=\\\"4\\\" fill=\\\"#E8DCC3\\\"/><line x1=\\\"52\\\" y1=\\\"24\\\" x2=\\\"104\\\" y2=\\\"24\\\" stroke=\\\"#C9BCA0\\\" stroke-width=\\\"2\\\"/><line x1=\\\"52\\\" y1=\\\"34\\\" x2=\\\"104\\\" y2=\\\"34\\\" stroke=\\\"#C9BCA0\\\" stroke-width=\\\"2\\\"/><line x1=\\\"52\\\" y1=\\\"44\\\" x2=\\\"104\\\" y2=\\\"44\\\" stroke=\\\"#C9BCA0\\\" stroke-width=\\\"2\\\"/><line x1=\\\"52\\\" y1=\\\"54\\\" x2=\\\"88\\\" y2=\\\"54\\\" stroke=\\\"#C9BCA0\\\" stroke-width=\\\"2\\\"/><rect x=\\\"60\\\" y=\\\"78\\\" width=\\\"36\\\" height=\\\"26\\\" rx=\\\"3\\\" fill=\\\"#D9CBAC\\\"/><path d=\\\"M70 91 L78 99 L92 85\\\" fill=\\\"none\\\" stroke=\\\"#A8433E\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><circle cx=\\\"38\\\" cy=\\\"30\\\" r=\\\"2\\\" fill=\\\"#E8DCC3\\\"/><circle cx=\\\"38\\\" cy=\\\"110\\\" r=\\\"2\\\" fill=\\\"#E8DCC3\\\"/></g>\", \"width\": 140, \"height\": 140, \"grip\": { \"x\": 34, \"y\": 70 } }",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3-flash",
+      "ms": 3225,
+      "inputTokens": 743,
+      "outputTokens": 487,
+      "reasoningTokens": 35,
+      "cost": 0.00035495
+    }
+  }
+}

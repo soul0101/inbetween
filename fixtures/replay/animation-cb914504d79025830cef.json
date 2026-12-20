@@ -1,0 +1,18 @@
+{
+  "key": "cb914504d79025830cef",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:17:21.829Z",
+  "hint": "Your answer failed validation:\n- The answer was empty.\n\nReturn the complete corrected JSON object only, with every probl",
+  "result": {
+    "text": "{\"start\":[\"founder\",\"coffee\",\"nexus\",\"film\"],\"holding\":{},\"beats\":[{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"founder\",\"coffee\",\"nexus\",\"film\"],\"acts\":[{\"who\":\"founder\",\"does\":\"nod\",\"to\":\"nexus\",\"face\":\"warm\"},{\"who\":\"nexus\",\"does\":\"think\",\"face\":\"thinking\"},{\"who\":\"film\",\"does\":\"pulse\"}]},{\"kind\":\"action\",\"seconds\":2,\"lineup\":[\"founder\",\"coffee\",\"nexus\",\"film\"],\"acts\":[{\"who\":\"nexus\",\"does\":\"point\",\"to\":\"film\",\"face\":\"determined\"},{\"who\":\"founder\",\"does\":\"present\",\"to\":\"film\",\"face\":\"warm\"},{\"who\":\"film\",\"does\":\"spin\"}]},{\"kind\":\"reaction\",\"seconds\":1.8,\"lineup\":[\"founder\",\"coffee\",\"nexus\",\"film\"],\"acts\":[{\"who\":\"nexus\",\"does\":\"lift\",\"prop\":\"film\",\"face\":\"proud\"},{\"who\":\"founder\",\"does\":\"clap\",\"to\":\"nexus\",\"face\":\"happy\"},{\"who\":\"coffee\",\"does\":\"pulse\"}]},{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"founder\",\"coffee\",\"nexus\",\"film\"],\"acts\":[]}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 11615,
+      "inputTokens": 2487,
+      "outputTokens": 10614,
+      "reasoningTokens": 10326,
+      "cost": 0.051200928
+    }
+  }
+}

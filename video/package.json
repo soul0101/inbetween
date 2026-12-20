@@ -1,0 +1,32 @@
+{
+  "name": "inbetween-video",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "show": "node tools/show/server.mjs --open",
+    "record": "node tools/recorder/server.mjs --open",
+    "media": "node scripts/scan-media.mjs",
+    "ledger": "node scripts/seed-ledger.mjs",
+    "studio": "node scripts/scan-media.mjs && remotion studio src/index.ts",
+    "render": "node scripts/scan-media.mjs && remotion render src/index.ts Main out/inbetween-demo.mp4 --codec=h264 --crf=18 --concurrency=8",
+    "render:nosubs": "node scripts/scan-media.mjs && remotion render src/index.ts Main out/inbetween-demo-nosubs.mp4 --codec=h264 --crf=18 --concurrency=8 --props='{\"subtitles\":false}'",
+    "typecheck": "tsc --noEmit",
+    "render:show": "node scripts/scan-media.mjs && node scripts/show-cues.mjs && remotion render src/index.ts Show-intro out/show/intro.mp4 --codec=h264 --crf=18 --concurrency=8 --muted && remotion render src/index.ts Show-walkthrough out/show/walkthrough.mp4 --codec=h264 --crf=18 --concurrency=8 --muted && remotion render src/index.ts Show-outro out/show/outro.mp4 --codec=h264 --crf=18 --concurrency=8 --muted",
+    "cues": "python3 scripts/align-cues.py && node scripts/show-cues.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/motion-blur": "4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

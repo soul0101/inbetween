@@ -1,0 +1,18 @@
+{
+  "key": "9f8325e8a1d5cc6a4b90",
+  "department": "animation",
+  "recordedAt": "2026-12-15T16:58:30.853Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\n\"start\": [\"rosa\"],\n\"holding\": {},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 2, \"lineup\": [\"rosa\", \"customers-1\", \"customers-2\", \"customers-3\", \"customers-4\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"wave\", \"to\": \"customers-1\", \"face\": \"warm\" }, { \"who\": \"customers-1\", \"does\": \"nod\", \"to\": \"rosa\" }, { \"who\": \"customers-2\", \"does\": \"nod\", \"to\": \"rosa\" }, { \"who\": \"customers-3\", \"does\": \"react\", \"to\": \"rosa\" }, { \"who\": \"customers-4\", \"does\": \"nod\", \"to\": \"rosa\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"rosa\", \"customers-1\", \"customers-2\", \"customers-3\", \"customers-4\"], \"acts\": [ { \"who\": \"customers-2\", \"does\": \"think\", \"face\": \"neutral\" }, { \"who\": \"customers-1\", \"does\": \"point\", \"to\": \"rosa\" }, { \"who\": \"customers-3\", \"does\": \"shrug\", \"to\": \"customers-2\" }, { \"who\": \"customers-4\", \"does\": \"nod\", \"to\": \"customers-2\" }, { \"who\": \"rosa\", \"does\": \"present\", \"to\": \"customers-1\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.5, \"lineup\": [\"rosa\", \"customers-1\", \"customers-2\", \"customers-3\", \"customers-4\"], \"acts\": [ { \"who\": \"rosa\", \"does\": \"point\", \"to\": \"customers-4\", \"face\": \"happy\" }, { \"who\": \"customers-1\", \"does\": \"wave\", \"to\": \"rosa\" }, { \"who\": \"customers-2\", \"does\": \"nod\", \"to\": \"rosa\" }, { \"who\": \"customers-3\", \"does\": \"think\", \"to\": \"rosa\" }, { \"who\": \"customers-4\", \"does\": \"shrug\", \"to\": \"rosa\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"rosa\", \"customers-1\", \"customers-2\", \"customers-3\", \"customers-4\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "glm-5p3",
+      "ms": 19185,
+      "inputTokens": 2261,
+      "outputTokens": 1749,
+      "reasoningTokens": 1176,
+      "cost": 0.010860999999999999
+    }
+  }
+}

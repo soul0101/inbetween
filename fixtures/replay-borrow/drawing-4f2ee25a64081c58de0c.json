@@ -1,0 +1,18 @@
+{
+  "key": "4f2ee25a64081c58de0c",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:06.702Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"build\":{\"height\":0.95,\"width\":1.15,\"head\":1.0,\"limb\":1.0},\"skin\":\"#C68B6A\",\"hair\":{\"style\":\"curly\",\"color\":\"#3B2A20\"},\"face\":{\"brows\":true,\"glasses\":\"round\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#4A3B2A\",\"top\":{\"style\":\"jacket\",\"color\":\"#C9A03A\",\"sleeve\":\"long\",\"trim\":\"#E8DCC0\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4C5A63\"},\"shoes\":\"#5A4634\",\"extras\":[{\"id\":\"cardigan-buttons\",\"label\":\"Cardigan buttons\",\"attach\":\"chest\",\"layer\":\"front\",\"svg\":\"<circle cx=\\\"0\\\" cy=\\\"-134\\\" r=\\\"2\\\" fill=\\\"#8A6B22\\\"/><circle cx=\\\"0\\\" cy=\\\"-122\\\" r=\\\"2\\\" fill=\\\"#8A6B22\\\"/><circle cx=\\\"0\\\" cy=\\\"-110\\\" r=\\\"2\\\" fill=\\\"#8A6B22\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 3959,
+      "inputTokens": 1770,
+      "outputTokens": 888,
+      "reasoningTokens": 631,
+      "cost": 0.0019957499999999997
+    }
+  }
+}

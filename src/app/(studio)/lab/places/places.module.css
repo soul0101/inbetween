@@ -1,0 +1,7 @@
+.page { position: fixed; inset: 0; z-index: 1000; overflow: auto; background: #1b1a19; padding: 16px; color: #a9a49d; font: 12px/1.4 ui-monospace, monospace; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.full { display: block; }
+.svg { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; overflow: hidden; }
+.cap { margin-top: 6px; }
+@media (max-width: 800px) { .grid, .grid3 { grid-template-columns: minmax(0, 1fr); } }

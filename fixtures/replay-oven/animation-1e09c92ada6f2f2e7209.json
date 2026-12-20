@@ -1,0 +1,18 @@
+{
+  "key": "1e09c92ada6f2f2e7209",
+  "department": "animation",
+  "recordedAt": "2026-12-16T16:39:58.554Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\n\"start\": [\"rosa\", \"neighbours-1\", \"neighbours-2\", \"neighbours-3\", \"neighbours-4\"],\n\"holding\": {},\n\"beats\": [\n{\n\"kind\": \"set-up\",\n\"seconds\": 1.5,\n\"lineup\": [\"rosa\", \"neighbours-1\", \"neighbours-2\", \"neighbours-3\", \"neighbours-4\", \"new-oven\"],\n\"acts\": [\n{ \"who\": \"new-oven\", \"does\": \"slide\" },\n{ \"who\": \"rosa\", \"does\": \"emote\", \"emotion\": \"happy\" },\n{ \"who\": \"neighbours-1\", \"does\": \"point\", \"to\": \"new-oven\" },\n{ \"who\": \"neighbours-2\", \"does\": \"point\", \"to\": \"new-oven\" },\n{ \"who\": \"neighbours-3\", \"does\": \"react\" },\n{ \"who\": \"neighbours-4\", \"does\": \"react\" }\n]\n},\n{\n\"kind\": \"action\",\n\"seconds\": 1.8,\n\"lineup\": [\"rosa\", \"neighbours-1\", \"neighbours-2\", \"neighbours-3\", \"neighbours-4\", \"new-oven\"],\n\"acts\": [\n{ \"who\": \"neighbours-1\", \"does\": \"lift\", \"prop\": \"new-oven\" },\n{ \"who\": \"neighbours-2\", \"does\": \"lift\", \"prop\": \"new-oven\" },\n{ \"who\": \"neighbours-3\", \"does\": \"lift\", \"prop\": \"new-oven\" },\n{ \"who\": \"neighbours-4\", \"does\": \"lift\", \"prop\": \"new-oven\" },\n{ \"who\": \"rosa\", \"does\": \"clap\" }\n]\n},\n{\n\"kind\": \"reaction\",\n\"seconds\": 1.8,\n\"lineup\": [\"rosa\", \"neighbours-1\", \"neighbours-2\", \"new-oven\", \"neighbours-3\", \"neighbours-4\"],\n\"acts\": [\n{ \"who\": \"rosa\", \"does\": \"cheer\" },\n{ \"who\": \"neighbours-1\", \"does\": \"nod\", \"to\": \"rosa\" },\n{ \"who\": \"neighbours-2\", \"does\": \"nod\", \"to\": \"rosa\" },\n{ \"who\": \"neighbours-3\", \"does\": \"nod\", \"to\": \"rosa\" },\n{ \"who\": \"neighbours-4\", \"does\": \"nod\", \"to\": \"rosa\" }\n]\n},\n{\n\"kind\": \"hold\",\n\"seconds\": 0.8,\n\"lineup\": [\"rosa\", \"neighbours-1\", \"neighbours-2\", \"new-oven\", \"neighbours-3\", \"neighbours-4\"],\n\"acts\": []\n}\n],\n\"description\": \"The neighbours carry in a new oven together. Rosa watches, happy, and cheers.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 12809,
+      "inputTokens": 2507,
+      "outputTokens": 12927,
+      "reasoningTokens": 12257,
+      "cost": 0.020330624999999998
+    }
+  }
+}

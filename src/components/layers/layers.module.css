@@ -1,0 +1,316 @@
+/* The film, plane by plane: flat, in depth, and building in (film look v5). */
+.box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: size;
+}
+/* Entering eases out over about 500 ms; leaving flattens over about 400 ms. */
+.view {
+  position: absolute;
+  inset: 0;
+  perspective-origin: 50% 50%;
+  transition: transform 400ms var(--ease);
+}
+.view.deepView {
+  transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.rig {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 400ms var(--ease);
+}
+.rig.deep {
+  transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* SceneStage's split wrapper and its planes (one <svg data-plane> each). */
+.split {
+  transition: background-color 400ms var(--ease);
+}
+.split > svg {
+  transition:
+    transform 400ms var(--ease),
+    filter 400ms var(--ease),
+    opacity 400ms var(--ease);
+}
+.split > svg > g {
+  transition: opacity var(--mid) var(--ease);
+}
+/*
+ * In 3D (and while flattening back) the sheets must not blend or isolate: either would flatten
+ * the stack into one picture. The light shows as a thin veil instead.
+ */
+.space .split {
+  transform-style: preserve-3d;
+  overflow: visible !important;
+  background: transparent !important;
+  isolation: auto !important;
+}
+.space .split > svg {
+  mix-blend-mode: normal !important;
+}
+.space .split > svg[data-plane="light"] {
+  opacity: 0.4;
+}
+.deep .split > svg {
+  filter: drop-shadow(0 1.1cqw 1.4cqw rgba(30, 20, 34, 0.26));
+  transition:
+    transform 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 380ms var(--ease),
+    opacity 380ms var(--ease);
+}
+.deep .split > svg[data-plane="finish"] {
+  opacity: 0;
+}
+.deep .split > svg[data-plane="light"] {
+  filter: none;
+}
+.deep .split > svg[data-plane="sky"] {
+  transform: translate3d(0, calc(var(--lift-sky, 0px) * -0.5), calc(var(--z-sky, 0px) + var(--lift-sky, 0px)));
+  transition-delay: var(--dl-sky, 0ms);
+}
+.deep .split > svg[data-plane="far"] {
+  transform: translate3d(0, calc(var(--lift-far, 0px) * -0.5), calc(var(--z-far, 0px) + var(--lift-far, 0px)));
+  transition-delay: var(--dl-far, 0ms);
+}
+.deep .split > svg[data-plane="mid"] {
+  transform: translate3d(0, calc(var(--lift-mid, 0px) * -0.5), calc(var(--z-mid, 0px) + var(--lift-mid, 0px)));
+  transition-delay: var(--dl-mid, 0ms);
+}
+.deep .split > svg[data-plane="wall"] {
+  transform: translate3d(0, calc(var(--lift-wall, 0px) * -0.5), calc(var(--z-wall, 0px) + var(--lift-wall, 0px)));
+  transition-delay: var(--dl-wall, 0ms);
+}
+.deep .split > svg[data-plane="floor"] {
+  transform: translate3d(0, calc(var(--lift-floor, 0px) * -0.5), calc(var(--z-floor, 0px) + var(--lift-floor, 0px)));
+  transition-delay: var(--dl-floor, 0ms);
+}
+.deep .split > svg[data-plane="cast"] {
+  transform: translate3d(0, calc(var(--lift-cast, 0px) * -0.5), calc(var(--z-cast, 0px) + var(--lift-cast, 0px)));
+  transition-delay: var(--dl-cast, 0ms);
+}
+.deep .split > svg[data-plane="front"] {
+  transform: translate3d(0, calc(var(--lift-front, 0px) * -0.5), calc(var(--z-front, 0px) + var(--lift-front, 0px)));
+  transition-delay: var(--dl-front, 0ms);
+}
+.deep .split > svg[data-plane="light"] {
+  transform: translate3d(0, calc(var(--lift-light, 0px) * -0.5), calc(var(--z-light, 0px) + var(--lift-light, 0px)));
+  transition-delay: var(--dl-light, 0ms);
+}
+.deep .split > svg[data-plane="captions"] {
+  transform: translate3d(0, calc(var(--lift-captions, 0px) * -0.5), calc(var(--z-captions, 0px) + var(--lift-captions, 0px)));
+  transition-delay: var(--dl-captions, 0ms);
+}
+.deep .split > svg[data-plane="finish"] {
+  transform: translate3d(0, calc(var(--lift-finish, 0px) * -0.5), calc(var(--z-finish, 0px) + var(--lift-finish, 0px)));
+  transition-delay: var(--dl-finish, 0ms);
+}
+
+/* Corner ticks on the see-through planes, at the plane's depth. */
+.sheets {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms var(--ease);
+}
+.deep .sheets {
+  opacity: 1;
+  transition: opacity 300ms var(--ease) 200ms;
+}
+.sheet {
+  position: absolute;
+  inset: 0;
+  transition: transform 400ms var(--ease);
+}
+.deep .sheet {
+  transition: transform 380ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.sheet svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+.sheet path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 35%, transparent);
+  stroke-width: 1.5px;
+}
+
+/* Name tabs: one row along the top, each with a hairline to its plane. */
+.tabs {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 160ms var(--ease);
+}
+.tabsOn {
+  opacity: 1;
+  transition: opacity 260ms var(--ease) 380ms;
+}
+.leaders {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.leaders path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 28%, transparent);
+  stroke-width: 1;
+  transition: stroke var(--fast) var(--ease);
+}
+.leaders path.leaderOn {
+  stroke: var(--ink);
+}
+.tab {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  padding: 0 9px;
+  font: 600 12px/1 var(--ui);
+  color: var(--ink);
+  background: var(--paper);
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px var(--line2);
+  white-space: nowrap;
+  transition:
+    left 300ms var(--ease),
+    background var(--fast) var(--ease);
+}
+.tab.lifted {
+  background: var(--butter);
+}
+
+/* Build-in: back to front. Individual transform properties, so the depth view composes. */
+.build .split > svg {
+  animation-duration: 340ms;
+  animation-timing-function: var(--ease);
+  animation-fill-mode: backwards;
+}
+.build .split > svg[data-plane="sky"] {
+  animation-name: bFade;
+  animation-delay: calc(var(--d-sky) - var(--bf));
+}
+.build .split > svg[data-plane="far"] {
+  animation-name: bRise;
+  animation-delay: calc(var(--d-far) - var(--bf));
+}
+.build .split > svg[data-plane="mid"] {
+  animation-name: bDrop;
+  animation-delay: calc(var(--d-mid) - var(--bf));
+}
+.build .split > svg[data-plane="wall"] {
+  animation-name: bDrop;
+  animation-delay: calc(var(--d-wall) - var(--bf));
+}
+.build .split > svg[data-plane="floor"] {
+  animation-name: bSlide;
+  animation-delay: calc(var(--d-floor) - var(--bf));
+}
+.build .split > svg[data-plane="cast"] {
+  animation-name: bStep;
+  animation-delay: calc(var(--d-cast) - var(--bf));
+}
+.build .split > svg[data-plane="front"] {
+  animation-name: bEdges;
+  animation-delay: calc(var(--d-front) - var(--bf));
+}
+.build .split > svg[data-plane="light"] {
+  animation-name: bBloom;
+  animation-delay: calc(var(--d-light) - var(--bf));
+}
+.build .split > svg[data-plane="captions"] {
+  animation-name: bPop;
+  animation-delay: calc(var(--d-captions) - var(--bf));
+}
+.build .split > svg[data-plane="finish"] {
+  animation-name: bFade;
+  animation-delay: calc(var(--d-finish) - var(--bf));
+}
+.build .split > svg[data-plane="light"] {
+  animation-duration: 420ms;
+}
+.build .split > svg[data-plane="captions"] {
+  animation-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.build [data-piece] {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bPiece 260ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+  animation-delay: calc(var(--d) - var(--bf));
+}
+.frozen .split > svg,
+.frozen [data-piece] {
+  animation-play-state: paused;
+}
+@keyframes bFade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes bRise {
+  from {
+    opacity: 0;
+    translate: 0 7%;
+  }
+}
+@keyframes bDrop {
+  from {
+    opacity: 0;
+    translate: 0 -9%;
+  }
+}
+@keyframes bSlide {
+  from {
+    opacity: 0;
+    translate: 0 12%;
+  }
+}
+@keyframes bStep {
+  from {
+    opacity: 0;
+    translate: 0 4%;
+  }
+}
+@keyframes bEdges {
+  from {
+    opacity: 0;
+    scale: 1.22;
+  }
+}
+@keyframes bBloom {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes bPop {
+  from {
+    opacity: 0;
+    scale: 0.86;
+  }
+}
+@keyframes bPiece {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rig,
+  .view,
+  .tabs,
+  .tab,
+  .split > svg,
+  .sheet,
+  .sheets {
+    transition: none !important;
+  }
+}

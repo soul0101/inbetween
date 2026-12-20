@@ -1,0 +1,18 @@
+{
+  "key": "369055b1e212cd3582a3",
+  "department": "animation",
+  "recordedAt": "2026-12-16T12:23:24.948Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\n\"start\":[\"shelf\",\"sam\"],\n\"holding\":{\"sam\":\"drill\"},\n\"beats\":[\n{\"kind\":\"set-up\",\"seconds\":2,\"lineup\":[\"shelf\",\"sam\"],\"acts\":[{\"who\":\"sam\",\"does\":\"lift\"}]},\n{\"kind\":\"action\",\"seconds\":1.5,\"lineup\":[\"shelf\",\"sam\"],\"acts\":[{\"who\":\"sam\",\"does\":\"react\"}]},\n{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"shelf\",\"sam\"],\"acts\":[]}\n],\n\"description\":\"Sam holds the new drill, shocked at the sixty-pound price. The Shelf stands nearby.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 18901,
+      "inputTokens": 2487,
+      "outputTokens": 12220,
+      "reasoningTokens": 12080,
+      "cost": 0.018419579999999998
+    }
+  }
+}

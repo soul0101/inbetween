@@ -1,0 +1,18 @@
+{
+  "key": "a5ba2a0b470ddc26ad86",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:18:34.526Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"start\": [\"maya\"],\n\"holding\": {},\n\"beats\": [\n{\n\"kind\": \"set-up\",\n\"seconds\": 2,\n\"lineup\": [\"sketch-board\", \"designer\", \"maya\"],\n\"acts\": [\n{ \"who\": \"designer\", \"does\": \"think\" },\n{ \"who\": \"maya\", \"does\": \"nod\", \"to\": \"designer\" }\n]\n},\n{\n\"kind\": \"action\",\n\"seconds\": 2,\n\"lineup\": [\"sketch-board\", \"designer\", \"maya\"],\n\"acts\": [\n{ \"who\": \"designer\", \"does\": \"write\", \"prop\": \"sketch-board\" },\n{ \"who\": \"maya\", \"does\": \"think\" },\n{ \"who\": \"sketch-board\", \"does\": \"pulse\" }\n]\n},\n{\n\"kind\": \"reaction\",\n\"seconds\": 1.7,\n\"lineup\": [\"sketch-board\", \"designer\", \"maya\"],\n\"acts\": [\n{ \"who\": \"designer\", \"does\": \"present\", \"to\": \"maya\" },\n{ \"who\": \"maya\", \"does\": \"clap\" }\n]\n},\n{\n\"kind\": \"hold\",\n\"seconds\": 0.8,\n\"lineup\": [\"sketch-board\", \"designer\", \"maya\"],\n\"acts\": []\n}\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 9437,
+      "inputTokens": 2359,
+      "outputTokens": 8703,
+      "reasoningTokens": 8403,
+      "cost": 0.04230259199999999
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "91ce11be9470c7c9dcf5",
+  "department": "animation",
+  "recordedAt": "2026-12-15T15:18:31.667Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\n\"start\": [\"maya\"],\n\"holding\": {\"maya\": \"app-phone\"},\n\"beats\": [\n{ \"kind\": \"set-up\", \"seconds\": 1.5, \"lineup\": [\"designer\", \"maya\"], \"acts\": [ { \"who\": \"maya\", \"does\": \"emote\", \"emotion\": \"determined\" }, { \"who\": \"designer\", \"does\": \"emote\", \"emotion\": \"worried\" } ] },\n{ \"kind\": \"action\", \"seconds\": 2, \"lineup\": [\"designer\", \"maya\"], \"acts\": [ { \"who\": \"maya\", \"does\": \"present\", \"to\": \"designer\" }, { \"who\": \"designer\", \"does\": \"react\", \"to\": \"maya\" } ] },\n{ \"kind\": \"reaction\", \"seconds\": 1.5, \"lineup\": [\"designer\", \"maya\"], \"acts\": [ { \"who\": \"designer\", \"does\": \"nod\", \"to\": \"maya\", \"face\": \"determined\" }, { \"who\": \"maya\", \"does\": \"emote\", \"emotion\": \"proud\" } ] },\n{ \"kind\": \"hold\", \"seconds\": 0.8, \"lineup\": [\"designer\", \"maya\"], \"acts\": [] }\n]\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 6578,
+      "inputTokens": 2398,
+      "outputTokens": 4892,
+      "reasoningTokens": 4587,
+      "cost": 0.024145967999999997
+    }
+  }
+}

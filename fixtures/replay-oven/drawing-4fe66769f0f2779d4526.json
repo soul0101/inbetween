@@ -1,0 +1,18 @@
+{
+  "key": "4fe66769f0f2779d4526",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T16:39:27.310Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\"build\":{\"height\":0.95,\"width\":1.18,\"head\":1.0,\"limb\":0.98},\"skin\":\"#D2A077\",\"hair\":{\"style\":\"bob\",\"color\":\"#C9A465\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#3A2A1E\",\"top\":{\"style\":\"shirt\",\"color\":\"#2F4260\",\"sleeve\":\"long\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#3B3A38\"},\"shoes\":\"#5A4632\",\"extras\":[{\"id\":\"wool-hat\",\"label\":\"Wool hat\",\"attach\":\"head\",\"layer\":\"front\",\"svg\":\"<g><path d=\\\"M -23 -195 Q -23 -213 0 -213 Q 23 -213 23 -195 Z\\\" fill=\\\"#8A9A82\\\"/><rect x=\\\"-26\\\" y=\\\"-197\\\" width=\\\"52\\\" height=\\\"10\\\" rx=\\\"5\\\" fill=\\\"#7C8C74\\\"/><path d=\\\"M -14 -197 L -14 -187 M -5 -197 L -5 -187 M 5 -197 L 5 -187 M 14 -197 L 14 -187\\\" stroke=\\\"#6C7C66\\\" stroke-width=\\\"1.2\\\" stroke-linecap=\\\"round\\\" fill=\\\"none\\\"/></g>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 3326,
+      "inputTokens": 1758,
+      "outputTokens": 1511,
+      "reasoningTokens": 1195,
+      "cost": 0.00292575
+    }
+  }
+}

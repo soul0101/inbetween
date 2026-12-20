@@ -1,0 +1,135 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  text-align: left;
+  font-weight: 500;
+  padding: 0;
+}
+.table thead th {
+  font: 400 10.5px var(--mono);
+  color: var(--ink2);
+  padding-bottom: 6px;
+}
+.num {
+  text-align: right !important;
+  font: 400 12px var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-left: 14px !important;
+  width: 1%;
+}
+.table thead th.num {
+  font-size: 10.5px;
+}
+.dept th,
+.dept td {
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.dept th {
+  font-weight: 600;
+}
+.model td {
+  padding-top: 3px;
+}
+.table tbody tr:last-child td {
+  padding-bottom: 9px;
+}
+.model td:first-child {
+  max-width: 0;
+}
+.model td > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+  font: 400 11.5px var(--mono);
+  color: var(--ink2);
+}
+/* Full model names: they wrap (at hyphens first) rather than truncate; the call count follows. */
+.model span {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.model em {
+  flex: none;
+  font-style: normal;
+  white-space: nowrap;
+  color: var(--ink3);
+}
+.table tfoot th,
+.table tfoot td {
+  border-top: 1px solid var(--line2);
+  padding-top: 9px;
+  font-weight: 600;
+}
+.table tfoot td {
+  color: var(--ink);
+}
+
+/* Served models, coloured by family. */
+.name {
+  color: color-mix(in srgb, var(--f, var(--ink3)) 78%, var(--ink));
+}
+.chip {
+  display: inline-block;
+  max-width: 100%;
+  padding: 2px 6px 3px;
+  border-radius: 4px;
+  font: 400 11px/1.2 var(--mono);
+  color: color-mix(in srgb, var(--f, var(--ink3)) 72%, var(--ink));
+  background: color-mix(in srgb, var(--f, var(--ink3)) 13%, var(--paper));
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+.table .modelNum {
+  text-align: right;
+  font: 400 11.5px var(--mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink3);
+  white-space: nowrap;
+  padding-left: 14px !important;
+}
+
+/* The same tokens on Claude Opus 5.5. */
+.savingsWrap {
+  container-type: inline-size;
+}
+@container (max-width: 400px) {
+  .savings .dot {
+    display: none;
+  }
+  .savings strong {
+    flex-basis: 100%;
+  }
+}
+.savings {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--ink2);
+}
+.savings b {
+  font: 500 12.5px var(--mono);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.savings strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+.foot {
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: var(--ink3);
+}

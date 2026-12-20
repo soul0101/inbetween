@@ -1,0 +1,18 @@
+{
+  "key": "303dad331ae2181ec6b9",
+  "department": "breakdown",
+  "recordedAt": "2026-12-15T15:16:15.222Z",
+  "hint": "Script, one scene per line:\n1. A founder has a story to tell and no one to animate it.\n2. She hands it to the studio.\n3.",
+  "result": {
+    "text": "{\"title\":\"Story to Film\",\"cast\":[{\"id\":\"founder\",\"name\":\"The Founder\",\"kind\":\"character\",\"features\":[\"teal blazer\",\"grey bun\",\"round glasses\"]},{\"id\":\"master\",\"name\":\"The Master\",\"kind\":\"character\",\"features\":[\"mustard apron\",\"white beard\",\"pencil\"]},{\"id\":\"quick-hands\",\"name\":\"Quick Hands\",\"kind\":\"character\",\"features\":[\"blue overalls\",\"white gloves\",\"red caps\"],\"count\":4},{\"id\":\"nexus\",\"name\":\"Nexus\",\"kind\":\"character\",\"features\":[\"navy suit\",\"headset\",\"clipboard\"]},{\"id\":\"story\",\"name\":\"Story\",\"kind\":\"prop\",\"features\":[\"bound pages\",\"red cover\"]},{\"id\":\"coffee\",\"name\":\"Coffee\",\"kind\":\"prop\",\"features\":[\"steaming mug\",\"white ceramic\"]},{\"id\":\"film\",\"name\":\"Film\",\"kind\":\"prop\",\"features\":[\"film reel\",\"silver canister\"]},{\"id\":\"drawn-character\",\"name\":\"Drawn Character\",\"kind\":\"prop\",\"features\":[\"paper sheet\",\"ink outline\"]},{\"id\":\"studio\",\"name\":\"Studio\",\"kind\":\"place\",\"features\":[\"drawing desks\",\"light tables\",\"paper shelves\"]}],\"scenes\":[{\"place\":\"studio\",\"mentions\":[{\"castId\":\"founder\",\"phrase\":\"founder\"},{\"castId\":\"story\",\"phrase\":\"story\"}],\"set\":{\"wall\":\"#F9F6EF\",\"floor\":\"#E9E4DA\",\"shape\":\"arch\",\"shapeColor\":\"#DCD2C2\",\"shapeX\":260}},{\"place\":\"studio\",\"mentions\":[{\"castId\":\"founder\",\"phrase\":\"She\"},{\"castId\":\"story\",\"phrase\":\"it\"},{\"castId\":\"master\",\"phrase\":\"the studio\"}],\"set\":{\"wall\":\"#F4F0E8\",\"floor\":\"#E6E1D8\",\"shape\":\"disc\",\"shapeColor\":\"#D8D0C4\",\"shapeX\":1500}},{\"place\":\"studio\",\"mentions\":[{\"castId\":\"master\",\"phrase\":\"master\"},{\"castId\":\"drawn-character\",\"phrase\":\"each character\"}],\"set\":{\"wall\":\"#F7F4F0\",\"floor\":\"#E8E4DF\",\"shape\":\"panel\",\"shapeColor\":\"#D6D0C8\",\"shapeX\":900}},{\"place\":\"studio\",\"mentions\":[{\"castId\":\"quick-hands\",\"phrase\":\"A crowd of quick hands\"},{\"castId\":\"drawn-character\",\"phrase\":\"them\"}],\"set\":{\"wall\":\"#F3F7F4\",\"floor\":\"#E2EAE4\",\"shape\":\"window\",\"shapeColor\":\"#CFDCD2\",\"shapeX\":200}},{\"place\":\"studio\",\"mentions\":[{\"castId\":\"nexus\",\"phrase\":\"Nexus\"},{\"castId\":\"film\",\"phrase\":\"film\"},{\"castId\":\"founder\",\"phrase\":\"her\"},{\"castId\":\"coffee\",\"phrase\":\"coffee\"}],\"set\":{\"wall\":\"#F8F4F8\",\"floor\":\"#EDE6ED\",\"shape\":\"arch\",\"shapeColor\":\"#DCD0DC\",\"shapeX\":1600}}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 6467,
+      "inputTokens": 1403,
+      "outputTokens": 5272,
+      "reasoningTokens": 4618,
+      "cost": 0.026989199999999998
+    }
+  }
+}

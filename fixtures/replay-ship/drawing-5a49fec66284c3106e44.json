@@ -1,0 +1,18 @@
+{
+  "key": "5a49fec66284c3106e44",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:18:14.975Z",
+  "hint": "Script:\nMaya's team has one week to ship their new app.\nThe designer sketches every screen on a big board.\nTwo engineers",
+  "result": {
+    "text": "{\"build\":{\"height\":0.88,\"width\":0.95,\"head\":1.0,\"limb\":0.95},\"skin\":\"#C68B6A\",\"hair\":{\"style\":\"bob\",\"color\":\"#1F1B19\"},\"face\":{\"brows\":true,\"glasses\":\"round\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#3B2A20\",\"top\":{\"style\":\"sweater\",\"color\":\"#C9A03A\",\"sleeve\":\"long\",\"trim\":\"#A77F2C\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4E5A63\"},\"shoes\":\"#3A3F44\",\"extras\":[{\"id\":\"pencil\",\"label\":\"pencil\",\"attach\":\"handR\",\"layer\":\"front\",\"svg\":\"<g><rect x=\\\"23\\\" y=\\\"-94\\\" width=\\\"8\\\" height=\\\"3\\\" rx=\\\"1\\\" fill=\\\"#B5533C\\\"/><polygon points=\\\"23,-91 31,-91 34,-72 26,-72\\\" fill=\\\"#D9A441\\\"/><polygon points=\\\"26,-72 34,-72 30,-66\\\" fill=\\\"#3A2E24\\\"/></g>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 4024,
+      "inputTokens": 1733,
+      "outputTokens": 1994,
+      "reasoningTokens": 1722,
+      "cost": 0.010089071999999998
+    }
+  }
+}

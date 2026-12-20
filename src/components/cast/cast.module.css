@@ -1,0 +1,341 @@
+/* Cast, proposed: script with highlights + editable list */
+.proposed {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 16px;
+  min-height: 0;
+}
+.page {
+  padding: 28px 32px 28px 58px;
+  font-size: 17px;
+  line-height: 1.75;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  overflow: auto;
+  min-height: 0;
+}
+.page p {
+  position: relative;
+}
+.page p + p {
+  margin-top: 0.45em;
+}
+.num {
+  position: absolute;
+  left: -30px;
+  top: 0.62em;
+  font: 400 11px var(--mono);
+  color: var(--ink2);
+  line-height: 1;
+}
+.mark {
+  background: var(--c);
+  color: inherit;
+  border-radius: 4px;
+  padding: 1px 4px;
+  margin: 0 -2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: box-shadow var(--fast) var(--ease);
+  cursor: default;
+}
+.mark.hot {
+  box-shadow: 0 0 0 1.5px var(--ink);
+}
+
+.list {
+  padding: 4px 20px;
+  overflow: auto;
+  min-height: 0;
+  align-content: start;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  transition: background var(--fast) var(--ease);
+}
+.row.hot::before {
+  content: "";
+  position: absolute;
+  inset: 0 -12px;
+  background: color-mix(in srgb, var(--c) 16%, transparent);
+  border-radius: 6px;
+  z-index: 0;
+  pointer-events: none;
+}
+.row > * {
+  position: relative;
+  z-index: 1;
+}
+.name {
+  font-weight: 600;
+  font-size: 14px;
+  width: 112px;
+  flex: none;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  flex: 1;
+  align-items: center;
+  padding: 6px 0;
+}
+.remove {
+  opacity: 0;
+  transition: opacity var(--fast) var(--ease);
+}
+.row:hover .remove,
+.row:focus-within .remove {
+  opacity: 1;
+}
+.add {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 54px;
+  flex-wrap: wrap;
+}
+.describe {
+  flex: 1;
+  min-width: 240px;
+  height: 30px;
+  border: 1px solid var(--ink);
+  border-radius: var(--rc);
+  padding: 0 10px;
+  outline: none;
+  background: var(--paper);
+}
+.inlineErr {
+  color: var(--ink);
+  font-size: 12.5px;
+  padding-left: 4px;
+}
+.ghostRow {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--well);
+}
+.center {
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink2);
+}
+
+/* Cast board */
+.board {
+  height: 100%;
+  padding: 20px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 14px;
+  justify-items: start;
+  min-height: 0;
+}
+.board.noFilters {
+  grid-template-rows: 1fr;
+}
+.grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+  align-content: start;
+  overflow: auto;
+  min-height: 0;
+  padding: 2px;
+  margin: -2px;
+}
+.tile {
+  padding: 8px;
+  display: grid;
+  gap: 8px;
+  position: relative;
+  transition: border-color var(--fast) var(--ease);
+}
+.tile:has(.open:hover) {
+  border-color: var(--line2);
+}
+.field {
+  border-radius: var(--rc);
+  background: color-mix(in srgb, var(--c) 34%, var(--paper));
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+.field > svg {
+  height: 92%;
+  max-width: 92%;
+  transition: opacity var(--mid) var(--ease);
+}
+.field.arriving > svg {
+  opacity: 0.55;
+}
+.field.waiting {
+  background: color-mix(in srgb, var(--c) 16%, var(--paper));
+}
+.fieldFail {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 16px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--ink2);
+  position: relative;
+  z-index: 2;
+}
+.cap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 4px 2px;
+  font-weight: 600;
+  min-height: 20px;
+}
+.open {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.open::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r);
+  z-index: 1;
+}
+.open:focus-visible {
+  outline: none;
+}
+.open:focus-visible::after {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.dropped {
+  font-weight: 400;
+  font-size: 12px;
+  color: var(--ink2);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+  position: relative;
+  z-index: 2;
+}
+.dropped:hover {
+  color: var(--ink);
+}
+.droppedList {
+  position: absolute;
+  right: 8px;
+  bottom: 34px;
+  z-index: 5;
+  background: var(--paper);
+  border: 1px solid var(--line2);
+  border-radius: var(--rc);
+  padding: 8px 12px;
+  font-weight: 400;
+  font-size: 12.5px;
+  min-width: 180px;
+  display: grid;
+  gap: 4px;
+  animation: rise var(--mid) var(--ease);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+}
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font: 400 10.5px var(--mono);
+  background: var(--paper);
+  border-radius: 5px;
+  padding: 2px 6px;
+  z-index: 2;
+}
+.ring {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+  display: flex;
+}
+.newTile {
+  border: 1px dashed var(--line2);
+  border-radius: var(--r);
+  background: none;
+  display: grid;
+  place-items: center;
+  color: var(--ink2);
+  min-height: 120px;
+  transition: border-color var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+button.newTile:hover {
+  border-color: var(--ink2);
+  color: var(--ink);
+}
+.newMenu {
+  display: grid;
+  gap: 8px;
+  justify-items: stretch;
+  width: 100%;
+  padding: 12px;
+  align-content: center;
+}
+.newMenu > * {
+  justify-content: center;
+}
+.newMenu input {
+  height: 30px;
+  border: 1px solid var(--ink);
+  border-radius: var(--rc);
+  padding: 0 10px;
+  outline: none;
+  background: var(--paper);
+  color: var(--ink);
+}
+.errText {
+  color: var(--ink);
+  max-width: 420px;
+  text-align: center;
+}
+
+/* Places: two columns wide. Beside other tiles the picture fills the row's height (cropped
+   from 16:9 at the sides); shown alone it keeps 16:9. */
+.placeTile {
+  grid-column: span 2;
+  grid-template-rows: 1fr auto;
+}
+.field.placeField {
+  aspect-ratio: auto;
+  min-height: 120px;
+}
+.alone .field.placeField {
+  aspect-ratio: 16 / 9;
+}
+.field.placeField > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}

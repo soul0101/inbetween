@@ -1,0 +1,18 @@
+{
+  "key": "ded06c80528857899f8a",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T16:58:07.263Z",
+  "hint": "Script:\nRosa opens her bakery before sunrise. A long line of customers waits on the street outside. Her old oven breaks ",
+  "result": {
+    "text": "{\"kind\":\"exterior\",\"time\":\"night\",\"ground\":{\"color\":\"#5A5650\",\"pattern\":\"pavement\"},\"view\":\"city\",\"pieces\":[{\"id\":\"rosa-bakery\",\"kind\":\"shopfront\",\"label\":\"Rosa's bakery\",\"plane\":\"mid\",\"x\":430,\"scale\":1.0,\"color\":\"#7D6A5E\",\"accent\":\"#A85A45\"},{\"id\":\"neighbour-shop\",\"kind\":\"shopfront\",\"label\":\"neighbour shop\",\"plane\":\"mid\",\"x\":1250,\"scale\":1.0,\"color\":\"#6E7A72\",\"accent\":\"#8C7A5E\"},{\"id\":\"lamp-left\",\"kind\":\"streetlamp\",\"label\":\"street lamp\",\"plane\":\"floor\",\"x\":180,\"scale\":1.0,\"color\":\"#3F3F3F\",\"accent\":\"#D9C48A\"},{\"id\":\"lamp-right\",\"kind\":\"streetlamp\",\"label\":\"street lamp\",\"plane\":\"floor\",\"x\":1740,\"scale\":1.0,\"color\":\"#3F3F3F\",\"accent\":\"#D9C48A\"},{\"id\":\"foreground-bush\",\"kind\":\"bush\",\"label\":\"bush\",\"plane\":\"front\",\"x\":1860,\"scale\":1.4,\"color\":\"#4F6B4A\",\"accent\":\"#4F6B4A\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 4645,
+      "inputTokens": 3082,
+      "outputTokens": 3113,
+      "reasoningTokens": 2810,
+      "cost": 0.0186408
+    }
+  }
+}

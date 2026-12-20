@@ -1,0 +1,82 @@
+{
+ "part": "pain",
+ "partDuration": 27,
+ "speechEndsAt": 27.46,
+ "proposedLastCueEnd": 27.76,
+ "overrun": 0.76,
+ "unmatchedCues": [],
+ "cues": [
+  {
+   "cue": 0,
+   "text": "Animation is slow, expensive and skilled work.",
+   "oldAt": 0.6,
+   "oldEnd": 4.6,
+   "newAt": 1.18,
+   "newEnd": 4.38,
+   "matched": "7/7"
+  },
+  {
+   "cue": 1,
+   "text": "Rigging one character takes a day,",
+   "oldAt": 5.6,
+   "oldEnd": 9.2,
+   "newAt": 4.38,
+   "newEnd": 7,
+   "matched": "6/6"
+  },
+  {
+   "cue": 2,
+   "text": "and a one-minute explainer from a studio costs thousands.",
+   "oldAt": 10.2,
+   "oldEnd": 14.4,
+   "newAt": 7.08,
+   "newEnd": 11.24,
+   "matched": "10/10"
+  },
+  {
+   "cue": 3,
+   "text": "AI video looks like a shortcut,",
+   "oldAt": 15.4,
+   "oldEnd": 17.6,
+   "newAt": 11.56,
+   "newEnd": 13.74,
+   "matched": "6/6"
+  },
+  {
+   "cue": 4,
+   "text": "but every generation is a new roll of the dice:",
+   "oldAt": 17.6,
+   "oldEnd": 20,
+   "newAt": 13.74,
+   "newEnd": 16.86,
+   "matched": "10/10"
+  },
+  {
+   "cue": 5,
+   "text": "a different face, a different room, and you pay for every retry.",
+   "oldAt": 20,
+   "oldEnd": 23,
+   "newAt": 16.86,
+   "newEnd": 21.24,
+   "matched": "12/12"
+  },
+  {
+   "cue": 6,
+   "text": "Small teams who just want a simple animated film are stuck in between.",
+   "oldAt": 23.1,
+   "oldEnd": 25.3,
+   "newAt": 21.24,
+   "newEnd": 25.84,
+   "matched": "13/13"
+  },
+  {
+   "cue": 7,
+   "text": "So I built Inbetween.",
+   "oldAt": 25.5,
+   "oldEnd": 26.9,
+   "newAt": 25.84,
+   "newEnd": 27.76,
+   "matched": "4/4"
+  }
+ ]
+}

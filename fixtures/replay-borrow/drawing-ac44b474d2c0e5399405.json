@@ -1,0 +1,18 @@
+{
+  "key": "ac44b474d2c0e5399405",
+  "department": "drawing",
+  "recordedAt": "2026-12-16T12:22:12.074Z",
+  "hint": "Script:\nSam is halfway through building a shelf when the drill breaks. A new drill costs sixty pounds, and Sam looks sho",
+  "result": {
+    "text": "{\"realCm\":80,\"use\":\"table\",\"svg\":\"<g><polygon points=\\\"20,10 140,10 152,24 8,24\\\" fill=\\\"#EFE4CB\\\"/><rect x=\\\"8\\\" y=\\\"24\\\" width=\\\"144\\\" height=\\\"16\\\" rx=\\\"2\\\" fill=\\\"#DBC8A2\\\"/><rect x=\\\"8\\\" y=\\\"38\\\" width=\\\"144\\\" height=\\\"3\\\" fill=\\\"#C3AE86\\\"/><rect x=\\\"26\\\" y=\\\"40\\\" width=\\\"9\\\" height=\\\"42\\\" rx=\\\"2\\\" fill=\\\"#6E7B85\\\"/><polygon points=\\\"35,44 68,44 35,80\\\" fill=\\\"#7E8C96\\\"/><rect x=\\\"108\\\" y=\\\"40\\\" width=\\\"9\\\" height=\\\"42\\\" rx=\\\"2\\\" fill=\\\"#6E7B85\\\"/><polygon points=\\\"117,44 150,44 117,80\\\" fill=\\\"#7E8C96\\\"/><circle cx=\\\"30.5\\\" cy=\\\"50\\\" r=\\\"2\\\" fill=\\\"#4A555E\\\"/><circle cx=\\\"30.5\\\" cy=\\\"72\\\" r=\\\"2\\\" fill=\\\"#4A555E\\\"/><circle cx=\\\"112.5\\\" cy=\\\"50\\\" r=\\\"2\\\" fill=\\\"#4A555E\\\"/><circle cx=\\\"112.5\\\" cy=\\\"72\\\" r=\\\"2\\\" fill=\\\"#4A555E\\\"/></g>\",\"width\":160,\"height\":90}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 4092,
+      "inputTokens": 818,
+      "outputTokens": 1961,
+      "reasoningTokens": 1626,
+      "cost": 0.0030615599999999996
+    }
+  }
+}

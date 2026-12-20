@@ -1,0 +1,18 @@
+{
+  "key": "28b2745a537cdcd783fb",
+  "department": "drawing",
+  "recordedAt": "2026-12-15T15:16:22.081Z",
+  "hint": "Script:\nA founder has a story to tell and no one to animate it.\nShe hands it to the studio.\nThe master draws each charac",
+  "result": {
+    "text": "{\"build\":{\"height\":1.0,\"width\":1.0,\"head\":1.0,\"limb\":1.0},\"skin\":\"#DDA982\",\"hair\":{\"style\":\"ponytail\",\"color\":\"#C9A465\"},\"face\":{\"brows\":true,\"glasses\":\"none\",\"beard\":\"none\",\"moustache\":false},\"eye\":\"#4A3B2F\",\"top\":{\"style\":\"jacket\",\"color\":\"#2F4260\",\"sleeve\":\"long\",\"trim\":\"#C9A465\"},\"bottom\":{\"style\":\"trousers\",\"color\":\"#4A5568\"},\"shoes\":\"#33302B\",\"extras\":[{\"id\":\"headset\",\"label\":\"Headset\",\"attach\":\"head\",\"layer\":\"front\",\"svg\":\"<path d=\\\"M -21 -188 Q 0 -204 21 -188\\\" fill=\\\"none\\\" stroke=\\\"#3A4453\\\" stroke-width=\\\"4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"-22\\\" cy=\\\"-178\\\" r=\\\"5.5\\\" fill=\\\"#3A4453\\\"/><path d=\\\"M -22 -173 Q -21 -164 -13 -162\\\" fill=\\\"none\\\" stroke=\\\"#3A4453\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"-11.5\\\" cy=\\\"-161.5\\\" r=\\\"3\\\" fill=\\\"#3A4453\\\"/>\"},{\"id\":\"clipboard\",\"label\":\"Clipboard\",\"attach\":\"handL\",\"layer\":\"front\",\"svg\":\"<rect x=\\\"-46\\\" y=\\\"-104\\\" width=\\\"27\\\" height=\\\"36\\\" rx=\\\"2\\\" fill=\\\"#D8CBB4\\\"/><rect x=\\\"-38\\\" y=\\\"-108\\\" width=\\\"11\\\" height=\\\"7\\\" rx=\\\"1.5\\\" fill=\\\"#4A5568\\\"/><line x1=\\\"-41\\\" y1=\\\"-94\\\" x2=\\\"-24\\\" y2=\\\"-94\\\" stroke=\\\"#8A8578\\\" stroke-width=\\\"1.6\\\"/><line x1=\\\"-41\\\" y1=\\\"-87\\\" x2=\\\"-24\\\" y2=\\\"-87\\\" stroke=\\\"#8A8578\\\" stroke-width=\\\"1.6\\\"/><line x1=\\\"-41\\\" y1=\\\"-80\\\" x2=\\\"-31\\\" y2=\\\"-80\\\" stroke=\\\"#8A8578\\\" stroke-width=\\\"1.6\\\"/>\"}]}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1017-ultrafast",
+      "ms": 3200,
+      "inputTokens": 1729,
+      "outputTokens": 1500,
+      "reasoningTokens": 969,
+      "cost": 0.0092748
+    }
+  }
+}

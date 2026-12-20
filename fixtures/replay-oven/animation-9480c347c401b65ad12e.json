@@ -1,0 +1,18 @@
+{
+  "key": "9480c347c401b65ad12e",
+  "department": "animation",
+  "recordedAt": "2026-12-16T16:39:48.440Z",
+  "hint": "Script:\nRosa has baked bread on this street for thirty years. One morning her old oven breaks, and Rosa looks worried. T",
+  "result": {
+    "text": "{\n\"start\":[\"rosa\"],\n\"holding\":{},\n\"beats\":[\n{\"kind\":\"set-up\",\"seconds\":1.5,\"lineup\":[\"neighbours-1\",\"neighbours-2\",\"neighbours-3\",\"neighbours-4\",\"rosa\"],\"acts\":[{\"who\":\"rosa\",\"does\":\"emote\",\"emotion\":\"worried\"},{\"who\":\"neighbours-1\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-2\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-3\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-4\",\"does\":\"nod\",\"to\":\"rosa\"}]},\n{\"kind\":\"action\",\"seconds\":2.3,\"lineup\":[\"neighbours-1\",\"neighbours-2\",\"neighbours-3\",\"neighbours-4\",\"rosa\"],\"acts\":[{\"who\":\"neighbours-1\",\"does\":\"present\",\"to\":\"rosa\"},{\"who\":\"neighbours-2\",\"does\":\"wave\",\"to\":\"rosa\"},{\"who\":\"neighbours-3\",\"does\":\"wave\",\"to\":\"rosa\"},{\"who\":\"neighbours-4\",\"does\":\"wave\",\"to\":\"rosa\"},{\"who\":\"rosa\",\"does\":\"react\"}]},\n{\"kind\":\"reaction\",\"seconds\":1.5,\"lineup\":[\"neighbours-1\",\"neighbours-2\",\"neighbours-3\",\"neighbours-4\",\"rosa\"],\"acts\":[{\"who\":\"rosa\",\"does\":\"nod\",\"to\":\"neighbours\"},{\"who\":\"neighbours-1\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-2\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-3\",\"does\":\"nod\",\"to\":\"rosa\"},{\"who\":\"neighbours-4\",\"does\":\"nod\",\"to\":\"rosa\"}]},\n{\"kind\":\"hold\",\"seconds\":0.8,\"lineup\":[\"neighbours-1\",\"neighbours-2\",\"neighbours-3\",\"neighbours-4\",\"rosa\"],\"acts\":[]}\n],\n\"description\":\"The neighbours line up outside to help Rosa, who looks worried. She is grateful.\"\n}",
+    "meta": {
+      "provider": "nexus",
+      "model": "deepseek-v4p1-flash-1214-ultrafast",
+      "ms": 9120,
+      "inputTokens": 2498,
+      "outputTokens": 8703,
+      "reasoningTokens": 8232,
+      "cost": 0.01399125
+    }
+  }
+}
